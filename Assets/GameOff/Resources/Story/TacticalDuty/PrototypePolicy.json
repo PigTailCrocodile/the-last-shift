@@ -1,0 +1,12 @@
+{
+  "prototype": true,
+  "repairFreshFault": false,
+  "darkTargetsOccupied": true,
+  "leadRepairConsecutive": true,
+  "freePumpRestart": true,
+  "allowLeadReturn": true,
+  "requireTrap": false,
+  "earliestTrapTurn": 4,
+  "blackoutTurn": 3,
+  "minimumTurns": 5
+}

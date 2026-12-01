@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b9d808ae6122e443a875264d2dabd80, type: 3}
+  m_Name: F15AftermathTileLibrary
+  m_EditorClassIdentifier: 
+  styles:
+  - key: Floor_F15_After_0
+    source: {fileID: 21300000, guid: 4f7b732a65442c84c9672b8038c211f7, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 3df3a8f7b940a1146a9a9a870d76a30d, type: 2}
+  - key: Floor_F15_After_1
+    source: {fileID: 21300000, guid: ca6606d2b538dcf489eb3f9df9da6341, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 1a6880e81f82a7248987c2c1308fb999, type: 2}
+  - key: Floor_F15_After_2
+    source: {fileID: 21300000, guid: 0f6786095ec22824b83f2af777541d4a, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: c8ec73ac262031241a13365668d3f77e, type: 2}
+  - key: Floor_F15_After_3
+    source: {fileID: 21300000, guid: 05a4eeaeb83ab104783304f9eadb57eb, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: d9f788f7ea072314fbd4e23ae3cb3d56, type: 2}
+  - key: Floor_F15_After_4
+    source: {fileID: 21300000, guid: 3c6dc50da90b9de4b9c709144f1570d1, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 0f33ccceb2c510c4b8a682b93779bc44, type: 2}
+  - key: Floor_F15_After_5
+    source: {fileID: 21300000, guid: 416fb03d52331d3448ecc018ac26734e, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 98510aef901e8014388547a64d3f94bd, type: 2}
+  - key: Floor_F15_After_6
+    source: {fileID: 21300000, guid: 26550e679401ade43af8cd3effa82c62, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 89234f9b3e8577c408d0c59eb047155d, type: 2}
+  - key: Wall_F15_After_0
+    source: {fileID: 21300000, guid: 30efa45b096d4964fa95ffe21506828c, type: 3}
+    tint: {r: 0.9, g: 0.89, b: 0.86, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 103fcf722066d6847a2469cecbd7cd48, type: 2}
+  - key: Wall_F15_After_1
+    source: {fileID: 21300000, guid: 4a29c0341c05e6941ae2a2693468c172, type: 3}
+    tint: {r: 0.9, g: 0.89, b: 0.86, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 695a0f8949a43024e9eb17a9deef253b, type: 2}
+  - key: Wall_F15_After_2
+    source: {fileID: 21300000, guid: b42fb4f270e113b459ad0ba193c0518f, type: 3}
+    tint: {r: 0.9, g: 0.89, b: 0.86, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 52b23f378f2604345a37b47c4ce85658, type: 2}
+  - key: Wall_F15_After_3
+    source: {fileID: 21300000, guid: 4236f3977dd55ef499b7cdd9b62ee9aa, type: 3}
+    tint: {r: 0.9, g: 0.89, b: 0.86, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 899087e8bd774fa4089b1f22f33b9616, type: 2}
+  - key: Wall_F15_After_4
+    source: {fileID: 21300000, guid: 7b48544103a4e4a4baffdd330a32a6a0, type: 3}
+    tint: {r: 0.9, g: 0.89, b: 0.86, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 8fbeef83c495b2f4698af04930f56f3c, type: 2}
+  - key: Wall_F15_After_5
+    source: {fileID: 21300000, guid: 91665217df220d94e8c588ab17dfc409, type: 3}
+    tint: {r: 0.9, g: 0.89, b: 0.86, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: e924b4af1d5bdab4cb123d0ec2c7ba1a, type: 2}
+  - key: Wall_F15_After_6
+    source: {fileID: 21300000, guid: c3a41860828c58e47bef9dfdb9b55456, type: 3}
+    tint: {r: 0.9, g: 0.89, b: 0.86, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 156a84a30ff8fb94c904bd7b42df9e4a, type: 2}

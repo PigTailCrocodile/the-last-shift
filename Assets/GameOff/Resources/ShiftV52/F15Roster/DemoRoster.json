@@ -1,0 +1,138 @@
+{
+  "demoOnly": true,
+  "available": true,
+  "title": "开发样例 · 非正式剧情",
+  "catalogVersion": "demo-v1",
+  "defaultWindow": "W-D0-EVE",
+  "paper": [
+    {
+      "rowId": "ROW-01",
+      "stationSlotId": "C01",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-207",
+      "visibleNotes": "此行有涂改痕迹",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    },
+    {
+      "rowId": "ROW-02",
+      "stationSlotId": "C02",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-309",
+      "visibleNotes": "",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    },
+    {
+      "rowId": "ROW-03",
+      "stationSlotId": "C03",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-411",
+      "visibleNotes": "",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    },
+    {
+      "rowId": "ROW-04",
+      "stationSlotId": "C04",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-522",
+      "visibleNotes": "",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    },
+    {
+      "rowId": "ROW-05",
+      "stationSlotId": "C05",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-613",
+      "visibleNotes": "",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    },
+    {
+      "rowId": "ROW-06",
+      "stationSlotId": "C06",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-714",
+      "visibleNotes": "",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    }
+  ],
+  "official": [
+    {
+      "employeeId": "E-104",
+      "employeeDisplayName": "霍华德（示例）",
+      "officialStationSlotId": "C01",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-207",
+      "employeeDisplayName": "艾寇（示例）",
+      "officialStationSlotId": "B01",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-309",
+      "employeeDisplayName": "人员309（示例）",
+      "officialStationSlotId": "C02",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-411",
+      "employeeDisplayName": "人员411（示例）",
+      "officialStationSlotId": "C03",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-522",
+      "employeeDisplayName": "人员522（示例）",
+      "officialStationSlotId": "C04",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-613",
+      "employeeDisplayName": "人员613（示例）",
+      "officialStationSlotId": "C05",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-714",
+      "employeeDisplayName": "人员714（示例）",
+      "officialStationSlotId": "C06",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    }
+  ],
+  "approval": [
+    {
+      "stationSlotId": "C01",
+      "shiftWindowId": "W-D0-EVE",
+      "newEmployeeId": "E-207",
+      "approvalStatus": "NotFound",
+      "approvalSourceId": "ZB-TRAINING-ARCHIVE",
+      "validSignature": false
+    }
+  ]
+}

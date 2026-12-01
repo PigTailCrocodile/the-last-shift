@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "caseId": "S02_F15_SHIFT_CHANGE",
+    "status": "PROPOSED_NOT_CANON",
+    "sourcePolicy": "此包是根据V4剧情与既有F15 V1 demo工号拟定的候选剧情数据；不是对当前Unity工程真实资产或员工工号的确认",
+    "isDemoOnly": true,
+    "shiftWindowId": "W-D0-EVE",
+    "stationSlotNamespace": "F15_SHIFT_SLOT",
+    "timeNotation": "D0事故当天，D1次日；不允许将参考时间直接覆盖当前项目",
+    "referenceCoreFacts": [
+      "D0 17:35:20维克托调离霍华德并安排艾寇",
+      "艾寇当时连续值班约24小时",
+      "D0 17:52:10艾寇接管中控",
+      "需要多来源核查签发与审批，不能凭单条排班定罪"
+    ],
+    "documentId": "F01-SIGNED-ROSTER-W-D0-EVE-V1",
+    "documentType": "SIGNED_BASELINE_ROSTER_SNAPSHOT",
+    "title": "F01 主控通讯终端 · 当班原始签发工号表（只读快照）",
+    "signedAt": "D0 17:12:00",
+    "effectiveFrom": "D0 17:52:10",
+    "effectiveUntil": "D1 05:52:10",
+    "recordVersion": "roster-signed-v1",
+    "signedSourceId": "F01-SIGNED-ROSTER",
+    "signerRole": "当班排班管理岗（未命名，不新增角色）",
+    "signatureStatus": "Valid",
+    "immutableSnapshot": true,
+    "important": "此表为17:35调班前的签发基线，不是17:52后实时在岗状态；不要与艾寇实际接管记录相混淆。"
+  },
+  "roleDictionary": {
+    "C01": "主控操作席",
+    "C02": "辅助操作席",
+    "C03": "安全监视席",
+    "C04": "设备监视席",
+    "C05": "电力监视席",
+    "C06": "巡检联络席",
+    "B01": "待休整/不在本轮现场值守"
+  },
+  "records": [
+    {
+      "employeeId": "E-104",
+      "employeeDisplayName": "霍华德",
+      "officialStationSlotId": "C01",
+      "stationLabel": "主控操作席",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-207",
+      "employeeDisplayName": "艾寇",
+      "officialStationSlotId": "B01",
+      "stationLabel": "待休整/不在本轮现场值守",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-309",
+      "employeeDisplayName": "人员309（临时示例）",
+      "officialStationSlotId": "C02",
+      "stationLabel": "辅助操作席",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-411",
+      "employeeDisplayName": "人员411（临时示例）",
+      "officialStationSlotId": "C03",
+      "stationLabel": "安全监视席",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-522",
+      "employeeDisplayName": "人员522（临时示例）",
+      "officialStationSlotId": "C04",
+      "stationLabel": "设备监视席",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-613",
+      "employeeDisplayName": "人员613（临时示例）",
+      "officialStationSlotId": "C05",
+      "stationLabel": "电力监视席",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    },
+    {
+      "employeeId": "E-714",
+      "employeeDisplayName": "人员714（临时示例）",
+      "officialStationSlotId": "C06",
+      "stationLabel": "巡检联络席",
+      "shiftWindowId": "W-D0-EVE",
+      "recordVersion": "roster-signed-v1",
+      "signedSourceId": "F01-SIGNED-ROSTER",
+      "queryStatus": "Ok"
+    }
+  ]
+}

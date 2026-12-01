@@ -1,0 +1,198 @@
+{
+  "room_id": "DispatchArchiveRoom",
+  "style_version": "CleanNoNoise_MergedDesk_V3",
+  "room_name": "调度档案室（右上角密集档案柜 + 无噪点一体化密码译码器书桌）",
+  "floor_tiles_size": [
+    12,
+    8
+  ],
+  "back_wall_rows_preview_only": 2,
+  "tile_size_px": 32,
+  "unity_ppu": 32,
+  "canvas_1x_px": [
+    384,
+    320
+  ],
+  "unity_coordinate_convention": "Origin (0, 0) is bottom-left corner of the 12x8 walkable interior floor. Keep existing Dispatch Archive Room background wall & floor Tilemap intact; only replace interior facilities.",
+  "instances": [
+    {
+      "id": "scattered_papers_desk",
+      "sprite": "scattered_papers.png",
+      "sorting_layer": "FloorDecals",
+      "sorting_order": 1,
+      "pivot": "Center",
+      "flip_x": false,
+      "interactable": false,
+      "pixel_top_left": [
+        152,
+        274
+      ],
+      "pixel_size": [
+        38,
+        27
+      ],
+      "unity_world_pos": [
+        5.3438,
+        1.0156
+      ],
+      "note": "一体化译码工作台左侧地面散落档案纸"
+    },
+    {
+      "id": "dispatch_vault_tl",
+      "sprite": "dispatch_vault_locker.png",
+      "sorting_layer": "Props",
+      "sorting_order": 12,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "interactable": false,
+      "pixel_top_left": [
+        18,
+        64
+      ],
+      "pixel_size": [
+        102,
+        79
+      ],
+      "unity_world_pos": [
+        2.1562,
+        5.5312
+      ],
+      "note": "左上角装甲双门调度保险柜"
+    },
+    {
+      "id": "relay_box_center",
+      "sprite": "relay_box_small.png",
+      "sorting_layer": "Props",
+      "sorting_order": 10,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "interactable": false,
+      "pixel_top_left": [
+        134,
+        112
+      ],
+      "pixel_size": [
+        36,
+        26
+      ],
+      "unity_world_pos": [
+        4.75,
+        5.6875
+      ],
+      "note": "中上偏左调度信号中继盒"
+    },
+    {
+      "id": "tape_reel_center",
+      "sprite": "tape_reel_unit.png",
+      "sorting_layer": "Props",
+      "sorting_order": 11,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "interactable": false,
+      "pixel_top_left": [
+        176,
+        112
+      ],
+      "pixel_size": [
+        36,
+        28
+      ],
+      "unity_world_pos": [
+        6.0625,
+        5.625
+      ],
+      "note": "中上偏右磁带解码录音副机"
+    },
+    {
+      "id": "archive_cabinet_hero_1",
+      "sprite": "archive_cabinet_main.png",
+      "sorting_layer": "Props",
+      "sorting_order": 13,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "interactable": true,
+      "pixel_top_left": [
+        224,
+        46
+      ],
+      "pixel_size": [
+        58,
+        109
+      ],
+      "unity_world_pos": [
+        7.9062,
+        5.1562
+      ],
+      "note": "右上角主体1：重型手摇密集档案柜（左）",
+      "interact_role": "dispatch_archive_vault"
+    },
+    {
+      "id": "archive_cabinet_hero_2",
+      "sprite": "archive_cabinet_main.png",
+      "sorting_layer": "Props",
+      "sorting_order": 14,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "interactable": true,
+      "pixel_top_left": [
+        300,
+        46
+      ],
+      "pixel_size": [
+        58,
+        109
+      ],
+      "unity_world_pos": [
+        10.2812,
+        5.1562
+      ],
+      "note": "右上角主体2：重型手摇密集档案柜（右）",
+      "interact_role": "dispatch_archive_vault"
+    },
+    {
+      "id": "archive_box_stack_bl",
+      "sprite": "archive_box_stack.png",
+      "sorting_layer": "Props",
+      "sorting_order": 15,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "interactable": false,
+      "pixel_top_left": [
+        24,
+        264
+      ],
+      "pixel_size": [
+        38,
+        39
+      ],
+      "unity_world_pos": [
+        1.3438,
+        0.5312
+      ],
+      "note": "左下角备用铁皮档案盒堆"
+    },
+    {
+      "id": "decoder_dispatch_desk_hero",
+      "sprite": "decoder_dispatch_desk_main.png",
+      "sorting_layer": "Props",
+      "sorting_order": 16,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "interactable": true,
+      "pixel_top_left": [
+        204,
+        223
+      ],
+      "pixel_size": [
+        140,
+        85
+      ],
+      "unity_world_pos": [
+        8.5625,
+        0.375
+      ],
+      "note": "下侧核心主体：纯正视无噪点一体化密码译码器+调度蓝图工作台（可交互）",
+      "interact_role": "cipher_decoder_and_blueprint_desk"
+    }
+  ]
+}

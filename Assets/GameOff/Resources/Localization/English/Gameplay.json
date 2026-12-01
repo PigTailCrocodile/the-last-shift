@@ -1,0 +1,646 @@
+{
+  "text": [
+    {
+      "source": "从这一回合重来",
+      "english": "Retry This Round"
+    },
+    {
+      "source": "回到开头",
+      "english": "Restart Shift"
+    },
+    {
+      "source": "门外等待",
+      "english": "Waiting Outside"
+    },
+    {
+      "source": "听不到指令",
+      "english": "Cannot Receive Orders"
+    },
+    {
+      "source": "睡着 · 换岗可避免",
+      "english": "Asleep · Shift Posts to Prevent"
+    },
+    {
+      "source": "待命",
+      "english": "On Standby"
+    },
+    {
+      "source": "已派 · ",
+      "english": "Assigned · "
+    },
+    {
+      "source": " · 门外受困",
+      "english": " · Locked Outside"
+    },
+    {
+      "source": "\n位置记录  ",
+      "english": "\nLocation Log  "
+    },
+    {
+      "source": "值班结算",
+      "english": "Shift Summary"
+    },
+    {
+      "source": "权限锁定，职员保持原岗。",
+      "english": "Access locked. The crew stays at their posts."
+    },
+    {
+      "source": "主角离开中控台，职员继续原岗。",
+      "english": "You left the Control desk. The crew stays at their posts."
+    },
+    {
+      "source": "四人已到岗，可确认排班。",
+      "english": "Four crew at their posts. Confirm the shift."
+    },
+    {
+      "source": "修理中控",
+      "english": "Repair Control"
+    },
+    {
+      "source": "继续值班",
+      "english": "Continue Shift"
+    },
+    {
+      "source": "本回合暂无仪表清单。",
+      "english": "No Instrument Room report this round."
+    },
+    {
+      "source": "恢复",
+      "english": "Restore"
+    },
+    {
+      "source": "复位",
+      "english": "Reset"
+    },
+    {
+      "source": "重启被拒",
+      "english": "Restart Denied"
+    },
+    {
+      "source": "左侧是待命职员，中间是五个岗位，右侧是中控数据。底部可查操作提示和日志。",
+      "english": "Crew on the left, five posts in the center, and Control readings on the right. Controls and the shift log are at the bottom."
+    },
+    {
+      "source": "手写档案未能读取。",
+      "english": "The handwritten roster could not be read."
+    },
+    {
+      "source": "岗位／手写工号",
+      "english": "Post / Handwritten Staff ID"
+    },
+    {
+      "source": "可到 F01 接入排班数据存放系统，核对同班次的原表。",
+      "english": "Connect to the F01 Shift Roster System to check the roster issued for this shift."
+    },
+    {
+      "source": "笔记原文",
+      "english": "Original Note"
+    },
+    {
+      "source": "检查笔迹",
+      "english": "Inspect Handwriting"
+    },
+    {
+      "source": "同期签发快照已就绪，可与手写表核对。",
+      "english": "The issued roster is ready to check against the handwritten copy."
+    },
+    {
+      "source": "接入前，请先查阅 F15 考勤板的手写排班表。",
+      "english": "Read the handwritten roster on the F15 Time & Shift Board first."
+    },
+    {
+      "source": "接入系统",
+      "english": "Connect"
+    },
+    {
+      "source": "这个系统里存着中控排班的原始记录。我得编个程序逐条核对，看看它和 F15 的手写表有没有出入。",
+      "english": "This system has the original Control shift roster. I'll write a program to check it row by row against the handwritten sheet in F15."
+    },
+    {
+      "source": "排班核查报告",
+      "english": "Shift Roster Check Report"
+    },
+    {
+      "source": "岗位",
+      "english": "Assignment"
+    },
+    {
+      "source": "F15 手写工号",
+      "english": "F15 Handwritten ID"
+    },
+    {
+      "source": "F01 原定工号",
+      "english": "F01 Original ID"
+    },
+    {
+      "source": "核查结果",
+      "english": "Check Result"
+    },
+    {
+      "source": "已抄录",
+      "english": "Transcribed"
+    },
+    {
+      "source": "抄录核查与签发原表",
+      "english": "Save Report and Issued Roster"
+    },
+    {
+      "source": "一致",
+      "english": "Match"
+    },
+    {
+      "source": "岗位不符",
+      "english": "Assignment Mismatch"
+    },
+    {
+      "source": "未核实",
+      "english": "Unverified"
+    },
+    {
+      "source": "未能核实",
+      "english": "Unverifiable"
+    },
+    {
+      "source": "能核实的岗位都对得上。还有几条记录缺少有效的签发依据，我先记作未核实。",
+      "english": "The assignments I can check all match. A few rows lack an issued record. I'll mark them unverified."
+    },
+    {
+      "source": "这班的工号都对得上。我把核查结果和签发原表一起抄下来。",
+      "english": "Every staff ID matches for this shift. I'll copy the results and the issued roster."
+    },
+    {
+      "source": "靠近看，工号下面还有一道旧笔痕。把这一栏和通讯终端的记录放在一起核对。",
+      "english": "Look closely. There's an older mark under that ID. Compare this entry with the Comms Terminal."
+    },
+    {
+      "source": "\n交接备注记载艾寇已连续值班约 24 小时。",
+      "english": "\nThe handover note says Eko had been on duty for about 24 hours straight."
+    },
+    {
+      "source": "没有可核查的手写排班记录。",
+      "english": "No handwritten shift roster is available to check."
+    },
+    {
+      "source": "先将「当点击核对」接到程序开头。",
+      "english": "Put When Check Clicked at the start of the program."
+    },
+    {
+      "source": "达到运行上限，请检查重复次数和序号。",
+      "english": "Step limit reached. Check the loop count and index."
+    },
+    {
+      "source": "开始核对。",
+      "english": "Starting the check."
+    },
+    {
+      "source": "序号 = 1",
+      "english": "Index = 1"
+    },
+    {
+      "source": "给重复块接入「序号」，并先将序号设为 1。",
+      "english": "Connect Index to the loop and set it to 1 first."
+    },
+    {
+      "source": "重复体内的序号没有前进。",
+      "english": "The loop body did not advance the index."
+    },
+    {
+      "source": "读取列表需要有效的「序号」。",
+      "english": "A valid Index is required to read from the list."
+    },
+    {
+      "source": "读取 ",
+      "english": "Reading "
+    },
+    {
+      "source": "请用「读取当前采样」选取并读取右侧样本。",
+      "english": "Use Read Selected Sample to load the sample on the right."
+    },
+    {
+      "source": "请在右侧选择一条手写工号记录。",
+      "english": "Select a handwritten staff ID on the right."
+    },
+    {
+      "source": "选中工号 ",
+      "english": "Selected Staff ID "
+    },
+    {
+      "source": "请在右侧选择一条采样。",
+      "english": "Select a sample on the right."
+    },
+    {
+      "source": "请先取选中工号或读取列表中的一项。",
+      "english": "Get the selected staff ID or read a list item first."
+    },
+    {
+      "source": "条件成立。",
+      "english": "Condition true."
+    },
+    {
+      "source": "条件不成立。",
+      "english": "Condition false."
+    },
+    {
+      "source": "岗位未核实，本行跳过比较分支。",
+      "english": "Assignment unverified. Skipping this row's comparison."
+    },
+    {
+      "source": "标记结果前，需要查询并比较本行岗位。",
+      "english": "Look up and compare this row before flagging it."
+    },
+    {
+      "source": "记录异常时间 ",
+      "english": "Log anomaly time "
+    },
+    {
+      "source": "标记岗位不一致。",
+      "english": "Assignment mismatch flagged."
+    },
+    {
+      "source": "记录为未核实。",
+      "english": "Marked unverified."
+    },
+    {
+      "source": "序号 = ",
+      "english": "Index = "
+    },
+    {
+      "source": "提交本次核查结果。",
+      "english": "Submit the results of this check."
+    },
+    {
+      "source": "F01 原始岗位 ",
+      "english": "Original F01 assignment "
+    },
+    {
+      "source": "F01 未返回有效岗位。",
+      "english": "F01 returned no valid assignment."
+    },
+    {
+      "source": "接入比较条件，并先读取右侧采样或列表项。",
+      "english": "Connect a comparison. First read a selected sample or a list item."
+    },
+    {
+      "source": "条件需要接入判断，并先查询本行工号。",
+      "english": "Connect a condition and look up this row's ID first."
+    },
+    {
+      "source": "比较的两端需要接入采样值和警戒阈值。",
+      "english": "Connect the sample value and alert threshold as the two inputs."
+    },
+    {
+      "source": "岗位比较的两端应分别接入 F01 原始岗位和 F15 手写岗位。",
+      "english": "Compare the original F01 assignment with the handwritten F15 assignment."
+    },
+    {
+      "source": "该条采样无法进行数值比较。",
+      "english": "This sample cannot be compared numerically."
+    },
+    {
+      "source": "本次运行没有检查任何采样。",
+      "english": "No samples were checked on this run."
+    },
+    {
+      "source": "本次运行没有核对任何工号。",
+      "english": "No staff IDs were checked on this run."
+    },
+    {
+      "source": "本次比较正确。",
+      "english": "Comparison correct."
+    },
+    {
+      "source": "排班编程 / F01 中控排班系统",
+      "english": "Shift Roster Programming / F01 Control"
+    },
+    {
+      "source": "异常检测 / F04 柴油机黑匣子",
+      "english": "Anomaly Detection / F04 Diesel Black Box"
+    },
+    {
+      "source": "积木不能接到这里。",
+      "english": "That block doesn't connect here."
+    },
+    {
+      "source": "已连接 ",
+      "english": "Connected "
+    },
+    {
+      "source": "已移除积木及其内部连接。",
+      "english": "Block and nested connections removed."
+    },
+    {
+      "source": "程序已重置。",
+      "english": "Program reset."
+    },
+    {
+      "source": "已选择采样。「读取当前采样」会读取这条记录。",
+      "english": "Sample selected. Read Selected Sample will load it."
+    },
+    {
+      "source": "已选择工号。运行时由「获取当前选中工号」读取这一行。",
+      "english": "Staff ID selected. Get Selected Staff ID will read this row when the program runs."
+    },
+    {
+      "source": "条采样。",
+      "english": "samples."
+    },
+    {
+      "source": "行。",
+      "english": "rows."
+    },
+    {
+      "source": "核查完成。已恢复三条历史记录，并加入时间线。",
+      "english": "Check complete. Three historical records have been recovered and added to the Timeline."
+    },
+    {
+      "source": "选择一条采样，用「读取当前采样」加载；循环内可用「读取列表第 N 项」。达到或超过阈值时记录时间。",
+      "english": "Select a sample and use Read Selected Sample. In a loop, use Read Item N. Log the time when the value reaches or exceeds the threshold."
+    },
+    {
+      "source": "选一条工号逐次运行，或把核查步骤接入重复积木。",
+      "english": "Select one staff ID at a time, or shift the check steps into a loop."
+    },
+    {
+      "source": "程序已自动核对全部工号。",
+      "english": "The program checked every staff ID automatically."
+    },
+    {
+      "source": "所有工号都核对完了。",
+      "english": "Every staff ID has been checked."
+    },
+    {
+      "source": "未核实的记录已列在报告中。",
+      "english": "Unverified rows are listed in the report."
+    },
+    {
+      "source": "两份记录一致。",
+      "english": "Both records match."
+    },
+    {
+      "source": "状态",
+      "english": "Status"
+    },
+    {
+      "source": "训练采样 · 选择一项",
+      "english": "Practice Samples · Select One"
+    },
+    {
+      "source": "手动选择工号",
+      "english": "Select Staff ID Manually"
+    },
+    {
+      "source": "拖放或点选连接\n右键移除积木",
+      "english": "Shift blocks into place or click to connect\nRight-click to remove"
+    },
+    {
+      "source": "重置",
+      "english": "Reset"
+    },
+    {
+      "source": "单步",
+      "english": "Step"
+    },
+    {
+      "source": "暂停",
+      "english": "Pause"
+    },
+    {
+      "source": "已暂停。可单步查看或继续运行。",
+      "english": "Paused. Step through or continue running."
+    },
+    {
+      "source": "恢复记录",
+      "english": "Recover Records"
+    },
+    {
+      "source": "核查报告",
+      "english": "Check Report"
+    },
+    {
+      "source": "进阶与辅助",
+      "english": "Advanced & Helper Blocks"
+    },
+    {
+      "source": "检测积木齐全",
+      "english": "Scan blocks ready"
+    },
+    {
+      "source": "排班积木齐全",
+      "english": "Roster blocks ready"
+    },
+    {
+      "source": "选中 ",
+      "english": "Selected "
+    },
+    {
+      "source": "接入积木",
+      "english": "Connect Block"
+    },
+    {
+      "source": "序号输入",
+      "english": "Index Input"
+    },
+    {
+      "source": "重复执行",
+      "english": "Repeat"
+    },
+    {
+      "source": "左侧数值",
+      "english": "Left Value"
+    },
+    {
+      "source": "左侧岗位",
+      "english": "Left Assignment"
+    },
+    {
+      "source": "右侧数值",
+      "english": "Right Value"
+    },
+    {
+      "source": "右侧岗位",
+      "english": "Right Assignment"
+    },
+    {
+      "source": "异常已记录",
+      "english": "Anomaly Logged"
+    },
+    {
+      "source": "不一致",
+      "english": "Mismatch"
+    },
+    {
+      "source": "待核查",
+      "english": "Unchecked"
+    },
+    {
+      "source": "（临时示例）",
+      "english": "(Provisional)"
+    },
+    {
+      "source": "无冲突",
+      "english": "No Conflicts"
+    },
+    {
+      "source": "单一冲突",
+      "english": "One Conflict"
+    },
+    {
+      "source": "不一致位置改变",
+      "english": "Mismatch Moved"
+    },
+    {
+      "source": "乱序和多处异常",
+      "english": "Shuffled with Multiple Anomalies"
+    },
+    {
+      "source": "通讯不可用",
+      "english": "Comms Unavailable"
+    },
+    {
+      "source": "同工号的两行",
+      "english": "Same Staff ID on Two Rows"
+    },
+    {
+      "source": "行",
+      "english": "Rows"
+    },
+    {
+      "source": "训练纸表",
+      "english": "Practice Sheet"
+    },
+    {
+      "source": "训练版",
+      "english": "Practice Version"
+    },
+    {
+      "source": "-原",
+      "english": "-original"
+    },
+    {
+      "source": "早班",
+      "english": "Early Shift"
+    },
+    {
+      "source": "训练档案",
+      "english": "Practice Archive"
+    },
+    {
+      "source": "未通过。 ",
+      "english": " Failed. "
+    },
+    {
+      "source": "各组测试通过。",
+      "english": "All sample sets passed."
+    },
+    {
+      "source": "一档已启用。移动略微加快，辐射开始积累。",
+      "english": "Shifted into Gear 1. You move a little faster and radiation begins to build."
+    },
+    {
+      "source": "二档已启用。感知增强，辐射积累加快。",
+      "english": "Shifted into Gear 2. Senses sharpen and radiation builds faster."
+    },
+    {
+      "source": "感知已离体。肉身留在原处，按 R 回收感知。",
+      "english": "Your senses have left your body. Press R to recall them."
+    },
+    {
+      "source": "感知可以快速探索，但辐射积累正在加快。",
+      "english": "Projected senses move fast and radiation is rising faster."
+    },
+    {
+      "source": "感知回收完成。肉身控制恢复。",
+      "english": "Senses recalled. You have control of your body again."
+    },
+    {
+      "source": "辐射警告：使用能力会继续积累辐射。",
+      "english": "Radiation Warning: Using abilities keeps raising your exposure."
+    },
+    {
+      "source": "辐射危险：请尽快回收感知或退出当前挡位。",
+      "english": "High Radiation: Recall your senses or shift out of the current gear."
+    },
+    {
+      "source": "请先按 R 回收感知。",
+      "english": "Press R to recall your senses first."
+    },
+    {
+      "source": "感知连接中断，已回收至肉身。",
+      "english": "Sensory link lost. You've returned to your body."
+    }
+  ],
+  "templates": [
+    {
+      "source": "第 {0} 回合",
+      "english": "Round {0}"
+    },
+    {
+      "source": "还有 {0} 名职员待派。",
+      "english": "{0} crew members need assignments."
+    },
+    {
+      "source": "已核查 {0} 行　 一致 {1}　",
+      "english": "Checked {0} rows   Match {1}　"
+    },
+    {
+      "source": "不一致 {0}　 未核实 {1}",
+      "english": "Mismatch {0}   Unverified {1}"
+    },
+    {
+      "source": "{0}的签发工号是 {1}，现场表却写成了 {2}。这栏被改过，签发原表还保留着原定安排。",
+      "english": "{0} was issued to {1}, but the posted roster names {2}. That entry was changed. The issued roster still has the original shift assignment."
+    },
+    {
+      "source": "现场班表有 {0} 个岗位和签发原表对不上。我把改动的岗位和原定工号都记下来。",
+      "english": "{0} posts differ between the posted roster and the issued roster. I'll record the changed posts and the original staff IDs."
+    },
+    {
+      "source": "{0} 原定 {1}",
+      "english": "{0} originally assigned to {1}"
+    },
+    {
+      "source": "已核查 {0} 条手写工号，岗位均与同期原表一致。",
+      "english": "Checked {0} handwritten IDs. All assignments match the issued roster for this shift."
+    },
+    {
+      "source": "F15 手写 {0}，F01 原定 {1}。",
+      "english": "F15 posted {0}, F01 originally assigned {1}."
+    },
+    {
+      "source": "{0} · {1} · {2}\n签发原表为调班前快照。\n",
+      "english": "{0} · {1} · {2}\nThe issued roster is a snapshot from before the shift change.\n"
+    },
+    {
+      "source": "{0} · {1} 现场张贴\n",
+      "english": "{0} · {1} posted on site\n"
+    },
+    {
+      "source": "第 {0} 行 / {1}",
+      "english": "Row {0} / {1}"
+    },
+    {
+      "source": "{0} · 读数 {1} · 阈值 {2}",
+      "english": "{0} · Reading {1} · Threshold {2}"
+    },
+    {
+      "source": "{0} 的比较结果有误或缺少标记。",
+      "english": "The result for {0} is incorrect or missing a flag."
+    },
+    {
+      "source": "本次结果已保存。已核查 {0}/{1} ",
+      "english": "Results saved. Checked {0}/{1} "
+    },
+    {
+      "source": "发现 {0} 个岗位与签发原表不符。可在核查报告对照原定安排。",
+      "english": "{0} posts differ from the issued roster. Open the check report to see the original assignments."
+    },
+    {
+      "source": "积木库 {0}/{1}",
+      "english": "Blocks {0}/{1}"
+    },
+    {
+      "source": "已核查  {0} / {1}",
+      "english": "Checked  {0} / {1}"
+    }
+  ]
+}

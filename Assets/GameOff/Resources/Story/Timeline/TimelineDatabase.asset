@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55a85bea87a2ec749aadf2fd1ba500d1, type: 3}
+  m_Name: TimelineDatabase
+  m_EditorClassIdentifier: 
+  showLockedNodes: 1
+  hiddenEventIds:
+  - airlock_inner
+  entries:
+  - eventId: grid_cut
+    title: "\u5916\u90E8\u4F9B\u7535\u4E2D\u65AD"
+    subtitle: "F04 \xB7 \u7535\u7F51\u4E2D\u65AD"
+    iconPath: Icons/icon_gear
+    side: 1
+    rewindTargetId: 
+    markupEvidence: NOTE_F04_GRID_LOSS
+    detailMarkup: "\u5730\u9707\u5BFC\u81F4[[term:GRID|\u5916\u90E8\u7535\u7F51]]\u7EBF\u8DEF\u65AD\u5F00\u3002"
+    terms:
+    - id: GRID
+      label: "\u5916\u90E8\u7535\u7F51"
+      tooltip: "\u80FD\u6E90\u6765\u6E90\u7B14\u8BB0"
+      enabled: 1
+  - eventId: diesel_takeover
+    title: "\u67F4\u6CB9\u673A\u63A5\u66FF\u4F9B\u7535"
+    subtitle: "F04 \xB7 \u5382\u623F\u6062\u590D\u6301\u7EED\u4F9B\u7535"
+    iconPath: Icons/icon_gear
+    side: 2
+    rewindTargetId: 
+    markupEvidence: NOTE_F04_DIESEL_ACTIVE
+    detailMarkup: "[[term:F04|F04 \u67F4\u6CB9\u673A\u623F]]\u7684\u5907\u7528\u673A\u7EC4\u63A5\u66FF\u540E\uFF0C\u5382\u623F\u83B7\u5F97\u6301\u7EED\u4F9B\u7535\u3002"
+    terms:
+    - id: F04
+      label: "F04 \u67F4\u6CB9\u673A\u623F"
+      tooltip: "\u67F4\u6CB9\u673A\u623F\u8BE6\u60C5"
+      enabled: 1
+  - eventId: buffer_block
+    title: "B \u6CF5\u8F93\u51FA\u88AB\u7981\u6B62"
+    subtitle: "F06 \xB7 \u8FDC\u7A0B\u547D\u4EE4"
+    iconPath: Icons/icon_gear
+    side: 1
+    rewindTargetId: RW_F06_1810
+    markupEvidence: RESULT_INFER_B_STOP
+    detailMarkup: "\u6d41\u91cf\u66f2\u7ebf\u5728 D0 18:10 \u4e0b\u8dcc\u540e\u91cd\u65b0\u7a33\u5b9a\u3002\u7ed3\u5408\u64cd\u4f5c\u65e5\u5fd7\uff0c\u53ef\u786e\u8ba4 [[term:PB|P-B \u7f13\u51b2\u5242\u6cf5]] \u5f53\u65f6\u7531 [[term:REMOTE|\u8fdc\u7a0b\u63a7\u5236\u4f1a\u8bdd]] \u505c\u8fd0\uff0cA \u8def\u4ecd\u6709\u8f93\u51fa\u3002"
+    terms:
+    - id: PB
+      label: "P-B \u7F13\u51B2\u5242\u6CF5"
+      tooltip: "\u5173\u8054\u6CF5\u72B6\u6001"
+      enabled: 1
+    - id: REMOTE
+      label: "\u8FDC\u7A0B\u63A7\u5236\u4F1A\u8BDD"
+      tooltip: "\u5173\u8054\u5BA1\u8BA1\u8BC1\u636E"
+      enabled: 1
+  - eventId: phase_initial
+    title: "\u76F8\u4F4D\u6E29\u5EA6\u5F02\u5E38"
+    subtitle: "F16 \u00b7 \u76f8\u4f4d\u4e3b\u673a\u68c0\u4fee\u65e5\u5fd7"
+    iconPath: Icons/icon_evidence
+    side: 2
+    rewindTargetId: RW_F16_1816
+    markupEvidence: NOTE_F16_TEMP_EARLY
+    detailMarkup: "\u68c0\u4fee\u65e5\u5fd7\u8bb0\u5f55\u4e86\u76f8\u4f4d\u7cfb\u7edf\u7684[[term:TEMP|\u9996\u6b21\u6e29\u5ea6\u5f02\u5e38]]\u3002"
+    terms:
+    - id: TEMP
+      label: "\u9996\u6B21\u6E29\u5EA6\u5F02\u5E38"
+      tooltip: "\u5173\u8054\u76f8\u4f4d\u4e3b\u673a\u68c0\u4fee\u65e5\u5fd7"
+      enabled: 1
+  - eventId: handoff
+    title: "\u5317\u4FA7\u8D70\u5ECA\u4F1A\u9762"
+    subtitle: "J0 \xB7 \u5386\u53F2\u89C2\u5BDF"
+    iconPath: Icons/icon_journal
+    side: 1
+    rewindTargetId: RW_F16_1824
+    markupEvidence: NOTE_F16_MEETING
+    detailMarkup: "[[term:HOWARD|\u970D\u534E\u5FB7]]\u544A\u8BC9[[term:VICTOR|\u7EF4\u514B\u6258]]\uFF0C\u4ED6\u6765
+      F16 \u68C0\u67E5\u6E29\u5EA6\u5F02\u5E38\u3002"
+    terms:
+    - id: HOWARD
+      label: "\u970D\u534E\u5FB7"
+      tooltip: "\u4EBA\u7269\u6863\u6848"
+      enabled: 1
+    - id: VICTOR
+      label: "\u7EF4\u514B\u6258"
+      tooltip: "\u4EBA\u7269\u6863\u6848"
+      enabled: 1
+  - eventId: diesel_failure
+    title: "\u67F4\u6CB9\u4F9B\u7535\u5931\u6548"
+    subtitle: "F04 / F06 \xB7 \u5EF6\u8FDF\u6545\u969C"
+    iconPath: Icons/icon_gear
+    side: 2
+    rewindTargetId: 
+    markupEvidence: NOTE_F04_DELAYED_FAILURE
+    detailMarkup: "[[term:DIESEL|\u67F4\u6CB9\u673A]]\u53D1\u751F\u5EF6\u8FDF\u6545\u969C\uFF0C\u5382\u623F\u6301\u7EED\u4F9B\u7535\u4E2D\u65AD\u3002\u5F53\u65F6\u672A\u5F55\u5F97\u65B0\u7684\u5730\u9707\u4E8B\u4EF6\u3002"
+    terms:
+    - id: DIESEL
+      label: "\u67F4\u6CB9\u673A"
+      tooltip: "\u67F4\u6CB9\u673A\u72B6\u6001\u6863\u6848"
+      enabled: 1
+  - eventId: airlock_inner
+    title: "\u6C14\u95F8\u5185\u95E8\u8BA4\u8BC1\u53D7\u963B"
+    subtitle: "F16 \xB7 \u6C14\u95F8\u8BB0\u5F55"
+    iconPath: Icons/icon_evidence
+    side: 1
+    rewindTargetId: RW_F16_0318
+    markupEvidence: NOTE_F16_INNER_DENIED
+    detailMarkup: "[[term:AIRLOCK|\u6C14\u95F8\u5185\u95E8]]\u6307\u7EB9\u9A8C\u8BC1\u62D2\u7EDD\u3002\u53CC\u95E8\u4E92\u9501\uFF0C\u8BB0\u5F55\u6CA1\u6709\u663E\u793A\u970D\u534E\u5FB7\u901A\u8FC7\u5185\u95E8\u3002"
+    terms:
+    - id: AIRLOCK
+      label: "\u6C14\u95F8\u5185\u95E8"
+      tooltip: "\u5B9A\u4F4D\u95E8\u7981\u8BB0\u5F55"
+      enabled: 1
+  - eventId: phase_second
+    title: "F16 \u7B2C\u4E8C\u6B21\u5F02\u5E38"
+    subtitle: "C05 \xB7 \u4E3B\u673A\u955C\u50CF"
+    iconPath: Icons/icon_evidence
+    side: 2
+    rewindTargetId: RW_F16_0320
+    markupEvidence: NOTE_F16_SECOND_EVENT
+    detailMarkup: "C05 \u7684[[term:PHASE|\u76F8\u4F4D\u4E3B\u673A]]\u955C\u50CF\u8BB0\u5F55\u4E86\u4E00\u6B21\u65B0\u7684\u4E25\u91CD\u5F02\u5E38\u3002\u65E5\u5FD7\u6CA1\u6709\u8BB0\u5F55\u64CD\u4F5C\u4EBA\u3002"
+    terms:
+    - id: PHASE
+      label: "\u76F8\u4F4D\u4E3B\u673A"
+      tooltip: "\u8BBE\u5907\u8BB0\u5F55"
+      enabled: 1
+  - eventId: eko_approval
+    title: "\u827E\u5BC7\u6700\u7EC8\u6279\u51C6"
+    subtitle: "F01 \xB7 \u4EBA\u5DE5\u5BA1\u6279"
+    iconPath: Icons/icon_journal
+    side: 1
+    rewindTargetId: RW_F01_0540
+    markupEvidence: NOTE_F01_APPROVAL
+    detailMarkup: "\u64CD\u4F5C\u5458 [[term:AIKO|\u827E\u5BC7]]\uFF08EKO\uFF09\uFF5C\u8BF7\u6C42\u7C7B\u578B
+      \u6700\u7EC8\u5E94\u6025\u6CE8\u5165\uFF5C\u7ED3\u679C [[term:REQUEST|\u5DF2\u6279\u51C6\uFF0C\u4EBA\u5DE5\u7B7E\u540D\u6709\u6548]]\u3002"
+    terms:
+    - id: AIKO
+      label: "\u827E\u5BC7"
+      tooltip: "\u4EBA\u7269\u6863\u6848"
+      enabled: 1
+    - id: REQUEST
+      label: "\u4EBA\u5DE5\u7B7E\u540D"
+      tooltip: "\u76F8\u5173\u5BA1\u8BA1"
+      enabled: 1

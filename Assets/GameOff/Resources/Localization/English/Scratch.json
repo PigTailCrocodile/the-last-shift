@@ -1,0 +1,826 @@
+{
+  "text": [
+    {
+      "source": "让维修机器人执行「",
+      "english": "Tell the maintenance robot to run "
+    },
+    {
+      "source": "」。放进分支的动作槽。",
+      "english": ". Put this block in the branch action slot."
+    },
+    {
+      "source": "记录故障  ←",
+      "english": "Record Fault  ←"
+    },
+    {
+      "source": "按故障选择维修动作",
+      "english": "Select the repair that matches the fault"
+    },
+    {
+      "source": "三分支维修判断",
+      "english": "Three-way Repair Check"
+    },
+    {
+      "source": "记录检测结果",
+      "english": "Record Sensor Result"
+    },
+    {
+      "source": "请求启动水泵",
+      "english": "Request Pump Start"
+    },
+    {
+      "source": "给有独立供电的水泵发送启动指令。此配电箱的断线维修用不上它。",
+      "english": "Sends a start command to a pump with its own supply. This cable repair does not need it."
+    },
+    {
+      "source": "广播故障告警",
+      "english": "Broadcast Fault Warning"
+    },
+    {
+      "source": "把设备告警发给监听终端。它可以报告故障，无法接好线路。",
+      "english": "Sends a warning to listening terminals. It can report a fault, but it cannot fix a wire."
+    },
+    {
+      "source": "发现模块",
+      "english": "Discover Modules"
+    },
+    {
+      "source": "拖动积木连接程序  ·  可用插槽亮起  ·  右键移除已放置积木",
+      "english": "Shift blocks into place  ·  Valid slots light up  ·  Right-click to remove"
+    },
+    {
+      "source": "  ·  参考",
+      "english": "  ·  Reference"
+    },
+    {
+      "source": "去思维回响发现更多模块",
+      "english": "Discover more modules in Thought Echoes"
+    },
+    {
+      "source": "维修积木齐全，可以运行程序",
+      "english": "All repair blocks ready. You can run the program."
+    },
+    {
+      "source": "运行中…",
+      "english": "Running…"
+    },
+    {
+      "source": "执行错误",
+      "english": "Runtime Error"
+    },
+    {
+      "source": "结构错误",
+      "english": "Structure Error"
+    },
+    {
+      "source": "诊断中…（第 ",
+      "english": "Diagnosing… (Trial "
+    },
+    {
+      "source": " 轮）",
+      "english": ")"
+    },
+    {
+      "source": "故障类型 ← ",
+      "english": "Fault type ← "
+    },
+    {
+      "source": "三轮测试通过",
+      "english": "All three tests passed"
+    },
+    {
+      "source": "故障类型 = 三轮全部匹配",
+      "english": "Fault types matched in all three tests"
+    },
+    {
+      "source": "语义错误",
+      "english": "Logic Error"
+    },
+    {
+      "source": "等待运行",
+      "english": "Ready to run"
+    },
+    {
+      "source": "故障类型 = —",
+      "english": "Fault type = —"
+    },
+    {
+      "source": "测试 0 / 3",
+      "english": "Tests 0 / 3"
+    },
+    {
+      "source": "接头脱落",
+      "english": "Loose Connector"
+    },
+    {
+      "source": "线束中段断裂",
+      "english": "Severed Wire Harness"
+    },
+    {
+      "source": "连接桥损坏",
+      "english": "Damaged Terminal Bridge"
+    },
+    {
+      "source": "未知故障",
+      "english": "Unknown Fault"
+    },
+    {
+      "source": "重新连接插头",
+      "english": "Reconnect Plug"
+    },
+    {
+      "source": "更换完整线束",
+      "english": "Replace Entire Harness"
+    },
+    {
+      "source": "第 ",
+      "english": "Trial "
+    },
+    {
+      "source": " 轮：—",
+      "english": ": —"
+    },
+    {
+      "source": "未执行维修",
+      "english": "No repair ran"
+    },
+    {
+      "source": " 轮：",
+      "english": ":"
+    },
+    {
+      "source": "测试失败",
+      "english": "Test Failed"
+    },
+    {
+      "source": "检测为【",
+      "english": "Detected ["
+    },
+    {
+      "source": "】，没有执行任何维修函数",
+      "english": "], but no repair function ran"
+    },
+    {
+      "source": "】，执行了多个维修函数",
+      "english": "], but several repair functions ran"
+    },
+    {
+      "source": "】，执行了【",
+      "english": "], ran ["
+    },
+    {
+      "source": "】，预期【",
+      "english": "], expected ["
+    },
+    {
+      "source": "请先确认总配电箱的现场故障。",
+      "english": "Identify the on-site fault at the main distribution panel first."
+    },
+    {
+      "source": "配电箱已修复，无需重复维修",
+      "english": "The distribution panel is already repaired."
+    },
+    {
+      "source": "工作区未绑定",
+      "english": "Workspace not connected"
+    },
+    {
+      "source": "维修动画未完成",
+      "english": "Repair animation did not finish"
+    },
+    {
+      "source": "总配电箱已修复，维护电源可读取历史档案。水泵仍受独立供电与许可限制。",
+      "english": "The distribution panel is repaired. Maintenance power can read the history. The pumps still use a separate supply and permits."
+    },
+    {
+      "source": "放入检测结果",
+      "english": "Insert Sensor Result"
+    },
+    {
+      "source": "放入故障判断",
+      "english": "Insert Fault Condition"
+    },
+    {
+      "source": "放入维修动作",
+      "english": "Insert Repair Action"
+    },
+    {
+      "source": "维修机器人",
+      "english": "Maintenance Robot"
+    },
+    {
+      "source": "故障原因还没查清，机器人暂时无法执行维修。",
+      "english": "The fault hasn't been identified. The robot cannot repair it yet."
+    },
+    {
+      "source": "角落里的维修机器人还在待机。",
+      "english": "The maintenance robot is still standing by in the corner."
+    },
+    {
+      "source": "先接上复核数归零和逐行循环，再组合条件与动作。",
+      "english": "Start by clearing the review count and looping over rows. Then connect conditions and actions."
+    },
+    {
+      "source": "每条正在使用的分支都需要一个条件和一个动作。",
+      "english": "Each active branch needs a condition and an action."
+    },
+    {
+      "source": "验证通过。可以将正式排班的复核标记记入笔记。",
+      "english": "Verified. You can record the official shift roster review flags in the Journal."
+    },
+    {
+      "source": "令复核数 = 0",
+      "english": "Set Review Count to 0"
+    },
+    {
+      "source": "逐行读取排班",
+      "english": "Read Roster Row by Row"
+    },
+    {
+      "source": "常规换班",
+      "english": "Regular Shift Change"
+    },
+    {
+      "source": "审批待核",
+      "english": "Approval Unverified"
+    },
+    {
+      "source": "标记本行，复核数 + 1",
+      "english": "Flag This Row, Review Count +1"
+    },
+    {
+      "source": "跳过本行",
+      "english": "Skip This Row"
+    },
+    {
+      "source": "排班检测 · Scratch",
+      "english": "Shift Roster Check · Scratch"
+    },
+    {
+      "source": "标记临时培训换班中，接班人连续工时达到阈值或审批待核的记录。",
+      "english": "In emergency training cover shifts, flag replacements whose duty hours reach the threshold or whose approval is unverified."
+    },
+    {
+      "source": "积木库",
+      "english": "Block Library"
+    },
+    {
+      "source": "从上到下检查。每行命中首条规则后进入下一行。",
+      "english": "Check from top to bottom. Move to the next row after the first matching rule."
+    },
+    {
+      "source": "已拿起「",
+      "english": "Picked up “"
+    },
+    {
+      "source": "」。点击右侧对应插槽。",
+      "english": "”. Click the matching slot on the right."
+    },
+    {
+      "source": "变量初值",
+      "english": "Initial Value"
+    },
+    {
+      "source": "循环入口",
+      "english": "Loop Start"
+    },
+    {
+      "source": "条件",
+      "english": "Condition"
+    },
+    {
+      "source": "动作",
+      "english": "Action"
+    },
+    {
+      "source": "可拖放积木，也可先选积木再点插槽。空手点击已放置积木可移除。",
+      "english": "Shift blocks into slots, or select a block then a slot. Click a placed block with nothing selected to remove it."
+    },
+    {
+      "source": "测试样本",
+      "english": "Test Samples"
+    },
+    {
+      "source": "运行测试",
+      "english": "Run Tests"
+    },
+    {
+      "source": "清空工作区",
+      "english": "Clear Workspace"
+    },
+    {
+      "source": "记录复核标记",
+      "english": "Save Review Flag"
+    },
+    {
+      "source": "上一组",
+      "english": "Previous"
+    },
+    {
+      "source": "下一组",
+      "english": "Next"
+    },
+    {
+      "source": "这块积木要接入相同类型的插槽。",
+      "english": "That block needs a slot of the same type."
+    },
+    {
+      "source": "工作区已清空。",
+      "english": "Workspace cleared."
+    },
+    {
+      "source": "F 查阅考勤排班板",
+      "english": "F Read Time & Shift Board"
+    },
+    {
+      "source": "考勤排班板",
+      "english": "Time & Shift Board"
+    },
+    {
+      "source": "排班板上还夹着一张手写表。",
+      "english": "A handwritten sheet is still clipped to the shift board."
+    },
+    {
+      "source": "这里贴的是现场工号。通讯终端也许还存着当时签发的那一份。",
+      "english": "These are the posted staff IDs. The Comms Terminal may hold the sheet issued for that shift."
+    },
+    {
+      "source": "这台终端显示着一份本机排班档案。",
+      "english": "This terminal is showing a local shift roster archive."
+    },
+    {
+      "source": "黑匣子的异常标记索引损坏，但原始采样仍在。",
+      "english": "The black box lost its anomaly flags, but the raw samples survived."
+    },
+    {
+      "source": "试着编写程序，找出超出警戒范围的数值。先用训练样本验证程序，真实供电记录要等索引恢复后才能读取。",
+      "english": "Write a program to find readings beyond the warning limit. Test it on practice samples first. Restore the index to recover the real power log."
+    },
+    {
+      "source": "在右栏选一条采样，接「读取当前采样」。用「大于或等于」比较读数与阈值，条件成立时记录采样时间。",
+      "english": "Pick a sample on the right and connect Read Selected Sample. Compare the value and threshold with Greater Than or Equal. Save the time if it matches."
+    },
+    {
+      "source": "隐藏测试未通过。采样和阈值会变化，请核对比较顺序、等于阈值的情况与异常记录。",
+      "english": "Hidden tests failed. Readings and thresholds vary. Check your comparison order, the equal case and how you log anomalies."
+    },
+    {
+      "source": "恢复记录 / F04 柴油机黑匣子",
+      "english": "Recovered Records / F04 Diesel Black Box"
+    },
+    {
+      "source": "供电切换与故障记录已加入笔记和时间线。",
+      "english": "Power changeover and fault records added to the Journal and Timeline."
+    },
+    {
+      "source": "查看时间线",
+      "english": "View Timeline"
+    },
+    {
+      "source": "机组已停转。黑匣子可尝试回放。",
+      "english": "The generator's stopped. The black box may still play back its records."
+    },
+    {
+      "source": "黑匣子已登记，可以重看或继续编程。",
+      "english": "Black box logged. You can read it again or continue programming."
+    },
+    {
+      "source": "查看检修登记",
+      "english": "View Service Register"
+    },
+    {
+      "source": "查看供电切换记录",
+      "english": "View Power Changeover Log"
+    },
+    {
+      "source": "异常值检测",
+      "english": "Detect Anomalies"
+    },
+    {
+      "source": "油污下隐约有一处反光。",
+      "english": "Something glints in the oil stain."
+    },
+    {
+      "source": "复查零件 A",
+      "english": "Reinspect Part A"
+    },
+    {
+      "source": "辨认油污中的条状件",
+      "english": "Identify the Strip in the Oil"
+    },
+    {
+      "source": "无状态变化",
+      "english": "No state change"
+    },
+    {
+      "source": "外壳有破损，里面的故障还看不清。",
+      "english": "The shell is damaged. I can't see the fault inside."
+    },
+    {
+      "source": "诊断读数不完整，暂时无法识别故障。",
+      "english": "The readings are incomplete. The fault can't be identified yet."
+    },
+    {
+      "source": "F 检查 MV-01",
+      "english": "F Inspect MV-01"
+    },
+    {
+      "source": "MV-01 混合总阀",
+      "english": "MV-01 Master Mixing Valve"
+    },
+    {
+      "source": "总阀的指示还看得清。",
+      "english": "The master valve's indicator is still legible."
+    },
+    {
+      "source": "关闭标记还在原位。",
+      "english": "The Closed marking is still in place."
+    },
+    {
+      "source": "需要先核实审批和那次历史交接。",
+      "english": "Verify the approval and the historical handoff first."
+    },
+    {
+      "source": "查事故报告目录",
+      "english": "Search Incident Report Directory"
+    },
+    {
+      "source": "再核对一下正式目录。",
+      "english": "Check the official directory again."
+    },
+    {
+      "source": "维护终端",
+      "english": "Maintenance Terminal"
+    },
+    {
+      "source": "F01 / 分区译码",
+      "english": "F01 / Partition Decoder"
+    },
+    {
+      "source": "F01 / 译码训练终端",
+      "english": "F01 / Decoder Training Terminal"
+    },
+    {
+      "source": "了解分区地址",
+      "english": "Understand Partition Addresses"
+    },
+    {
+      "source": "编写并测试译码程序",
+      "english": "Write and Test a Decoder"
+    },
+    {
+      "source": "译码验证完成",
+      "english": "Decoder Verified"
+    },
+    {
+      "source": "进阶：查看译码器内部逻辑",
+      "english": "Advanced: Inside the Decoder"
+    },
+    {
+      "source": "进入编程",
+      "english": "Open Programming"
+    },
+    {
+      "source": "返回进阶菜单",
+      "english": "Back to Advanced"
+    },
+    {
+      "source": "查看地址规则",
+      "english": "Address Rules"
+    },
+    {
+      "source": "返回完成页",
+      "english": "Back to Results"
+    },
+    {
+      "source": "测试程序",
+      "english": "Test Program"
+    },
+    {
+      "source": "查看程序",
+      "english": "View Program"
+    },
+    {
+      "source": "打开后台",
+      "english": "Open Back End"
+    },
+    {
+      "source": "与非门和低电平有效",
+      "english": "NAND and Active-Low Logic"
+    },
+    {
+      "source": "复用两个 2-4 模块",
+      "english": "Reuse Two 2-to-4 Modules"
+    },
+    {
+      "source": "片段排序与广播",
+      "english": "Sort and Broadcast Fragments"
+    },
+    {
+      "source": "返回",
+      "english": "Back"
+    },
+    {
+      "source": "测当前输出",
+      "english": "Test Current Output"
+    },
+    {
+      "source": "验证匹配与使能",
+      "english": "Verify Match and Enable"
+    },
+    {
+      "source": "分区编号 = A + B×2 + C×4",
+      "english": "Partition = A + B×2 + C×4"
+    },
+    {
+      "source": "切换右侧 A、B、C，每个输入可以是 0 或 1。\n例如 CBA=101，分区编号为 5，因此选中 Y5。",
+      "english": "Shift the A, B and C switches on the right between 0 and 1.\nFor CBA=101 the partition is 5, so Y5 is selected."
+    },
+    {
+      "source": "输入 CBA = ",
+      "english": "Input CBA = "
+    },
+    {
+      "source": "无分区选中",
+      "english": "No Partition Selected"
+    },
+    {
+      "source": "Y2 / 与非门匹配实验",
+      "english": "Y2 / NAND Address Match"
+    },
+    {
+      "source": "为 A、B、C 与 E 配置接线。不连接的输入不参与判断。",
+      "english": "Connect A, B, C and E. Unwired inputs do not affect the result."
+    },
+    {
+      "source": "取反",
+      "english": "Invert"
+    },
+    {
+      "source": "直接接入",
+      "english": "Direct"
+    },
+    {
+      "source": "未接",
+      "english": "Unwired"
+    },
+    {
+      "source": "低有效 · 0 选中",
+      "english": "Active Low · 0 Selects"
+    },
+    {
+      "source": "输出极性 · 点击切换",
+      "english": "Output Polarity · Click to Shift"
+    },
+    {
+      "source": "进阶 · 维护片段",
+      "english": "Advanced · Maintenance Fragments"
+    },
+    {
+      "source": "按地址排序",
+      "english": "Sort by Address"
+    },
+    {
+      "source": "按到达顺序",
+      "english": "Sort by Arrival"
+    },
+    {
+      "source": "发送完整记录",
+      "english": "Send Full Record"
+    },
+    {
+      "source": "仅预览",
+      "english": "Preview Only"
+    },
+    {
+      "source": "验证片段",
+      "english": "Verify Fragments"
+    },
+    {
+      "source": "当点击运行",
+      "english": "When Run Clicked"
+    },
+    {
+      "source": "清空输出",
+      "english": "Clear Output"
+    },
+    {
+      "source": "累加地址",
+      "english": "Add to Address"
+    },
+    {
+      "source": "按地址选中分区",
+      "english": "Select Partition by Address"
+    },
+    {
+      "source": "如果 · 否则",
+      "english": "If · Else"
+    },
+    {
+      "source": "输入地址匹配",
+      "english": "Input Address Matches"
+    },
+    {
+      "source": "选中分区 Y",
+      "english": "Select Partition Y"
+    },
+    {
+      "source": "使能 E = 1",
+      "english": "Enable E = 1"
+    },
+    {
+      "source": "调用两个 2-4 模块",
+      "english": "Call Two 2-to-4 Modules"
+    },
+    {
+      "source": "程序工作区",
+      "english": "Program Workspace"
+    },
+    {
+      "source": "拖动积木拼接 · 右键移除",
+      "english": "Shift blocks into place · Right-click to remove"
+    },
+    {
+      "source": "清空草稿",
+      "english": "Clear Draft"
+    },
+    {
+      "source": "拖入积木，搭建程序",
+      "english": "Shift blocks here to build the program"
+    },
+    {
+      "source": "拖入分支动作",
+      "english": "Shift branch actions here"
+    },
+    {
+      "source": "如果",
+      "english": "If"
+    },
+    {
+      "source": "判断条件",
+      "english": "Test Condition"
+    },
+    {
+      "source": "成立",
+      "english": "Then"
+    },
+    {
+      "source": "否则",
+      "english": "Else"
+    },
+    {
+      "source": "C=0→低组",
+      "english": "C=0 → Low Group"
+    },
+    {
+      "source": "C=0→高组",
+      "english": "C=0 → High Group"
+    },
+    {
+      "source": "现有审批记录已收录到调查笔记。",
+      "english": "Existing approval records were filed in the Journal."
+    },
+    {
+      "source": "译码器训练",
+      "english": "Decoder Training"
+    },
+    {
+      "source": "复查译码程序",
+      "english": "Review Decoder Program"
+    },
+    {
+      "source": "查看译码器",
+      "english": "View Decoder"
+    },
+    {
+      "source": "修复译码器",
+      "english": "Repair Decoder"
+    },
+    {
+      "source": "查看维护审计",
+      "english": "Open Maintenance Audit"
+    },
+    {
+      "source": "弧形审批台留有最后一次人工批准。F01 维修面板连接正式报告目录。",
+      "english": "The curved console saved the final manual approval. F01's maintenance panel connects to the official incident directory."
+    },
+    {
+      "source": "译码程序已验证并保存",
+      "english": "Decoder program verified and saved"
+    },
+    {
+      "source": "打开调查笔记",
+      "english": "Open Investigation Journal"
+    },
+    {
+      "source": "返回现场",
+      "english": "Return to Field"
+    },
+    {
+      "source": "维护审计",
+      "english": "Maintenance Audit"
+    },
+    {
+      "source": "选择分区查阅档案，读完后可继续查阅。",
+      "english": "Choose a partition. You can open the next one after reading."
+    },
+    {
+      "source": "提交阶段报告",
+      "english": "Submit Interim Report"
+    },
+    {
+      "source": "已收录",
+      "english": "Filed"
+    },
+    {
+      "source": "未读",
+      "english": "Unread"
+    },
+    {
+      "source": "返回分区",
+      "english": "Back to Partitions"
+    },
+    {
+      "source": "查设备技术档案",
+      "english": "Consult Engineering Archive"
+    },
+    {
+      "source": "设备技术档案",
+      "english": "Equipment Engineering Records"
+    },
+    {
+      "source": "调度档案室 · 工程图纸柜",
+      "english": "Dispatch Archive · Engineering Drawings Cabinet"
+    },
+    {
+      "source": "部件型号索引需要现场识别特征。",
+      "english": "Identify the part on site before looking up its model."
+    },
+    {
+      "source": "工程图纸",
+      "english": "Engineering Drawings"
+    },
+    {
+      "source": "维修记录",
+      "english": "Service Records"
+    },
+    {
+      "source": "F 查看 ",
+      "english": "F View "
+    },
+    {
+      "source": "工程图纸存放在这里，可用查询机找到对应档案。",
+      "english": "Engineering drawings are kept here. Use the archive terminal to find a matching record."
+    },
+    {
+      "source": "这里存放着设备维护记录。",
+      "english": "This cabinet holds equipment service records."
+    },
+    {
+      "source": "查询机当前未供电。",
+      "english": "The archive terminal has no power."
+    },
+    {
+      "source": "随身零件中没有这一件。",
+      "english": "This part isn't in your inventory."
+    },
+    {
+      "source": "索引里没有这个零件。零件已退回。",
+      "english": "That part isn't indexed. It has been returned to you."
+    }
+  ],
+  "templates": [
+    {
+      "source": "F 启动{0}",
+      "english": "F Start {0}"
+    },
+    {
+      "source": "{0}有漏报或误报。程序标记 {1} 行，预期 {2} 行。",
+      "english": "{0} has missed or false flags. The program flagged {1} rows. Expected {2}."
+    },
+    {
+      "source": "培训且（≥ {0} 小时或审批待核）",
+      "english": "Training and (≥ {0} hours or approval unverified)"
+    },
+    {
+      "source": "工时 ≥ {0}",
+      "english": "Duty Hours ≥ {0}"
+    },
+    {
+      "source": "{0}　{1} → {2}　{3} 小时　",
+      "english": "{0}　{1} → {2}　{3} hours　"
+    },
+    {
+      "source": "\n\n训练阈值为连续 {0} 小时。此表只用于检验程序。",
+      "english": "\n\nThe training threshold is {0} hours on duty. This table is only for program testing."
+    },
+    {
+      "source": "已验证 {0} / 16",
+      "english": "Verified {0} / 16"
+    },
+    {
+      "source": "分区 Y{0}",
+      "english": "Partition Y{0}"
+    }
+  ]
+}

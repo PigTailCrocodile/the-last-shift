@@ -1,0 +1,899 @@
+{
+  "room_id": "F04_DieselGenerator",
+  "style_version": "FrontView_LowPixel_V3",
+  "floor_tiles_size": [
+    20,
+    14
+  ],
+  "back_wall_rows": 2,
+  "tile_size_px": 32,
+  "unity_ppu": 32,
+  "canvas_1x_px": [
+    640,
+    512
+  ],
+  "unity_coordinate_convention": "Origin (0, 0) is bottom-left corner of the 20x14 floor. Floor tiles occupy (x: 0..19, y: 0..13) with centers at (x+0.5, y+0.5). Back wall tiles occupy (x: 0..19, y: 14..15).",
+  "wall_tile_grid_top_to_bottom": [
+    [
+      "1000012714.png",
+      "1000012715.png",
+      "1000012721.png",
+      "1000012715.png",
+      "1000012715.png",
+      "1000012714.png",
+      "1000012716.png",
+      "1000012720.png",
+      "1000012714.png",
+      "1000012715.png",
+      "1000012715.png",
+      "1000012721.png",
+      "1000012714.png",
+      "1000012714.png",
+      "1000012721.png",
+      "1000012715.png",
+      "1000012715.png",
+      "1000012714.png",
+      "1000012716.png",
+      "1000012716.png"
+    ],
+    [
+      "1000012714.png",
+      "1000012715.png",
+      "1000012714.png",
+      "1000012723.png",
+      "1000012721.png",
+      "1000012723.png",
+      "1000012715.png",
+      "1000012716.png",
+      "1000012721.png",
+      "1000012714.png",
+      "1000012723.png",
+      "1000012721.png",
+      "1000012714.png",
+      "1000012716.png",
+      "1000012716.png",
+      "1000012716.png",
+      "1000012716.png",
+      "1000012716.png",
+      "1000012716.png",
+      "1000012714.png"
+    ]
+  ],
+  "floor_tile_grid_top_to_bottom": [
+    [
+      "1000012718.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012717.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012717.png",
+      "1000012717.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012719.png"
+    ],
+    [
+      "1000012719.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012717.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012717.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012717.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012718.png"
+    ],
+    [
+      "1000012718.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012722.png"
+    ],
+    [
+      "1000012718.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012717.png"
+    ],
+    [
+      "1000012722.png",
+      "1000012717.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012717.png",
+      "1000012717.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012719.png"
+    ],
+    [
+      "1000012722.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012717.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012717.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012722.png"
+    ],
+    [
+      "1000012722.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012719.png"
+    ],
+    [
+      "1000012717.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012719.png"
+    ],
+    [
+      "1000012722.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012719.png"
+    ],
+    [
+      "1000012717.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012717.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012717.png",
+      "1000012719.png",
+      "1000012717.png"
+    ],
+    [
+      "1000012718.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012717.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012719.png"
+    ],
+    [
+      "1000012718.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012717.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012717.png"
+    ],
+    [
+      "1000012717.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012722.png",
+      "1000012717.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012719.png",
+      "1000012718.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012717.png",
+      "1000012717.png"
+    ],
+    [
+      "1000012717.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012718.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012717.png",
+      "1000012722.png",
+      "1000012718.png",
+      "1000012719.png",
+      "1000012719.png",
+      "1000012719.png"
+    ]
+  ],
+  "instances": [
+    {
+      "id": "puddle_gen_front_left",
+      "sprite": "oil_puddle.png",
+      "sorting_layer": "FloorDecals",
+      "sorting_order": 1,
+      "pivot": "Center",
+      "flip_x": false,
+      "pixel_top_left": [
+        208,
+        292
+      ],
+      "pixel_size": [
+        50,
+        27
+      ],
+      "unity_world_pos": [
+        7.2812,
+        6.4531
+      ],
+      "note": "主发电机左侧底座渗漏柴油滩"
+    },
+    {
+      "id": "puddle_gen_front_right",
+      "sprite": "oil_puddle.png",
+      "sorting_layer": "FloorDecals",
+      "sorting_order": 2,
+      "pivot": "Center",
+      "flip_x": true,
+      "pixel_top_left": [
+        382,
+        290
+      ],
+      "pixel_size": [
+        50,
+        27
+      ],
+      "unity_world_pos": [
+        12.7188,
+        6.5156
+      ],
+      "note": "主发电机右侧底座渗漏机油滩"
+    },
+    {
+      "id": "puddle_drum_spill",
+      "sprite": "oil_puddle.png",
+      "sorting_layer": "FloorDecals",
+      "sorting_order": 3,
+      "pivot": "Center",
+      "flip_x": false,
+      "pixel_top_left": [
+        64,
+        274
+      ],
+      "pixel_size": [
+        50,
+        27
+      ],
+      "unity_world_pos": [
+        2.7812,
+        7.0156
+      ],
+      "note": "横放油桶旁泄漏柴油滩"
+    },
+    {
+      "id": "diesel_generator_hero",
+      "sprite": "diesel_generator_main.png",
+      "sorting_layer": "Props",
+      "sorting_order": 25,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        194,
+        152
+      ],
+      "pixel_size": [
+        252,
+        147
+      ],
+      "unity_world_pos": [
+        10.0,
+        6.6562
+      ],
+      "note": "房间绝对视觉核心：正视图大型柴油发电机组"
+    },
+    {
+      "id": "switchboard_right_1",
+      "sprite": "power_switchboard.png",
+      "sorting_layer": "Props",
+      "sorting_order": 14,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        454,
+        6
+      ],
+      "pixel_size": [
+        67,
+        110
+      ],
+      "unity_world_pos": [
+        15.2344,
+        12.375
+      ],
+      "note": "右上靠墙大型高压配电柜1"
+    },
+    {
+      "id": "switchboard_right_2",
+      "sprite": "power_switchboard.png",
+      "sorting_layer": "Props",
+      "sorting_order": 15,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        528,
+        6
+      ],
+      "pixel_size": [
+        67,
+        110
+      ],
+      "unity_world_pos": [
+        17.5469,
+        12.375
+      ],
+      "note": "右上靠墙大型高压配电柜2"
+    },
+    {
+      "id": "drum_blue_1",
+      "sprite": "oil_drum_blue.png",
+      "sorting_layer": "Props",
+      "sorting_order": 10,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        16,
+        46
+      ],
+      "pixel_size": [
+        36,
+        54
+      ],
+      "unity_world_pos": [
+        1.0625,
+        12.875
+      ],
+      "note": "左上靠墙暗蓝柴油桶1"
+    },
+    {
+      "id": "drum_blue_2",
+      "sprite": "oil_drum_blue.png",
+      "sorting_layer": "Props",
+      "sorting_order": 11,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        54,
+        46
+      ],
+      "pixel_size": [
+        36,
+        54
+      ],
+      "unity_world_pos": [
+        2.25,
+        12.875
+      ],
+      "note": "左上靠墙暗蓝柴油桶2"
+    },
+    {
+      "id": "drum_red_1",
+      "sprite": "oil_drum_red.png",
+      "sorting_layer": "Props",
+      "sorting_order": 12,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        92,
+        46
+      ],
+      "pixel_size": [
+        36,
+        54
+      ],
+      "unity_world_pos": [
+        3.4375,
+        12.875
+      ],
+      "note": "左上靠墙暗红易燃油桶1"
+    },
+    {
+      "id": "drum_blue_3",
+      "sprite": "oil_drum_blue.png",
+      "sorting_layer": "Props",
+      "sorting_order": 17,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        20,
+        106
+      ],
+      "pixel_size": [
+        36,
+        54
+      ],
+      "unity_world_pos": [
+        1.1875,
+        11.0
+      ],
+      "note": "左侧前排暗蓝柴油桶3"
+    },
+    {
+      "id": "drum_red_2",
+      "sprite": "oil_drum_red.png",
+      "sorting_layer": "Props",
+      "sorting_order": 18,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        60,
+        110
+      ],
+      "pixel_size": [
+        36,
+        54
+      ],
+      "unity_world_pos": [
+        2.4375,
+        10.875
+      ],
+      "note": "左侧前排暗红易燃油桶2"
+    },
+    {
+      "id": "drum_red_3",
+      "sprite": "oil_drum_red.png",
+      "sorting_layer": "Props",
+      "sorting_order": 21,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        18,
+        212
+      ],
+      "pixel_size": [
+        36,
+        54
+      ],
+      "unity_world_pos": [
+        1.125,
+        7.6875
+      ],
+      "note": "中左备用暗红柴油桶3"
+    },
+    {
+      "id": "drum_lying_1",
+      "sprite": "oil_drum_lying.png",
+      "sorting_layer": "Props",
+      "sorting_order": 23,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        56,
+        248
+      ],
+      "pixel_size": [
+        52,
+        34
+      ],
+      "unity_world_pos": [
+        2.5625,
+        7.1875
+      ],
+      "note": "横放倾倒柴油桶"
+    },
+    {
+      "id": "jerrycan_1",
+      "sprite": "jerrycan_diesel.png",
+      "sorting_layer": "Props",
+      "sorting_order": 16,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        106,
+        124
+      ],
+      "pixel_size": [
+        24,
+        30
+      ],
+      "unity_world_pos": [
+        3.6875,
+        11.1875
+      ],
+      "note": "便携铁皮柴油桶1"
+    },
+    {
+      "id": "jerrycan_2",
+      "sprite": "jerrycan_diesel.png",
+      "sorting_layer": "Props",
+      "sorting_order": 24,
+      "pivot": "BottomCenter",
+      "flip_x": true,
+      "pixel_top_left": [
+        118,
+        268
+      ],
+      "pixel_size": [
+        24,
+        30
+      ],
+      "unity_world_pos": [
+        4.0625,
+        6.6875
+      ],
+      "note": "便携铁皮柴油桶2"
+    },
+    {
+      "id": "fuel_pump_main",
+      "sprite": "fuel_transfer_pump.png",
+      "sorting_layer": "Props",
+      "sorting_order": 20,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        134,
+        206
+      ],
+      "pixel_size": [
+        46,
+        35
+      ],
+      "unity_world_pos": [
+        4.9062,
+        8.4688
+      ],
+      "note": "油桶区与发电机之间的抽油泵与软管"
+    },
+    {
+      "id": "drip_tray_gen",
+      "sprite": "oil_drip_tray.png",
+      "sorting_layer": "Props",
+      "sorting_order": 27,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        284,
+        312
+      ],
+      "pixel_size": [
+        48,
+        31
+      ],
+      "unity_world_pos": [
+        9.625,
+        5.2812
+      ],
+      "note": "发电机正前方废油格栅接油盘"
+    },
+    {
+      "id": "cable_coil_1",
+      "sprite": "cable_coil.png",
+      "sorting_layer": "Props",
+      "sorting_order": 22,
+      "pivot": "Center",
+      "flip_x": false,
+      "pixel_top_left": [
+        472,
+        236
+      ],
+      "pixel_size": [
+        38,
+        32
+      ],
+      "unity_world_pos": [
+        15.3438,
+        8.125
+      ],
+      "note": "发电机右侧高压粗电缆盘1"
+    },
+    {
+      "id": "cable_coil_2",
+      "sprite": "cable_coil.png",
+      "sorting_layer": "Props",
+      "sorting_order": 19,
+      "pivot": "Center",
+      "flip_x": true,
+      "pixel_top_left": [
+        524,
+        134
+      ],
+      "pixel_size": [
+        38,
+        32
+      ],
+      "unity_world_pos": [
+        16.9688,
+        11.3125
+      ],
+      "note": "配电柜前方粗电缆盘2"
+    },
+    {
+      "id": "fire_extinguisher_1",
+      "sprite": "fire_extinguisher.png",
+      "sorting_layer": "Props",
+      "sorting_order": 13,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        604,
+        64
+      ],
+      "pixel_size": [
+        22,
+        37
+      ],
+      "unity_world_pos": [
+        19.2188,
+        12.8438
+      ],
+      "note": "右上墙角消防灭火器1"
+    },
+    {
+      "id": "fire_extinguisher_2",
+      "sprite": "fire_extinguisher.png",
+      "sorting_layer": "Props",
+      "sorting_order": 29,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        594,
+        400
+      ],
+      "pixel_size": [
+        22,
+        37
+      ],
+      "unity_world_pos": [
+        18.9062,
+        2.3438
+      ],
+      "note": "右下通道口消防灭火器2"
+    },
+    {
+      "id": "toolbox_1",
+      "sprite": "toolbox_industrial.png",
+      "sorting_layer": "Props",
+      "sorting_order": 28,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        476,
+        324
+      ],
+      "pixel_size": [
+        40,
+        24
+      ],
+      "unity_world_pos": [
+        15.5,
+        5.125
+      ],
+      "note": "发电机右前侧维修工具箱"
+    },
+    {
+      "id": "drum_blue_corner",
+      "sprite": "oil_drum_blue.png",
+      "sorting_layer": "Props",
+      "sorting_order": 30,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        18,
+        412
+      ],
+      "pixel_size": [
+        36,
+        54
+      ],
+      "unity_world_pos": [
+        1.125,
+        1.4375
+      ],
+      "note": "左下角备用暗蓝油桶"
+    },
+    {
+      "id": "drum_red_corner",
+      "sprite": "oil_drum_red.png",
+      "sorting_layer": "Props",
+      "sorting_order": 31,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        58,
+        416
+      ],
+      "pixel_size": [
+        36,
+        54
+      ],
+      "unity_world_pos": [
+        2.375,
+        1.3125
+      ],
+      "note": "左下角备用暗红油桶"
+    },
+    {
+      "id": "drip_tray_corner",
+      "sprite": "oil_drip_tray.png",
+      "sorting_layer": "Props",
+      "sorting_order": 26,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        546,
+        274
+      ],
+      "pixel_size": [
+        48,
+        31
+      ],
+      "unity_world_pos": [
+        17.8125,
+        6.4688
+      ],
+      "note": "右侧靠墙备用接油盘"
+    }
+  ]
+}

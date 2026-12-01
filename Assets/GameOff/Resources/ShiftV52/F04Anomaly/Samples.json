@@ -1,0 +1,153 @@
+{
+  "version": "f04-demo-v1",
+  "samples": [
+    {
+      "id": "S-01",
+      "time": "T+00秒",
+      "value": 48,
+      "threshold": 62
+    },
+    {
+      "id": "S-02",
+      "time": "T+07秒",
+      "value": 71,
+      "threshold": 69
+    },
+    {
+      "id": "S-03",
+      "time": "T+14秒",
+      "value": 64,
+      "threshold": 64
+    },
+    {
+      "id": "S-04",
+      "time": "T+21秒",
+      "value": 58,
+      "threshold": 78
+    },
+    {
+      "id": "S-05",
+      "time": "T+28秒",
+      "value": 82,
+      "threshold": 72
+    },
+    {
+      "id": "S-06",
+      "time": "T+35秒",
+      "value": 40,
+      "threshold": 47
+    }
+  ],
+  "hidden": [
+    {
+      "id": "boundary",
+      "samples": [
+        {
+          "id": "boundary-01",
+          "time": "T+00秒",
+          "value": 19,
+          "threshold": 20
+        },
+        {
+          "id": "boundary-02",
+          "time": "T+07秒",
+          "value": 20,
+          "threshold": 20
+        },
+        {
+          "id": "boundary-03",
+          "time": "T+14秒",
+          "value": 21,
+          "threshold": 20
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "samples": [
+        {
+          "id": "limits-01",
+          "time": "T+00秒",
+          "value": 71,
+          "threshold": 75
+        },
+        {
+          "id": "limits-02",
+          "time": "T+07秒",
+          "value": 71,
+          "threshold": 65
+        },
+        {
+          "id": "limits-03",
+          "time": "T+14秒",
+          "value": 71,
+          "threshold": 71
+        },
+        {
+          "id": "limits-04",
+          "time": "T+21秒",
+          "value": 74,
+          "threshold": 85
+        },
+        {
+          "id": "limits-05",
+          "time": "T+28秒",
+          "value": 60,
+          "threshold": 52
+        }
+      ]
+    },
+    {
+      "id": "shuffle",
+      "samples": [
+        {
+          "id": "shuffle-01",
+          "time": "T+00秒",
+          "value": 9,
+          "threshold": 3
+        },
+        {
+          "id": "shuffle-02",
+          "time": "T+07秒",
+          "value": 3,
+          "threshold": 9
+        },
+        {
+          "id": "shuffle-03",
+          "time": "T+14秒",
+          "value": -12,
+          "threshold": -12
+        },
+        {
+          "id": "shuffle-04",
+          "time": "T+21秒",
+          "value": 27,
+          "threshold": 25
+        },
+        {
+          "id": "shuffle-05",
+          "time": "T+28秒",
+          "value": 51,
+          "threshold": 40
+        }
+      ]
+    },
+    {
+      "id": "normal",
+      "samples": [
+        {
+          "id": "normal-01",
+          "time": "T+00秒",
+          "value": 0,
+          "threshold": 4
+        },
+        {
+          "id": "normal-02",
+          "time": "T+07秒",
+          "value": 91,
+          "threshold": 92
+        }
+      ]
+    }
+  ]
+}

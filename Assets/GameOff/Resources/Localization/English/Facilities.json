@@ -1,0 +1,138 @@
+{
+  "text": [
+    {
+      "source": "F 操作：维修机器人",
+      "english": "F Operate: Maintenance Robot"
+    },
+    {
+      "source": "F 查看 密集档案柜 · 图纸",
+      "english": "F View: Compact Archive Cabinet · Drawings"
+    },
+    {
+      "source": "F 查看 密集档案柜 · 维护记录",
+      "english": "F View: Compact Archive Cabinet · Service Records"
+    },
+    {
+      "source": "F 查看 巡检工作台 · 校准托盘",
+      "english": "F View: Inspection Bench · Calibration Tray"
+    },
+    {
+      "source": "F 查看 巡检工作台 · 部件索引",
+      "english": "F View: Inspection Bench · Parts Index"
+    },
+    {
+      "source": "F 查看 工程图纸柜",
+      "english": "F View: Engineering Drawings Cabinet"
+    },
+    {
+      "source": "F 查看 维护记录柜 A",
+      "english": "F View: Service Records Cabinet A"
+    },
+    {
+      "source": "F 查看 维护记录柜 B",
+      "english": "F View: Service Records Cabinet B"
+    },
+    {
+      "source": "F 检查 发电机本体",
+      "english": "F Inspect: Generator"
+    },
+    {
+      "source": "F 检查 柴油机仪表",
+      "english": "F Inspect: Diesel Instrument Panel"
+    },
+    {
+      "source": "F 检查 燃油过滤段",
+      "english": "F Inspect: Fuel Filter"
+    },
+    {
+      "source": "F 调查 机组供电状态屏",
+      "english": "F Investigate: Generator Power Display"
+    },
+    {
+      "source": "F 调查 柴油机供电黑匣子",
+      "english": "F Investigate: Diesel Power Black Box"
+    },
+    {
+      "source": "检测断线类型",
+      "english": "Detect Cable Fault"
+    },
+    {
+      "source": "F 操作：",
+      "english": "F Operate: "
+    },
+    {
+      "source": "工程图纸柜",
+      "english": "Engineering Drawings Cabinet"
+    },
+    {
+      "source": "密集档案柜",
+      "english": "Compact Archive Cabinet"
+    },
+    {
+      "source": "巡检工作台",
+      "english": "Inspection Bench"
+    },
+    {
+      "source": "校准托盘",
+      "english": "Calibration Tray"
+    },
+    {
+      "source": "维护记录柜 A",
+      "english": "Service Records Cabinet A"
+    },
+    {
+      "source": "维护记录柜 B",
+      "english": "Service Records Cabinet B"
+    },
+    {
+      "source": "发电机本体",
+      "english": "Generator"
+    },
+    {
+      "source": "柴油机仪表",
+      "english": "Diesel Instrument Panel"
+    },
+    {
+      "source": "燃油过滤段",
+      "english": "Fuel Filter"
+    },
+    {
+      "source": "机组供电状态屏",
+      "english": "Generator Power Display"
+    },
+    {
+      "source": "柴油机供电黑匣子",
+      "english": "Diesel Power Black Box"
+    },
+    {
+      "source": "图纸",
+      "english": "Drawings"
+    },
+    {
+      "source": "右侧维修面板上还显示着工具图标。",
+      "english": "The maintenance panel on the right is still showing its tool icon."
+    },
+    {
+      "source": "机组右侧是发电机外壳。",
+      "english": "The generator casing is on the right side of the unit."
+    },
+    {
+      "source": "维护界面可访问。维修资料需要设备权限。",
+      "english": "The maintenance interface responds. The repair records require equipment access."
+    },
+    {
+      "source": "这侧有一段燃油管路。",
+      "english": "There is a stretch of fuel line on this side."
+    },
+    {
+      "source": "这里可以检查机组的仪表。",
+      "english": "I can check the generator instruments from here."
+    }
+  ],
+  "templates": [
+    {
+      "source": "F 操作：{0}",
+      "english": "F Operate: {0}"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Uu]serSettings/
+/[Ll]ogs/
+/[Oo]bj/
+/[Bb]uilds/
+*.csproj
+*.sln
+SHIFT.save.json*
+/Assets/GameOff/Art/UI/Journal/Fonts/SimHei.ttf
+/Assets/GameOff/Art/UI/Journal/Fonts/SimHei SDF.asset

@@ -1,0 +1,167 @@
+{
+  "events": [
+    {
+      "eventId": "eko_approval",
+      "targetId": "RW_F01_0540",
+      "requiresAny": [
+        "NOTE_F01_APPROVAL"
+      ],
+      "shotIds": [
+        "SH01"
+      ]
+    },
+    {
+      "eventId": "diesel_warning",
+      "targetId": "RW_F04_1805",
+      "requiresAny": [
+        "NOTE_F04_EARLY_WARNING",
+        "NOTE_F04_MAINT_FLAG"
+      ],
+      "shotIds": [
+        "SH02"
+      ]
+    },
+    {
+      "eventId": "handoff",
+      "targetId": "RW_F16_1824",
+      "briefTitle": "F16 · 检修回响",
+      "briefBody": "这一刻的影像可以回溯。到当时的设备间看看。",
+      "requiresAny": [
+        "NOTE_F04_DIESEL_ACTIVE",
+        "NOTE_F16_MEETING",
+        "NOTE_F16_REPORT_HANDOFF"
+      ],
+      "shotIds": [
+        "SH03A",
+        "SH03B"
+      ]
+    },
+    {
+      "eventId": "buffer_block",
+      "targetId": "RW_F06_1810",
+      "requiresAny": [
+        "RESULT_INFER_B_STOP"
+      ],
+      "shotIds": [
+        "SH04"
+      ]
+    },
+    {
+      "eventId": "cooling_valve",
+      "targetId": "RW_F06_0328",
+      "requiresAny": [
+        "RESULT_INFER_MV01_CLOSED"
+      ],
+      "shotIds": [
+        "SH04"
+      ]
+    }
+  ],
+  "portraits": [
+    {
+      "id": "EKO",
+      "name": "艾寇",
+      "head": {
+        "x": 0.265625,
+        "y": 0.4875,
+        "width": 0.546875,
+        "height": 0.4375
+      }
+    },
+    {
+      "id": "VICTOR",
+      "name": "维克托",
+      "head": {
+        "x": 0.328125,
+        "y": 0.4791666666666667,
+        "width": 0.390625,
+        "height": 0.5208333333333334
+      }
+    },
+    {
+      "id": "HOWARD",
+      "name": "霍华德",
+      "head": {
+        "x": 0.265625,
+        "y": 0.375,
+        "width": 0.46875,
+        "height": 0.625
+      }
+    }
+  ],
+  "shots": [
+    {
+      "id": "SH01",
+      "lines": [
+        {
+          "speakerId": "EKO",
+          "text": "……又一条紧急注水请求。"
+        },
+        {
+          "speakerId": "EKO",
+          "text": "……批准。"
+        }
+      ]
+    },
+    {
+      "id": "SH02",
+      "lines": [
+        {
+          "speakerId": "VICTOR",
+          "text": "机组还在运行……先检查这处接口。"
+        },
+        {
+          "speakerId": "VICTOR",
+          "text": "……按常规检修登记。"
+        }
+      ]
+    },
+    {
+      "id": "SH03A",
+      "lines": [
+        {
+          "speakerId": "VICTOR",
+          "text": "霍华德？你不是应该去参加培训吗？"
+        },
+        {
+          "speakerId": "HOWARD",
+          "text": "F16 的读数不太对，我来确认一下。"
+        },
+        {
+          "speakerId": "VICTOR",
+          "text": "又是调频器？"
+        },
+        {
+          "speakerId": "HOWARD",
+          "text": "不只是。温度升得太快，我已经写了说明。"
+        }
+      ]
+    },
+    {
+      "id": "SH03B",
+      "lines": [
+        {
+          "speakerId": "VICTOR",
+          "text": "交给我吧。我会送回主控。"
+        },
+        {
+          "speakerId": "HOWARD",
+          "text": "别再归进普通维护档了。"
+        },
+        {
+          "speakerId": "VICTOR",
+          "text": "不会。"
+        }
+      ]
+    },
+    {
+      "id": "SH04",
+      "lines": [
+        {
+          "speakerId": "PLAYER",
+          "text": "一个人也没有……"
+        }
+      ]
+    }
+  ]
+}

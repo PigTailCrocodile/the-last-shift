@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 354fe1c4acd86604888442dfa94ee3c0, type: 3}
+  m_Name: F06RobotAnimationSet
+  m_EditorClassIdentifier: 
+  damagedFrames:
+  - {fileID: 21300000, guid: 92b82472f89efd24288950e8a27b3685, type: 3}
+  - {fileID: 21300000, guid: c69012366e3b91d488a064ef0bc01d67, type: 3}
+  - {fileID: 21300000, guid: 1aa88c05b63b2394da5ed7ee63647df2, type: 3}
+  - {fileID: 21300000, guid: a8bf7b21a2e94654aac368873314b60f, type: 3}
+  damagedFps: 3
+  readyFrames:
+  - {fileID: 21300000, guid: 0240a12a8c2308b4582092131e63fe53, type: 3}
+  - {fileID: 21300000, guid: 8e716636a7eb03d469ed6eda7d8f8247, type: 3}
+  readyFps: 2
+  walkRightFrames:
+  - {fileID: 21300000, guid: 71154b4d21849e04eae43da602454704, type: 3}
+  - {fileID: 21300000, guid: 6f1a609156a9ede44b2ba6c256920681, type: 3}
+  - {fileID: 21300000, guid: c40435e32b1ccc04e8e2c66258526888, type: 3}
+  - {fileID: 21300000, guid: 677fa2f12e8e4ef40bbcbe4dd939acda, type: 3}
+  - {fileID: 21300000, guid: 1fea82d9c7c1da241a3bc97c4c5a1526, type: 3}
+  - {fileID: 21300000, guid: 815921c2c07bddd43bea1ef4ed7bac7d, type: 3}
+  walkRightFps: 8
+  walkDownFrames:
+  - {fileID: 21300000, guid: f52257b917cca0946a26608b5210ef01, type: 3}
+  - {fileID: 21300000, guid: 5df1b6484b95e3147b28b0caaf32ca98, type: 3}
+  - {fileID: 21300000, guid: c3ccc25d570a2f442a02939b01f594da, type: 3}
+  - {fileID: 21300000, guid: d15e8b81cc037884595740484acbbbed, type: 3}
+  - {fileID: 21300000, guid: a10fd211485fd5d41a4f174d1780f697, type: 3}
+  - {fileID: 21300000, guid: da5e49e28c685dd40b95e9888771e2a8, type: 3}
+  walkDownFps: 8
+  repairFrames:
+  - {fileID: 21300000, guid: e2130bcf0837a6b429b7c76490307e34, type: 3}
+  - {fileID: 21300000, guid: 95fe65968daa58f48a67c89bced51b11, type: 3}
+  - {fileID: 21300000, guid: 3ae9032218193b54cbdc86f479304bfb, type: 3}
+  - {fileID: 21300000, guid: fd1a4a46e72a6604480be85587390681, type: 3}
+  - {fileID: 21300000, guid: 4058ce085273c3f44b92e90c564553f0, type: 3}
+  - {fileID: 21300000, guid: a72d69d3a9e5ff64fa78a283c7dd000d, type: 3}
+  repairFps: 7

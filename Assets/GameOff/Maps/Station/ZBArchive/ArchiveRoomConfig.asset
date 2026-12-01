@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f893c4172dce6ac40b79f38ad336faf0, type: 3}
+  m_Name: ArchiveRoomConfig
+  m_EditorClassIdentifier: 
+  allowLocalService: 1
+  records:
+  - id: DRAW_SAMPLE_F06_01
+    title: "\u63A5\u5934\u8F6E\u5ED3\u56FE\uFF08\u6821\u9A8C\u6837\u672C\uFF09"
+    storageId: ARCHIVE_VAULT_BLUEPRINT
+    location: "\u897F\u5317\u4FDD\u9669\u67DC"
+    category: 0
+    journalEntryId: 
+    sampleText: "\u8BBE\u5907\u6821\u9A8C\u7528\u8F6E\u5ED3\u56FE\u3002\u56FE\u4E2D\u4EE5\u7AEF\u53E3\u65B9\u5411\u548C\u6CD5\u5170\u5916\u5F62\u8FA8\u8BA4\u6837\u672C\u63A5\u5934\u3002\u6B64\u8BB0\u5F55\u7528\u4E8E\u9A8C\u8BC1\u56FE\u7EB8\u5F52\u6863\u4E0E\u67DC\u4F4D\u5339\u914D\u3002"
+  - id: MAINT_SAMPLE_F06_17
+    title: "\u63A5\u5934\u7EF4\u62A4\u5355\uFF08\u6821\u9A8C\u6837\u672C\uFF09"
+    storageId: ARCHIVE_SHELF_A
+    location: "\u4E1C\u5317\u6863\u6848\u67B6 A"
+    category: 1
+    journalEntryId: 
+    sampleText: "\u8BBE\u5907\u6821\u9A8C\u7528\u7EF4\u62A4\u5355\u3002\u767B\u8BB0\u9879\u76EE\u5305\u62EC\u5916\u89C2\u78E8\u635F\u4E0E\u5BC6\u5C01\u9762\u68C0\u67E5\u3002\u6B64\u8BB0\u5F55\u7528\u4E8E\u9A8C\u8BC1\u7EF4\u4FEE\u8BB0\u5F55\u5F52\u6863\u3002"
+  parts:
+  - id: PART_SAMPLE_F06_COUPLER
+    label: "\u635F\u574F\u63A5\u5934\u6837\u672C"
+    availableAsSample: 1
+    recordIds:
+    - DRAW_SAMPLE_F06_01
+    - MAINT_SAMPLE_F06_17
+  - id: PART_SAMPLE_UNKNOWN
+    label: "\u672A\u6536\u5F55\u90E8\u4EF6\u6837\u672C"
+    availableAsSample: 1
+    recordIds: []

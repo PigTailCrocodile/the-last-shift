@@ -1,0 +1,58 @@
+{
+  "schema": "shift.perception.v1",
+  "units": {
+    "speed": "multiplier_against_existing_player_base_speed",
+    "radiation": "additional_units_per_second",
+    "distance": "Unity_world_units"
+  },
+  "baseSpeedFallbackWorldUnitsPerSecond": 3.0,
+  "gear0": {
+    "bodySpeedMultiplier": 1.0,
+    "extraRadiationPerSecond": 0.0
+  },
+  "gear1": {
+    "bodySpeedMultiplier": 1.15,
+    "extraRadiationPerSecond": 0.4
+  },
+  "gear2": {
+    "bodySpeedMultiplier": 1.0,
+    "extraRadiationPerSecond": 1.0,
+    "preserveExistingAbility": true
+  },
+  "gear3": {
+    "bodySpeedMultiplier": 0.0,
+    "spiritSpeedMultiplier": 2.1,
+    "extraRadiationPerSecond": 2.4,
+    "bodyRemainsAtEntryPosition": true
+  },
+  "reverseR": {
+    "activeOnGear3": true,
+    "recallSpeedWorldUnitsPerSecond": 14.0,
+    "extraRadiationPerSecond": 0.0,
+    "finalMode": 0
+  },
+  "radiation": {
+    "scaleMin": 0,
+    "scaleMax": 100,
+    "warning": 60,
+    "critical": 85,
+    "overload": 100,
+    "doesNotReplaceAmbientRadiation": true,
+    "onOverload": "existing_overload_handler_and_force_recall"
+  },
+  "camera": {
+    "gear3Target": "spiritRoot",
+    "recallTarget": "spiritRoot_until_complete",
+    "bodyTarget": "bodyRoot",
+    "blendSeconds": 0.2
+  },
+  "art": {
+    "frameWidth": 64,
+    "frameHeight": 80,
+    "driftFrames": 8,
+    "frameDurationSeconds": 0.125,
+    "spritePPU": "match_original_player_PPU",
+    "filter": "Point",
+    "alpha": true
+  }
+}

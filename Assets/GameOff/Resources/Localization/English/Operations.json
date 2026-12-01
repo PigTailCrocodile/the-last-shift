@@ -1,0 +1,914 @@
+{
+  "text": [
+    {
+      "source": "T+00秒",
+      "english": "T+00s"
+    },
+    {
+      "source": "T+07秒",
+      "english": "T+07s"
+    },
+    {
+      "source": "T+14秒",
+      "english": "T+14s"
+    },
+    {
+      "source": "T+21秒",
+      "english": "T+21s"
+    },
+    {
+      "source": "T+28秒",
+      "english": "T+28s"
+    },
+    {
+      "source": "T+35秒",
+      "english": "T+35s"
+    },
+    {
+      "source": "开发样例 · 非正式剧情",
+      "english": "Developer Sample · Non-canon"
+    },
+    {
+      "source": "此行有涂改痕迹",
+      "english": "This row has visible edits."
+    },
+    {
+      "source": "霍华德（示例）",
+      "english": "Howard (Example)"
+    },
+    {
+      "source": "艾寇（示例）",
+      "english": "Eko (Example)"
+    },
+    {
+      "source": "人员309（示例）",
+      "english": "Staff 309 (Example)"
+    },
+    {
+      "source": "人员411（示例）",
+      "english": "Staff 411 (Example)"
+    },
+    {
+      "source": "人员522（示例）",
+      "english": "Staff 522 (Example)"
+    },
+    {
+      "source": "人员613（示例）",
+      "english": "Staff 613 (Example)"
+    },
+    {
+      "source": "人员714（示例）",
+      "english": "Staff 714 (Example)"
+    },
+    {
+      "source": "F01 主控通讯终端 · 当班原始签发工号表（只读快照）",
+      "english": "F01 Comms Terminal · Originally Issued Shift Roster (Read-only)"
+    },
+    {
+      "source": "主控操作席",
+      "english": "Main Control Operator"
+    },
+    {
+      "source": "辅助操作席",
+      "english": "Assistant Operator"
+    },
+    {
+      "source": "安全监视席",
+      "english": "Safety Watch"
+    },
+    {
+      "source": "设备监视席",
+      "english": "Equipment Watch"
+    },
+    {
+      "source": "电力监视席",
+      "english": "Power Watch"
+    },
+    {
+      "source": "巡检联络席",
+      "english": "Inspection Liaison"
+    },
+    {
+      "source": "待休整/不在本轮现场值守",
+      "english": "Off duty / Rest"
+    },
+    {
+      "source": "人员309（临时示例）",
+      "english": "Staff 309 (Provisional)"
+    },
+    {
+      "source": "人员411（临时示例）",
+      "english": "Staff 411 (Provisional)"
+    },
+    {
+      "source": "人员522（临时示例）",
+      "english": "Staff 522 (Provisional)"
+    },
+    {
+      "source": "人员613（临时示例）",
+      "english": "Staff 613 (Provisional)"
+    },
+    {
+      "source": "人员714（临时示例）",
+      "english": "Staff 714 (Provisional)"
+    },
+    {
+      "source": "F15 值班室 · 现行手写工号排班表",
+      "english": "F15 Duty Room · Posted Handwritten Shift Roster"
+    },
+    {
+      "source": "工号有重描和擦改痕迹；旁标“紧急代班”",
+      "english": "Staff ID overwritten and erased. Margin says “Emergency cover.”"
+    },
+    {
+      "source": "原主控席 E-104（霍华德）暂离；原因：紧急培训；申请索引 TRN-D0-017",
+      "english": "E-104 (Howard), original Control operator, temporarily away for emergency training. Index TRN-D0-017."
+    },
+    {
+      "source": "练习 1 · 常规与临时调班",
+      "english": "Practice 1 · Regular and Emergency Shift Changes"
+    },
+    {
+      "source": "练习员丙",
+      "english": "Trainee C"
+    },
+    {
+      "source": "练习员丁",
+      "english": "Trainee D"
+    },
+    {
+      "source": "练习员甲",
+      "english": "Trainee A"
+    },
+    {
+      "source": "练习员乙",
+      "english": "Trainee B"
+    },
+    {
+      "source": "练习 2 · 审批待核与双条件",
+      "english": "Practice 2 · Unverified Approvals and Two Conditions"
+    },
+    {
+      "source": "练习员戊",
+      "english": "Trainee E"
+    },
+    {
+      "source": "练习员己",
+      "english": "Trainee F"
+    },
+    {
+      "source": "练习员庚",
+      "english": "Trainee G"
+    },
+    {
+      "source": "练习员辛",
+      "english": "Trainee H"
+    },
+    {
+      "source": "练习员壬",
+      "english": "Trainee I"
+    },
+    {
+      "source": "练习员癸",
+      "english": "Trainee J"
+    },
+    {
+      "source": "练习 3 · 无须复核",
+      "english": "Practice 3 · No Follow-up Needed"
+    },
+    {
+      "source": "练习员子",
+      "english": "Trainee K"
+    },
+    {
+      "source": "练习员丑",
+      "english": "Trainee L"
+    },
+    {
+      "source": "练习员寅",
+      "english": "Trainee M"
+    },
+    {
+      "source": "练习员卯",
+      "english": "Trainee N"
+    },
+    {
+      "source": "练习员辰",
+      "english": "Trainee O"
+    },
+    {
+      "source": "练习员巳",
+      "english": "Trainee P"
+    },
+    {
+      "source": "F15 正式排班",
+      "english": "F15 Official Shift Roster"
+    },
+    {
+      "source": "机组黑匣子 · 状态回放",
+      "english": "Generator Black Box · Replay Power States"
+    },
+    {
+      "source": "逐条监测本机记录，只输出状态变化。未知读数不覆盖上一次状态。",
+      "english": "Read local records in order. Output only state changes. Unknown readings leave the last state as it was."
+    },
+    {
+      "source": "机组输出",
+      "english": "Generator Output"
+    },
+    {
+      "source": "本机诊断",
+      "english": "Local Diagnostics"
+    },
+    {
+      "source": "记录来源",
+      "english": "Record Source"
+    },
+    {
+      "source": "机组运行且诊断缺失",
+      "english": "Generator Running with No Diagnostics"
+    },
+    {
+      "source": "外电中断且机组运行",
+      "english": "Grid Down and Generator Running"
+    },
+    {
+      "source": "跳过本条读数",
+      "english": "Skip Reading"
+    },
+    {
+      "source": "变化、缺数据与远端干扰",
+      "english": "Changes, Missing Data and Remote Noise"
+    },
+    {
+      "source": "内部异常:4",
+      "english": "Internal Anomaly:4"
+    },
+    {
+      "source": "柴油供电:5",
+      "english": "Diesel Power:5"
+    },
+    {
+      "source": "持续供电中断:6",
+      "english": "Sustained Outage:6"
+    },
+    {
+      "source": "间断资料不重复报警",
+      "english": "Gaps Do Not Repeat Alerts"
+    },
+    {
+      "source": "联动控制箱",
+      "english": "Interlock Control Panel"
+    },
+    {
+      "source": "现场调查笔记",
+      "english": "Field Investigation Journal"
+    },
+    {
+      "source": "筛选区域",
+      "english": "Filter Areas"
+    },
+    {
+      "source": "时间线",
+      "english": "Timeline"
+    },
+    {
+      "source": "J 关闭　　Tab 阅读 / 思考　　Esc 返回",
+      "english": "J Close   Tab Read / Think   Esc Back"
+    },
+    {
+      "source": "通讯回放",
+      "english": "Call Replay"
+    },
+    {
+      "source": "按区域筛选线索",
+      "english": "Filter clues by area"
+    },
+    {
+      "source": "全部区域",
+      "english": "All Areas"
+    },
+    {
+      "source": "这段通讯已存档。",
+      "english": "This call is archived."
+    },
+    {
+      "source": "当前结论仍待查证。",
+      "english": "The current conclusion still needs corroboration."
+    },
+    {
+      "source": "\n\nF01 保留了批准签名，提交者的信息还需对照审计记录。",
+      "english": "\n\nF01 has the approval signature. Check audit records for the submitter."
+    },
+    {
+      "source": "已解悬疑",
+      "english": "Solved Mystery"
+    },
+    {
+      "source": "待查悬疑",
+      "english": "Open Mystery"
+    },
+    {
+      "source": "主线",
+      "english": "Main Leads"
+    },
+    {
+      "source": "悬疑",
+      "english": "Mysteries"
+    },
+    {
+      "source": "已解",
+      "english": "Solved"
+    },
+    {
+      "source": "补充",
+      "english": "Supplemental"
+    },
+    {
+      "source": "与事故主线相关的线索会收录在这里。",
+      "english": "Clues central to the incident appear here."
+    },
+    {
+      "source": "当前没有记录。",
+      "english": "No records yet."
+    },
+    {
+      "source": "靠近设备，按 F 调查。",
+      "english": "Approach equipment and press F to investigate."
+    },
+    {
+      "source": "播放通讯",
+      "english": "Replay Call"
+    },
+    {
+      "source": "正在选词",
+      "english": "Selecting terms"
+    },
+    {
+      "source": "用关键词查证",
+      "english": "Verify with Keywords"
+    },
+    {
+      "source": "还没有关联线索",
+      "english": "No linked clues yet"
+    },
+    {
+      "source": "已取得的关联线索",
+      "english": "Linked Clues Found"
+    },
+    {
+      "source": "佐证 · 前台目录是否完整？",
+      "english": "Corroborate · Is the front-end directory complete?"
+    },
+    {
+      "source": "佐证 B 泵与总阀的关闭",
+      "english": "Corroborate the Shutdown of Pump B and the Master Valve"
+    },
+    {
+      "source": "悬疑 · ",
+      "english": "Mystery · "
+    },
+    {
+      "source": "依据",
+      "english": "Evidence"
+    },
+    {
+      "source": "思考模式  ·  Tab 返回阅读",
+      "english": "Thinking Mode · Tab to read"
+    },
+    {
+      "source": "进入思考模式  ·  Tab",
+      "english": "Thinking Mode · Tab"
+    },
+    {
+      "source": "思考时可点选正文里的关键词，跨笔记组合线索。\n\n选好后可回忆、推理或佐证。",
+      "english": "Select highlighted terms in the text and combine clues across notes.\n\nThen Recall, Deduce or Corroborate."
+    },
+    {
+      "source": "选择一个关键词",
+      "english": "Select a keyword"
+    },
+    {
+      "source": "每条笔记可选一个关键词",
+      "english": "One keyword per note"
+    },
+    {
+      "source": "推理",
+      "english": "Deduce"
+    },
+    {
+      "source": "佐证",
+      "english": "Corroborate"
+    },
+    {
+      "source": "点击已选的词可以移除。",
+      "english": "Click a selected term to remove it."
+    },
+    {
+      "source": "选择已满。先移除一个关键词。",
+      "english": "Selection full. Remove a term first."
+    },
+    {
+      "source": "先在正文里选择相关关键词。",
+      "english": "Select relevant keywords from the text first."
+    },
+    {
+      "source": "在「悬疑」打开对应问题，再选择用关键词查证。",
+      "english": "Open the relevant question under Mysteries and pick Verify with Keywords."
+    },
+    {
+      "source": "这组关键词不能支持这个判断。",
+      "english": "These terms do not support that conclusion."
+    },
+    {
+      "source": "主角\n",
+      "english": "You\n"
+    },
+    {
+      "source": "继续调查",
+      "english": "Continue Investigation"
+    },
+    {
+      "source": "首次靠近",
+      "english": "First Approach"
+    },
+    {
+      "source": "先看看这里留下了什么。",
+      "english": "Let's see what was left here."
+    },
+    {
+      "source": "这里有一处可以调查的装置。",
+      "english": "There's a device here worth investigating."
+    },
+    {
+      "source": "继续  [空格]",
+      "english": "Continue [Space]"
+    },
+    {
+      "source": "关闭  [Esc]",
+      "english": "Close [Esc]"
+    },
+    {
+      "source": "调查进度已保存",
+      "english": "Investigation saved"
+    },
+    {
+      "source": "游戏目录无法写入存档",
+      "english": "Unable to save to the game folder"
+    },
+    {
+      "source": "开始新换班将覆盖当前调查进度。",
+      "english": "Starting a new shift will overwrite this investigation."
+    },
+    {
+      "source": "取消",
+      "english": "Cancel"
+    },
+    {
+      "source": "开始换班",
+      "english": "Start Shift"
+    },
+    {
+      "source": "未连接任何积木",
+      "english": "No blocks connected"
+    },
+    {
+      "source": "没有执行维修函数",
+      "english": "No repair function ran"
+    },
+    {
+      "source": "执行了不止一个维修函数",
+      "english": "More than one repair function ran"
+    },
+    {
+      "source": "执行的维修函数与故障不匹配",
+      "english": "Repair function does not match the fault"
+    },
+    {
+      "source": "积木嵌套过深",
+      "english": "Block nesting is too deep"
+    },
+    {
+      "source": "超过最大执行步数",
+      "english": "Execution step limit reached"
+    },
+    {
+      "source": "存在空积木",
+      "english": "Empty block found"
+    },
+    {
+      "source": "故障类型 ← 检测结果：",
+      "english": "Fault type ← Detection result:"
+    },
+    {
+      "source": "先用检测积木给临时变量赋值",
+      "english": "Use the sensor block to assign the temporary variable first."
+    },
+    {
+      "source": "条件命中：",
+      "english": "Condition matched:"
+    },
+    {
+      "source": "没有符合条件的分支",
+      "english": "No branch matched"
+    },
+    {
+      "source": "调用：",
+      "english": "Call:"
+    },
+    {
+      "source": "维修动作与现场故障不匹配",
+      "english": "The repair action does not match the fault on site."
+    },
+    {
+      "source": "未知的积木类型",
+      "english": "Unknown block type"
+    },
+    {
+      "source": "失败：",
+      "english": "Failed:"
+    },
+    {
+      "source": "前夜",
+      "english": "Previous Night"
+    },
+    {
+      "source": "次日",
+      "english": "Next Day"
+    },
+    {
+      "source": "F06 / 我的推理",
+      "english": "F06 / My Deductions"
+    },
+    {
+      "source": "原历史记录 · 对照",
+      "english": "Original History · Compare"
+    },
+    {
+      "source": "查看原始记录",
+      "english": "View Original Records"
+    },
+    {
+      "source": "继续推理",
+      "english": "Continue Deduction"
+    },
+    {
+      "source": "查看笔记",
+      "english": "View Journal"
+    },
+    {
+      "source": "主角：我得确认，B 泵停供和地震断电，哪个在前？",
+      "english": "You: Which came first, pump B stopping or the quake cutting power?"
+    },
+    {
+      "source": "用设备命令和外电记录核对先后。如果停供早于断电，断电就解释不了最初的停供。",
+      "english": "Compare device commands and grid records in order. An outage after the stop cannot explain the original stop."
+    },
+    {
+      "source": "返回现场，从终端读档。",
+      "english": "Return to the field and read the terminal."
+    },
+    {
+      "source": "已取得的历史记录",
+      "english": "Historical Records Found"
+    },
+    {
+      "source": "我得先找到 B 泵的命令，再拿外电中断的记录来对照。",
+      "english": "First I need pump B's command and the grid outage record to compare."
+    },
+    {
+      "source": "左：设备命令",
+      "english": "Left: Device Command"
+    },
+    {
+      "source": "右：外电记录",
+      "english": "Right: Grid Record"
+    },
+    {
+      "source": "看清前夜和次日。我的判断是……",
+      "english": "Watch the date as well as the hour. My conclusion is..."
+    },
+    {
+      "source": "B 泵先停供",
+      "english": "Pump B stopped first"
+    },
+    {
+      "source": "地震断电先发生",
+      "english": "The earthquake cut power first"
+    },
+    {
+      "source": "选出先发生的事件，提交对照。",
+      "english": "Select the earlier event and submit the comparison."
+    },
+    {
+      "source": "选定两条证据后才能判断。",
+      "english": "Select two records before drawing a conclusion."
+    },
+    {
+      "source": "维护供电已失效。",
+      "english": "Maintenance power lost."
+    },
+    {
+      "source": "主角：等等，先看「前夜」和「次日」。光比钟点会看反。",
+      "english": "You: Wait. Check Previous Night and Next Day first. The clock alone can be misleading."
+    },
+    {
+      "source": "断电解释不了最初的停供。我先记下来。",
+      "english": "The outage doesn't explain the original stop. I'll write that down."
+    },
+    {
+      "source": "两栏用了同一条记录，请换一条参照。",
+      "english": "Both columns use the same record. Choose another reference."
+    },
+    {
+      "source": "主角：这条写的是 A 泵。我得找 B 泵的命令。",
+      "english": "You: This is pump A. I need the command for pump B."
+    },
+    {
+      "source": "右边需要外电中断记录作为参照。",
+      "english": "Use the grid outage record as the reference on the right."
+    },
+    {
+      "source": "所选事件的日期和时间不支持这个对照。",
+      "english": "The selected dates and times don't support this comparison."
+    },
+    {
+      "source": "还缺可验证的对照记录。",
+      "english": "A verifiable comparison record is still missing."
+    },
+    {
+      "source": "思维回响",
+      "english": "Thought Echoes"
+    },
+    {
+      "source": "点开气泡查看模块，收集后可带回程序。",
+      "english": "Open bubbles to inspect modules. Collect them to use in your program."
+    },
+    {
+      "source": "返回编程",
+      "english": "Back to Programming"
+    },
+    {
+      "source": "已收集",
+      "english": "Collected"
+    },
+    {
+      "source": "收集模块",
+      "english": "Collect Module"
+    },
+    {
+      "source": "三档共鸣 · 部分气泡会停留更久",
+      "english": "Gear 3 Resonance · Some bubbles stay longer"
+    },
+    {
+      "source": "气泡消散后还会再次浮现",
+      "english": "Bubbles fade and return"
+    },
+    {
+      "source": "慢速气泡已开启",
+      "english": "Slow Bubbles On"
+    },
+    {
+      "source": "放慢气泡",
+      "english": "Slow Bubbles"
+    },
+    {
+      "source": "跳过",
+      "english": "Skip"
+    },
+    {
+      "source": "故障 = ",
+      "english": "Fault = "
+    },
+    {
+      "source": "广播告警",
+      "english": "Broadcast Alarm"
+    },
+    {
+      "source": "更换接线模块",
+      "english": "Replace Terminal Module"
+    },
+    {
+      "source": "未找到“当点击运行”程序入口",
+      "english": "Missing the When Run Clicked block"
+    },
+    {
+      "source": "未将“检测断线类型()”放进赋值槽",
+      "english": "Put Detect Cable Fault() into the assignment slot."
+    },
+    {
+      "source": "缺少一种故障的判断分支",
+      "english": "A fault has no condition branch."
+    },
+    {
+      "source": "相同故障条件被重复使用",
+      "english": "The same fault condition was used twice."
+    },
+    {
+      "source": "某判断分支内缺少维修函数",
+      "english": "A branch is missing its repair function."
+    },
+    {
+      "source": "检测出的故障与实际执行的维修函数不匹配",
+      "english": "The repair that ran does not match the detected fault."
+    },
+    {
+      "source": "同一故障执行了多个维修动作",
+      "english": "Multiple repairs ran for a single fault."
+    },
+    {
+      "source": "积木形状与此槽类型不兼容",
+      "english": "That block shape does not fit this slot."
+    },
+    {
+      "source": "机器人无法到达配电箱检修点",
+      "english": "The robot cannot reach the distribution panel."
+    },
+    {
+      "source": "配电箱引用未配置，无法提交维修",
+      "english": "No distribution panel is configured for this repair."
+    },
+    {
+      "source": "机器人正在执行任务，禁止重复启动",
+      "english": "The robot is already on a task."
+    },
+    {
+      "source": "未知错误：",
+      "english": "Unknown error:"
+    },
+    {
+      "source": "LG-01 日志终端",
+      "english": "LG-01 Log Terminal"
+    },
+    {
+      "source": "（维护供电未恢复）",
+      "english": "(Maintenance power still down)"
+    },
+    {
+      "source": "F 读取日志：",
+      "english": "F Read Log: "
+    },
+    {
+      "source": "终端的屏幕还亮着。",
+      "english": "The terminal's screen is still lit."
+    },
+    {
+      "source": "这台终端的屏幕没亮。",
+      "english": "This terminal's screen is dark."
+    },
+    {
+      "source": "事件入口",
+      "english": "Start Event"
+    },
+    {
+      "source": "变量赋值",
+      "english": "Variable Assignment"
+    },
+    {
+      "source": "检测结果",
+      "english": "Sensor Result"
+    },
+    {
+      "source": "条件判断",
+      "english": "Condition"
+    },
+    {
+      "source": "分支控制",
+      "english": "Branch Control"
+    },
+    {
+      "source": "设备动作",
+      "english": "Device Action"
+    },
+    {
+      "source": "这块积木标记维修程序的起点，放在程序工作区的第一行。",
+      "english": "This block starts the repair program. Place it first in the workspace."
+    },
+    {
+      "source": "把检测结果保存到「故障」变量。右侧的圆角槽接收检测积木。",
+      "english": "Save the sensor result as Fault. The rounded slot takes a sensor block."
+    },
+    {
+      "source": "读取当前的断线类型，并把结果交给赋值块。",
+      "english": "Read the cable fault and return it to the assignment block."
+    },
+    {
+      "source": "检查「故障」变量是否等于「",
+      "english": "Check whether Fault equals "
+    },
+    {
+      "source": "」。放进分支的六边形槽。",
+      "english": ". Place this block in a hexagonal branch slot."
+    },
+    {
+      "source": "从上往下检查三条分支。每条分支先放故障判断，再在下一行放维修动作。",
+      "english": "Check the three branches from top to bottom. Shift a fault condition into each branch and put its repair action below."
+    },
+    {
+      "source": "将 [故障类型] 设为",
+      "english": "Set [Fault Type] to"
+    },
+    {
+      "source": "F06 / 供水室",
+      "english": "F06 / Water Supply Room"
+    },
+    {
+      "source": "F02 / 仪表区",
+      "english": "F02 / Instrument Area"
+    },
+    {
+      "source": "A/B 双泵联动箱 · 电路故障维修参考",
+      "english": "A/B Pump Interlock · Cable Fault Guide"
+    },
+    {
+      "source": "故障 = 接头脱落",
+      "english": "Fault = Loose Connector"
+    },
+    {
+      "source": "条件分支",
+      "english": "Conditional Branches"
+    },
+    {
+      "source": "J 关闭    ESC 返回",
+      "english": "J Close    ESC Back"
+    },
+    {
+      "source": "否则如果",
+      "english": "Else If"
+    },
+    {
+      "source": "F01 / 中央控制室",
+      "english": "F01 / Central Control Room"
+    },
+    {
+      "source": "运行",
+      "english": "Run"
+    },
+    {
+      "source": "更换接线模块()",
+      "english": "Replace Terminal Module()"
+    },
+    {
+      "source": "否则：报告未知故障",
+      "english": "Else: Report Unknown Fault"
+    },
+    {
+      "source": "本页记录：0 / 3",
+      "english": "Page Records: 0 / 3"
+    },
+    {
+      "source": "故障 = 连接桥损坏",
+      "english": "Fault = Damaged Terminal"
+    },
+    {
+      "source": "调查目录",
+      "english": "Investigation Index"
+    },
+    {
+      "source": "维修编程 / F06 联动系统",
+      "english": "Repair Programming / F06 Interlock"
+    },
+    {
+      "source": "更换完整线束()",
+      "english": "Replace Entire Harness()"
+    },
+    {
+      "source": "检测断线类型()",
+      "english": "Detect Cable Fault()"
+    },
+    {
+      "source": "故障 = 中段断裂",
+      "english": "Fault = Severed Harness"
+    },
+    {
+      "source": "R / 历史记录",
+      "english": "R / Historical Records"
+    },
+    {
+      "source": "重新连接插头()",
+      "english": "Reconnect Plug()"
+    }
+  ],
+  "templates": [
+    {
+      "source": "F 调查：{0}",
+      "english": "F Inspect: {0}"
+    },
+    {
+      "source": "{0}上有一处值得查看。",
+      "english": "Something on {0} is worth a look."
+    },
+    {
+      "source": "第 {0} 日",
+      "english": "Day {0}"
+    },
+    {
+      "source": "主角：{0}早于{1}。",
+      "english": "You: {0} came before {1}."
+    },
+    {
+      "source": "积木模块   {0} / {1}",
+      "english": "Block Modules   {0} / {1}"
+    }
+  ]
+}

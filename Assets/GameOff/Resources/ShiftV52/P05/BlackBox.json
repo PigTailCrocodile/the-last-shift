@@ -1,0 +1,437 @@
+{
+  "id": "F04_power_v52",
+  "title": "机组黑匣子 · 状态回放",
+  "instructions": "逐条监测本机记录，只输出状态变化。未知读数不覆盖上一次状态。",
+  "fields": [
+    "外部供电",
+    "机组输出",
+    "本机诊断",
+    "记录来源"
+  ],
+  "branchSlots": 5,
+  "conditions": [
+    {
+      "id": "grid",
+      "label": "外电正常",
+      "tests": [
+        {
+          "field": 0,
+          "op": "eq",
+          "value": "on"
+        }
+      ]
+    },
+    {
+      "id": "diesel",
+      "label": "外电停供且柴油运行",
+      "tests": [
+        {
+          "field": 0,
+          "op": "eq",
+          "value": "off"
+        },
+        {
+          "field": 1,
+          "op": "eq",
+          "value": "on"
+        },
+        {
+          "field": 2,
+          "op": "eq",
+          "value": "normal"
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "label": "外电及柴油都停供",
+      "tests": [
+        {
+          "field": 0,
+          "op": "eq",
+          "value": "off"
+        },
+        {
+          "field": 1,
+          "op": "eq",
+          "value": "off"
+        }
+      ]
+    },
+    {
+      "id": "warning",
+      "label": "柴油运行且自检异常",
+      "tests": [
+        {
+          "field": 0,
+          "op": "eq",
+          "value": "off"
+        },
+        {
+          "field": 1,
+          "op": "eq",
+          "value": "on"
+        },
+        {
+          "field": 2,
+          "op": "eq",
+          "value": "warning"
+        }
+      ]
+    },
+    {
+      "id": "missing_alarm",
+      "label": "机组运行且诊断缺失",
+      "tests": [
+        {
+          "field": 0,
+          "op": "eq",
+          "value": "off"
+        },
+        {
+          "field": 1,
+          "op": "eq",
+          "value": "on"
+        },
+        {
+          "field": 2,
+          "op": "missing",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "label": "外电中断且机组运行",
+      "tests": [
+        {
+          "field": 0,
+          "op": "eq",
+          "value": "off"
+        },
+        {
+          "field": 1,
+          "op": "eq",
+          "value": "on"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "emit_grid",
+      "label": "记录外部供电",
+      "result": "外部供电"
+    },
+    {
+      "id": "emit_diesel",
+      "label": "记录柴油供电",
+      "result": "柴油供电"
+    },
+    {
+      "id": "emit_off",
+      "label": "保存供电中断",
+      "result": "持续供电中断"
+    },
+    {
+      "id": "emit_warning",
+      "label": "保存内部故障记录",
+      "result": "内部异常"
+    },
+    {
+      "id": "ignore",
+      "label": "跳过本条读数",
+      "result": "",
+      "ignore": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "外电正常",
+      "rows": [
+        {
+          "tag": "1",
+          "values": [
+            "on",
+            "off",
+            "normal",
+            "local"
+          ]
+        }
+      ],
+      "expected": [
+        "外部供电:1"
+      ]
+    },
+    {
+      "name": "停电后接替",
+      "rows": [
+        {
+          "tag": "1",
+          "values": [
+            "off",
+            "on",
+            "normal",
+            "local"
+          ]
+        }
+      ],
+      "expected": [
+        "柴油供电:1"
+      ]
+    },
+    {
+      "name": "柴油延迟失效",
+      "rows": [
+        {
+          "tag": "2",
+          "values": [
+            "off",
+            "off",
+            "normal",
+            "local"
+          ]
+        },
+        {
+          "tag": "1",
+          "values": [
+            "off",
+            "on",
+            "normal",
+            "local"
+          ]
+        }
+      ],
+      "expected": [
+        "柴油供电:1",
+        "持续供电中断:2"
+      ]
+    },
+    {
+      "name": "未知状态",
+      "rows": [
+        {
+          "tag": "1",
+          "values": [
+            "off",
+            "",
+            "normal",
+            "local"
+          ]
+        },
+        {
+          "tag": "2",
+          "values": [
+            "",
+            "off",
+            "normal",
+            "local"
+          ]
+        }
+      ],
+      "expected": []
+    },
+    {
+      "name": "乱序并有恢复",
+      "rows": [
+        {
+          "tag": "3",
+          "values": [
+            "on",
+            "on",
+            "normal",
+            "local"
+          ]
+        },
+        {
+          "tag": "2",
+          "values": [
+            "off",
+            "off",
+            "normal",
+            "local"
+          ]
+        },
+        {
+          "tag": "1",
+          "values": [
+            "off",
+            "on",
+            "normal",
+            "local"
+          ]
+        }
+      ],
+      "expected": [
+        "柴油供电:1",
+        "持续供电中断:2",
+        "外部供电:3"
+      ]
+    },
+    {
+      "name": "异常时仍在供电",
+      "rows": [
+        {
+          "tag": "1",
+          "values": [
+            "off",
+            "on",
+            "warning",
+            "local"
+          ]
+        },
+        {
+          "tag": "2",
+          "values": [
+            "off",
+            "off",
+            "",
+            "local"
+          ]
+        }
+      ],
+      "expected": [
+        "内部异常:1",
+        "持续供电中断:2"
+      ]
+    },
+    {
+      "name": "变化、缺数据与远端干扰",
+      "rows": [
+        {
+          "tag": "5",
+          "values": [
+            "off",
+            "on",
+            "normal",
+            "local"
+          ]
+        },
+        {
+          "tag": "3",
+          "values": [
+            "off",
+            "on",
+            "warning",
+            "other"
+          ]
+        },
+        {
+          "tag": "0",
+          "values": [
+            "off",
+            "on",
+            "",
+            "local"
+          ]
+        },
+        {
+          "tag": "1",
+          "values": [
+            "off",
+            "on",
+            "normal",
+            "local"
+          ]
+        },
+        {
+          "tag": "6",
+          "values": [
+            "off",
+            "off",
+            "",
+            "local"
+          ]
+        },
+        {
+          "tag": "4",
+          "values": [
+            "off",
+            "on",
+            "warning",
+            "local"
+          ]
+        },
+        {
+          "tag": "2",
+          "values": [
+            "off",
+            "on",
+            "normal",
+            "local"
+          ]
+        }
+      ],
+      "expected": [
+        "柴油供电:1",
+        "内部异常:4",
+        "柴油供电:5",
+        "持续供电中断:6"
+      ]
+    },
+    {
+      "name": "间断资料不重复报警",
+      "rows": [
+        {
+          "tag": "1",
+          "values": [
+            "off",
+            "on",
+            "warning",
+            "local"
+          ]
+        },
+        {
+          "tag": "2",
+          "values": [
+            "off",
+            "on",
+            "",
+            "local"
+          ]
+        },
+        {
+          "tag": "3",
+          "values": [
+            "off",
+            "on",
+            "warning",
+            "local"
+          ]
+        }
+      ],
+      "expected": [
+        "内部异常:1"
+      ]
+    }
+  ],
+  "history": {
+    "name": "机组故障缓存",
+    "rows": [
+      {
+        "tag": "自检异常",
+        "eventId": "diesel_warning",
+        "values": [
+          "off",
+          "on",
+          "warning",
+          "local"
+        ]
+      },
+      {
+        "tag": "停供",
+        "eventId": "diesel_failure",
+        "values": [
+          "off",
+          "off",
+          "",
+          "local"
+        ]
+      }
+    ],
+    "expected": [
+      "内部异常:自检异常",
+      "持续供电中断:停供"
+    ]
+  }
+}

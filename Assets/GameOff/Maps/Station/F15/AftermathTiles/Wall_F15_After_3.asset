@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 766dd6985cfb0b94ca7d51446d73e260, type: 3}
+  m_Name: Wall_F15_After_3
+  m_EditorClassIdentifier: 
+  m_Sprite: {fileID: 21300000, guid: ac96db02e3c82634291f3daf57ab24b1, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Transform:
+    e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: 0
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  m_InstancedGameObject: {fileID: 0}
+  m_Flags: 1
+  m_ColliderType: 2
+  autoConnect: 1
+  family: station_shared_walls
+  variants:
+  - {fileID: 21300000, guid: ac96db02e3c82634291f3daf57ab24b1, type: 3}
+  - {fileID: 21300000, guid: 69c5d23f0d032b34fbfad240827a9db1, type: 3}
+  - {fileID: 21300000, guid: 986a851305913ba4280c8ccbb5385322, type: 3}
+  - {fileID: 21300000, guid: 587dc383ef09a4b4a9eec76121efa602, type: 3}
+  - {fileID: 21300000, guid: d8862fb7b066ed644895fb630e00b899, type: 3}
+  - {fileID: 21300000, guid: e61955bcc98c6e043a1074d6ab6a18d8, type: 3}
+  - {fileID: 21300000, guid: 7c3e0fad6ea38d045823b4101d268229, type: 3}
+  - {fileID: 21300000, guid: 0ec588ecebec825488e565727d8bc1d6, type: 3}
+  - {fileID: 21300000, guid: f7c3716a2e77a6844b6657834e5871f8, type: 3}
+  - {fileID: 21300000, guid: 2533c3398b62c3744af03cb005b7c192, type: 3}
+  - {fileID: 21300000, guid: 2106c9e3ef26a6a4e821b7e1a2e7e42e, type: 3}
+  - {fileID: 21300000, guid: c67bbf1fdb70ae242989834daec827c4, type: 3}
+  - {fileID: 21300000, guid: 2bf627480b502b04c8d5113bff0cdfdb, type: 3}
+  - {fileID: 21300000, guid: 5319db97438b28446b1d4032db5f80db, type: 3}
+  - {fileID: 21300000, guid: 45ea4f5590f6b1f4990738697b4660d0, type: 3}
+  - {fileID: 21300000, guid: 2d59fd1c79c9e9241832331007680cf0, type: 3}
+  wallMaterial: {fileID: 0}
+  fixedPerspective: 1
+  facadeVariations: []

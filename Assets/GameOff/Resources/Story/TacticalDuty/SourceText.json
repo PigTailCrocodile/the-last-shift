@@ -1,0 +1,107 @@
+{
+  "hover": {
+    "staff_T0": "你能修设备，也能在中控台排班。",
+    "staff_HOWARD": "霍华德。手脚和你一样快。",
+    "staff_EKO_1": "艾寇。刚到这个房间。",
+    "staff_EKO_2": "艾寇。她已经在这儿守了一回合。",
+    "staff_EKO_sleep": "她好像睡着了，等一个回合就会醒。",
+    "staff_EKO_unresponsive": "她还在睡梦里，听不见你的安排。",
+    "staff_VICTOR": "维克托，副站长。他总说自己什么都会一点。",
+    "empty": "今晚没有人守这里。",
+    "guarded": "有人在。这一间暂时不会出问题。",
+    "countdown": "还剩 {N} 个回合。数字归零之前，得有人来修。",
+    "countdown1": "只剩一个回合了。",
+    "assign_blocked": "还有 {X} 个人没安排。",
+    "assign_ready": "确认这一晚的人手。",
+    "repair_center": "修好它，下回合才能继续排班。",
+    "open_door": "门只能从中控台打开。",
+    "restart_pump": "试试远程重启，也许能省下一个人。"
+  },
+  "drag": {
+    "occupied": "这一间已经有人了。",
+    "outside": "这里不是能待的地方。",
+    "eko_sleep": "她睡得正沉，叫不动。",
+    "assigned": "已安排：{staff} → {room}。",
+    "ready": "都安排好了，可以开始了。",
+    "reset": "都回来了。"
+  },
+  "console": {
+    "F04_break": "油房：发电机停转。",
+    "F04_repair": "油房：发电机恢复。",
+    "F06_off": "水房：B 泵停机。",
+    "F06_heat": "水房：堆芯开始升温。",
+    "F06_repair": "水房：B 泵恢复。",
+    "F16_break": "电房：相位保护熔断。",
+    "F16_repair": "电房：保护复位。",
+    "F01_lock": "中控：权限被远程锁定。",
+    "F01_restore": "中控：权限恢复。",
+    "door_trap": "电房：有未知人员前往电房，被关在门外。",
+    "door_help": "电房：门外传来一阵求救信号。",
+    "door_open": "电房：门已打开。",
+    "eko_sleep": "艾寇有点累，她好像睡着了。",
+    "eko_wake": "她好像睡醒了。",
+    "repair_done": "{staff}：修好了这里的设备。",
+    "nothing": "这一回合，一切安静。"
+  },
+  "firsts": {
+    "countdown": "数字是还没走完的时间。想让它停下，就派个人过去。",
+    "F01_lock": "中控被人从远处锁上了。这一回合，只能先修它。",
+    "door_trap": "门是从里面锁上的。中控台能开。",
+    "eko_sleep": "她站了太久，睡着了。",
+    "blackout": "或许我们必须马上修理，不然所有设施都将停摆。",
+    "F04_break": "备用能源只能坚持一回合了，我们必须马上修理。"
+  },
+  "countdownOne": {
+    "F06": "水房只剩一个回合。再拖下去，堆芯就保不住了。",
+    "F16": "电房只剩一个回合。相位撑不住了。",
+    "F04": "油房只剩一个回合。备用电源要断了。"
+  },
+  "results": {
+    "F06": {
+      "main": "堆芯冷却中断。",
+      "sub": "数字归零之前，没有人去水房。"
+    },
+    "F16": {
+      "main": "相位失控，电房起火。",
+      "sub": "数字归零之前，没有人去电房。"
+    },
+    "F04": {
+      "main": "备用电源失守，全站断电。",
+      "sub": "数字归零之前，没有人去油房。"
+    },
+    "WIN": {
+      "main": "天亮了，三条倒计时都停了。",
+      "sub": "这一夜，没有人再出事。"
+    }
+  },
+  "empty": {
+    "none_staff": "现在没有人可以派出去。",
+    "no_instrument": "这一回合没有人守仪表室，清单要等到下一回合。",
+    "all_full": "四个房间都有人了，没有空位。",
+    "locked_assign": "权限被锁着，排不了。",
+    "door_empty": "门口没有人。"
+  },
+  "bottomLogPatterns": [
+    "第 {round} 回合：{staff} → {room}",
+    "第 {round} 回合：水房 B 泵恢复",
+    "第 {round} 回合：水房只剩一个回合",
+    "第 {round} 回合：仪表室交回状态清单",
+    "这一回合没有人守仪表室。",
+    "第 {round} 回合：有人在电房门外被关住"
+  ],
+  "density": {
+    "floatingMax": 1,
+    "summaryMaxLines": 4,
+    "bottomMaxLines": 12,
+    "singleLineMaxChars": 24,
+    "overlayPriority": "roundResultAboveFirstTip"
+  },
+  "wording": {
+    "central": "中控台",
+    "F04": "油房",
+    "F16": "电房",
+    "F06": "水房",
+    "ZA": "仪表室",
+    "staff": "职员"
+  }
+}

@@ -1,0 +1,1557 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee3e8d4b69c2fcf4bb2184baeb44a3de, type: 3}
+  m_Name: Z-B
+  m_EditorClassIdentifier: 
+  schemaVersion: 1
+  roomId: Z-B
+  size: {x: 16, y: 14}
+  cellSize: {x: 1, y: 1}
+  floorAppearance: {fileID: 0}
+  tiles:
+  - position: {x: 0, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 1}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 2}
+    layer: 0
+    tile: {fileID: 11400000, guid: 93949b5cc54322c4ab192099b3b25b8e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 3}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 4}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 5}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 6}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 7}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 8}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 9}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 10}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 11}
+    layer: 0
+    tile: {fileID: 11400000, guid: b81e6abf95f773445bb4ffa8529db5be, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 12}
+    layer: 1
+    tile: {fileID: 11400000, guid: a7cb6540e265e6c4ebad0010012da44d, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 13}
+    layer: 1
+    tile: {fileID: 11400000, guid: d901bc69d0b02f0459fc7efefc3d84ec, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 82ea81b3b0236914cbb4110f65e19f7e, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 1, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 2, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 3, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 4, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 5, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 6, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 7, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 8, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 9, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 10, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 11, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 12, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 13, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 14, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 0}
+    layer: 1
+    tile: {fileID: 11400000, guid: f684cdf97edb3a249acfa3e599279654, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 1}
+    layer: 1
+    tile: {fileID: 11400000, guid: e24d9332fa0eee54f8a90fae9732ec00, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 1}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1c337fa8b0eb2bc4da04de25479a4212, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 2}
+    layer: 1
+    tile: {fileID: 11400000, guid: e24d9332fa0eee54f8a90fae9732ec00, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 2}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1c337fa8b0eb2bc4da04de25479a4212, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 3}
+    layer: 1
+    tile: {fileID: 11400000, guid: e24d9332fa0eee54f8a90fae9732ec00, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 3}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1c337fa8b0eb2bc4da04de25479a4212, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 4}
+    layer: 1
+    tile: {fileID: 11400000, guid: e24d9332fa0eee54f8a90fae9732ec00, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 4}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1c337fa8b0eb2bc4da04de25479a4212, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 8}
+    layer: 1
+    tile: {fileID: 11400000, guid: e24d9332fa0eee54f8a90fae9732ec00, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 8}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1c337fa8b0eb2bc4da04de25479a4212, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 9}
+    layer: 1
+    tile: {fileID: 11400000, guid: e24d9332fa0eee54f8a90fae9732ec00, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 9}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1c337fa8b0eb2bc4da04de25479a4212, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 10}
+    layer: 1
+    tile: {fileID: 11400000, guid: e24d9332fa0eee54f8a90fae9732ec00, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 10}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1c337fa8b0eb2bc4da04de25479a4212, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 0, y: 11}
+    layer: 1
+    tile: {fileID: 11400000, guid: e24d9332fa0eee54f8a90fae9732ec00, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  - position: {x: 15, y: 11}
+    layer: 1
+    tile: {fileID: 11400000, guid: 1c337fa8b0eb2bc4da04de25479a4212, type: 2}
+    rotation: 0
+    flipX: 0
+    flipY: 0
+  facilities:
+  - id: gauge_panel_left
+    prefab: {fileID: 4955445471132209215, guid: 058e700013466ab4da0326805e376296, type: 3}
+    cell: {x: 3, y: 12}
+    offset: {x: 0.4375, y: 0.3906002}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: gauge_panel_mid
+    prefab: {fileID: 3797374062810879319, guid: 2bcf53180c557194ca6303bfb4c5a25a, type: 3}
+    cell: {x: 7, y: 12}
+    offset: {x: 0, y: 0.3906002}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: breaker_box_right
+    prefab: {fileID: 3824731897592491663, guid: 4124ca44af8395e4d905e3b728b0afac, type: 3}
+    cell: {x: 10, y: 12}
+    offset: {x: 0.2812004, y: 0.375}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: ZB_FLOW_METER
+    prefab: {fileID: 2807618264038333562, guid: 91b9a9097072e984789e800e569480c6, type: 3}
+    cell: {x: 4, y: 5}
+    offset: {x: 0.25, y: 0.3125}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: ZB_CURRENT_METER
+    prefab: {fileID: 5322611217297859982, guid: c5d34e5a739abad45add73cadba0bc4a, type: 3}
+    cell: {x: 11, y: 5}
+    offset: {x: 0, y: 0.3125}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: valve_stand_left
+    prefab: {fileID: 2553409611829386181, guid: 86b8578d1aed64340b9f176c2769989f, type: 3}
+    cell: {x: 1, y: 6}
+    offset: {x: -0.5, y: 0}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: file_cabinet_tr
+    prefab: {fileID: 3468599037045343731, guid: 060d25eaecb731644b19d8537ff734f2, type: 3}
+    cell: {x: 13, y: 10}
+    offset: {x: 0.4062004, y: 0.25}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: file_cabinet_tl
+    prefab: {fileID: 1422604267711511983, guid: fb49ec3d8179c2147940f65dbbf67837, type: 3}
+    cell: {x: 1, y: 10}
+    offset: {x: -0.40620005, y: 0.25}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: recorder_desk_br
+    prefab: {fileID: 527157458096114260, guid: 48ec168e384af224286e980d3bbb5559, type: 3}
+    cell: {x: 12, y: 2}
+    offset: {x: 0.3437996, y: -0.3125}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: stool_br
+    prefab: {fileID: 2820082460650925198, guid: c200d8ead4cdcfc4c883a3b8dd6eac99, type: 3}
+    cell: {x: 12, y: 1}
+    offset: {x: 0.375, y: -0.125}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: valve_stand_bl
+    prefab: {fileID: 3806228360428553289, guid: 0c382189c88477f478c2bdd738b057a3, type: 3}
+    cell: {x: 1, y: 1}
+    offset: {x: -0.25, y: -0.4375}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: water_puddle_main
+    prefab: {fileID: 2112128035486517879, guid: 6515cc153f45b5846a3d0184381cfc4f, type: 3}
+    cell: {x: 4, y: 5}
+    offset: {x: -0.34380007, y: 0.2656002}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: water_puddle_valve
+    prefab: {fileID: 5039751240562927228, guid: 1af9a0e1818b775408d820f4e1ca4027, type: 3}
+    cell: {x: 1, y: 6}
+    offset: {x: -0.031200051, y: 0.3906002}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: cable_tray_center
+    prefab: {fileID: 446634755626544583, guid: ca82931e9f418784a89ea6e602ad82cf, type: 3}
+    cell: {x: 10, y: 5}
+    offset: {x: -0.2812004, y: -0.2031002}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: cable_tray_electric
+    prefab: {fileID: 4498646090983501606, guid: fdea0dea096529b4284935dd101ba73e, type: 3}
+    cell: {x: 12, y: 5}
+    offset: {x: 0.21879959, y: -0.2031002}
+    rotation: 0
+    scale: {x: 1, y: 1}
+  - id: ZB_RoomEnvelope
+    prefab: {fileID: 1115871458437745236, guid: b982174df43a39a4aba61a5020a1c645, type: 3}
+    cell: {x: 0, y: 1}
+    offset: {x: -0.5, y: -0.5}
+    rotation: 0
+    scale: {x: 1, y: 1}

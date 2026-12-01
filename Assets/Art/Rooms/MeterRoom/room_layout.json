@@ -1,0 +1,562 @@
+{
+  "room_id": "MeterRoom",
+  "room_name": "仪表室（主水表 + 主电表双核心）",
+  "floor_tiles_size": [
+    15,
+    11
+  ],
+  "back_wall_rows": 2,
+  "tile_size_px": 32,
+  "unity_ppu": 32,
+  "canvas_1x_px": [
+    480,
+    416
+  ],
+  "unity_coordinate_convention": "Origin (0, 0) is bottom-left corner of the 15x11 floor. Floor tiles occupy (x: 0..14, y: 0..10) with centers at (x+0.5, y+0.5). Back wall tiles occupy (x: 0..14, y: 11..12).",
+  "wall_tile_grid_top_to_bottom": [
+    [
+      "wall_01.png",
+      "wall_01.png",
+      "wall_02.png",
+      "wall_01.png",
+      "wall_02.png",
+      "wall_01.png",
+      "wall_01.png",
+      "wall_01.png",
+      "wall_01.png",
+      "wall_02.png",
+      "wall_01.png",
+      "wall_01.png",
+      "wall_01.png",
+      "wall_02.png",
+      "wall_01.png"
+    ],
+    [
+      "wall_02.png",
+      "wall_02.png",
+      "wall_02.png",
+      "wall_01.png",
+      "wall_02.png",
+      "wall_01.png",
+      "wall_02.png",
+      "wall_01.png",
+      "wall_02.png",
+      "wall_01.png",
+      "wall_02.png",
+      "wall_02.png",
+      "wall_02.png",
+      "wall_01.png",
+      "wall_02.png"
+    ]
+  ],
+  "floor_tile_grid_top_to_bottom": [
+    [
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png"
+    ],
+    [
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png"
+    ],
+    [
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png"
+    ],
+    [
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png"
+    ],
+    [
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png"
+    ],
+    [
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png"
+    ],
+    [
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png"
+    ],
+    [
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png"
+    ],
+    [
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png"
+    ],
+    [
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png"
+    ],
+    [
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_02.png",
+      "floor_01.png",
+      "floor_02.png",
+      "floor_01.png"
+    ]
+  ],
+  "instances": [
+    {
+      "id": "water_puddle_main",
+      "sprite": "water_puddle.png",
+      "sorting_layer": "FloorDecals",
+      "sorting_order": 1,
+      "pivot": "Center",
+      "flip_x": false,
+      "pixel_top_left": [
+        104,
+        244
+      ],
+      "pixel_size": [
+        58,
+        39
+      ],
+      "unity_world_pos": [
+        4.1562,
+        4.7656
+      ],
+      "note": "主水表底座下方渗漏积水滩"
+    },
+    {
+      "id": "water_puddle_valve",
+      "sprite": "water_puddle.png",
+      "sorting_layer": "FloorDecals",
+      "sorting_order": 2,
+      "pivot": "Center",
+      "flip_x": true,
+      "pixel_top_left": [
+        18,
+        208
+      ],
+      "pixel_size": [
+        58,
+        39
+      ],
+      "unity_world_pos": [
+        1.4688,
+        5.8906
+      ],
+      "note": "左侧立式水阀旁渗水滩"
+    },
+    {
+      "id": "cable_tray_center",
+      "sprite": "cable_tray_floor.png",
+      "sorting_layer": "FloorDecals",
+      "sorting_order": 3,
+      "pivot": "Center",
+      "flip_x": false,
+      "pixel_top_left": [
+        294,
+        266
+      ],
+      "pixel_size": [
+        66,
+        25
+      ],
+      "unity_world_pos": [
+        10.2188,
+        4.2969
+      ],
+      "note": "中段地面电缆保护盖板"
+    },
+    {
+      "id": "cable_tray_electric",
+      "sprite": "cable_tray_floor.png",
+      "sorting_layer": "FloorDecals",
+      "sorting_order": 4,
+      "pivot": "Center",
+      "flip_x": false,
+      "pixel_top_left": [
+        374,
+        266
+      ],
+      "pixel_size": [
+        66,
+        25
+      ],
+      "unity_world_pos": [
+        12.7188,
+        4.2969
+      ],
+      "note": "主电表前方电缆保护盖板"
+    },
+    {
+      "id": "gauge_panel_left",
+      "sprite": "gauge_panel_wall.png",
+      "sorting_layer": "Props",
+      "sorting_order": 10,
+      "pivot": "Center",
+      "flip_x": false,
+      "pixel_top_left": [
+        98,
+        14
+      ],
+      "pixel_size": [
+        56,
+        43
+      ],
+      "unity_world_pos": [
+        3.9375,
+        11.8906
+      ],
+      "note": "后墙左侧三联压力表箱（对应水表区）"
+    },
+    {
+      "id": "gauge_panel_mid",
+      "sprite": "gauge_panel_wall.png",
+      "sorting_layer": "Props",
+      "sorting_order": 11,
+      "pivot": "Center",
+      "flip_x": false,
+      "pixel_top_left": [
+        212,
+        14
+      ],
+      "pixel_size": [
+        56,
+        43
+      ],
+      "unity_world_pos": [
+        7.5,
+        11.8906
+      ],
+      "note": "后墙中央三联监测表箱"
+    },
+    {
+      "id": "breaker_box_right",
+      "sprite": "breaker_box_small.png",
+      "sorting_layer": "Props",
+      "sorting_order": 12,
+      "pivot": "Center",
+      "flip_x": false,
+      "pixel_top_left": [
+        324,
+        10
+      ],
+      "pixel_size": [
+        42,
+        52
+      ],
+      "unity_world_pos": [
+        10.7812,
+        11.875
+      ],
+      "note": "后墙右侧高压分电箱（对应电表区）"
+    },
+    {
+      "id": "water_meter_hero",
+      "sprite": "water_meter_main.png",
+      "sorting_layer": "Props",
+      "sorting_order": 16,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        62,
+        141
+      ],
+      "pixel_size": [
+        180,
+        121
+      ],
+      "unity_world_pos": [
+        4.75,
+        4.8125
+      ],
+      "note": "左侧主视觉核心：纯正视一体化主水表 + 水表历史数据查询终端（可交互调取水表历史数据）",
+      "interactable": true,
+      "interact_role": "water_meter_history_terminal"
+    },
+    {
+      "id": "electric_meter_hero",
+      "sprite": "electric_meter_main.png",
+      "sorting_layer": "Props",
+      "sorting_order": 17,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        286,
+        138
+      ],
+      "pixel_size": [
+        164,
+        124
+      ],
+      "unity_world_pos": [
+        11.5,
+        4.8125
+      ],
+      "note": "右侧主视觉核心：纯正视一体化主电表 + 电表历史数据查询终端（可交互调取电表历史数据）",
+      "interactable": true,
+      "interact_role": "electric_meter_history_terminal"
+    },
+    {
+      "id": "valve_stand_left",
+      "sprite": "valve_stand_water.png",
+      "sorting_layer": "Props",
+      "sorting_order": 15,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        14,
+        152
+      ],
+      "pixel_size": [
+        36,
+        88
+      ],
+      "unity_world_pos": [
+        1.0,
+        5.5
+      ],
+      "note": "主水表左侧总截断水阀立柱"
+    },
+    {
+      "id": "file_cabinet_tr",
+      "sprite": "file_cabinet.png",
+      "sorting_layer": "Props",
+      "sorting_order": 13,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        424,
+        24
+      ],
+      "pixel_size": [
+        42,
+        80
+      ],
+      "unity_world_pos": [
+        13.9062,
+        9.75
+      ],
+      "note": "右上角仪表记录铁皮档案柜"
+    },
+    {
+      "id": "file_cabinet_tl",
+      "sprite": "file_cabinet.png",
+      "sorting_layer": "Props",
+      "sorting_order": 14,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        14,
+        24
+      ],
+      "pixel_size": [
+        42,
+        80
+      ],
+      "unity_world_pos": [
+        1.0938,
+        9.75
+      ],
+      "note": "左上角巡检资料档案柜"
+    },
+    {
+      "id": "recorder_desk_br",
+      "sprite": "recorder_desk.png",
+      "sorting_layer": "Props",
+      "sorting_order": 18,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        374,
+        318
+      ],
+      "pixel_size": [
+        74,
+        60
+      ],
+      "unity_world_pos": [
+        12.8438,
+        1.1875
+      ],
+      "note": "右下角巡检记录工作台（含记录本与万用表）"
+    },
+    {
+      "id": "stool_br",
+      "sprite": "stool_industrial.png",
+      "sorting_layer": "Props",
+      "sorting_order": 19,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        398,
+        362
+      ],
+      "pixel_size": [
+        28,
+        42
+      ],
+      "unity_world_pos": [
+        12.875,
+        0.375
+      ],
+      "note": "巡检工作台前工业圆凳"
+    },
+    {
+      "id": "valve_stand_bl",
+      "sprite": "valve_stand_water.png",
+      "sorting_layer": "Props",
+      "sorting_order": 20,
+      "pivot": "BottomCenter",
+      "flip_x": false,
+      "pixel_top_left": [
+        22,
+        326
+      ],
+      "pixel_size": [
+        36,
+        88
+      ],
+      "unity_world_pos": [
+        1.25,
+        0.0625
+      ],
+      "note": "左下角备用副水阀立柱"
+    }
+  ]
+}

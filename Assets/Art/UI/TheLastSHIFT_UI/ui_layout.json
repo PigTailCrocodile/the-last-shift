@@ -1,0 +1,352 @@
+{
+  "game_title_cn": "最后的换班",
+  "game_title_en": "The Last SHIFT",
+  "canvas_reference_resolution": [
+    640,
+    360
+  ],
+  "unity_canvas_scaler": {
+    "uiScaleMode": "ScaleWithScreenSize",
+    "referenceResolution": [
+      640,
+      360
+    ],
+    "screenMatchMode": "MatchWidthOrHeight",
+    "matchWidthOrHeight": 0.5
+  },
+  "unity_coordinate_convention": "All unity_anchored_pos assume center-anchored RectTransform (anchorMin=0.5, anchorMax=0.5, pivot=0.5) on a 640x360 Canvas.",
+  "title_screen": {
+    "background_sprite": "title_bg.png",
+    "elements": [
+      {
+        "id": "TitleLogoPanel",
+        "type": "Image",
+        "sprite": "title_logo_panel.png",
+        "rect_px": [
+          44,
+          46,
+          264,
+          88
+        ],
+        "interactable": false,
+        "unity_anchored_pos": [
+          -144.0,
+          90.0
+        ],
+        "unity_size_delta": [
+          264,
+          88
+        ]
+      },
+      {
+        "id": "Btn_Start",
+        "type": "Button",
+        "sprite_normal": "btn_title_start_normal.png",
+        "sprite_hover": "btn_title_start_hover.png",
+        "rect_px": [
+          64,
+          158,
+          176,
+          28
+        ],
+        "interactable": true,
+        "label": "开始换班 (NEW SHIFT)",
+        "unity_anchored_pos": [
+          -168.0,
+          8.0
+        ],
+        "unity_size_delta": [
+          176,
+          28
+        ]
+      },
+      {
+        "id": "Btn_Continue",
+        "type": "Button",
+        "sprite_normal": "btn_title_continue_normal.png",
+        "sprite_hover": "btn_title_continue_hover.png",
+        "rect_px": [
+          64,
+          194,
+          176,
+          28
+        ],
+        "interactable": true,
+        "label": "继续调查 (CONTINUE)",
+        "unity_anchored_pos": [
+          -168.0,
+          -28.0
+        ],
+        "unity_size_delta": [
+          176,
+          28
+        ]
+      },
+      {
+        "id": "Btn_Settings",
+        "type": "Button",
+        "sprite_normal": "btn_title_settings_normal.png",
+        "sprite_hover": "btn_title_settings_hover.png",
+        "rect_px": [
+          64,
+          230,
+          176,
+          28
+        ],
+        "interactable": true,
+        "label": "系统设置 (SETTINGS)",
+        "unity_anchored_pos": [
+          -168.0,
+          -64.0
+        ],
+        "unity_size_delta": [
+          176,
+          28
+        ]
+      },
+      {
+        "id": "Btn_Quit",
+        "type": "Button",
+        "sprite_normal": "btn_title_quit_normal.png",
+        "sprite_hover": "btn_title_quit_hover.png",
+        "rect_px": [
+          64,
+          266,
+          176,
+          28
+        ],
+        "interactable": true,
+        "label": "离开电站 (QUIT)",
+        "unity_anchored_pos": [
+          -168.0,
+          -100.0
+        ],
+        "unity_size_delta": [
+          176,
+          28
+        ]
+      },
+      {
+        "id": "SelectorCursor",
+        "type": "Image",
+        "sprite": "ui_cursor_arrow.png",
+        "rect_px": [
+          46,
+          165,
+          14,
+          14
+        ],
+        "interactable": false,
+        "note": "跟随当前选中/悬停按钮的左侧Y坐标动态移动",
+        "unity_anchored_pos": [
+          -267.0,
+          8.0
+        ],
+        "unity_size_delta": [
+          14,
+          14
+        ]
+      }
+    ]
+  },
+  "pause_menu": {
+    "elements": [
+      {
+        "id": "PauseDimOverlay",
+        "type": "Image",
+        "sprite": "pause_dim_overlay.png",
+        "rect_px": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "interactable": false,
+        "unity_anchored_pos": [
+          0.0,
+          0.0
+        ],
+        "unity_size_delta": [
+          640,
+          360
+        ]
+      },
+      {
+        "id": "PausePanelFrame",
+        "type": "Image",
+        "sprite": "pause_panel_frame.png",
+        "rect_px": [
+          186,
+          51,
+          268,
+          258
+        ],
+        "interactable": false,
+        "unity_anchored_pos": [
+          0.0,
+          0.0
+        ],
+        "unity_size_delta": [
+          268,
+          258
+        ]
+      },
+      {
+        "id": "Btn_CloseX",
+        "type": "Button",
+        "sprite_normal": "btn_close_x_normal.png",
+        "sprite_hover": "btn_close_x_hover.png",
+        "rect_px": [
+          429,
+          58,
+          18,
+          18
+        ],
+        "interactable": true,
+        "label": "关闭暂停面板",
+        "unity_anchored_pos": [
+          118.0,
+          113.0
+        ],
+        "unity_size_delta": [
+          18,
+          18
+        ]
+      },
+      {
+        "id": "Btn_Resume",
+        "type": "Button",
+        "sprite_normal": "btn_pause_resume_normal.png",
+        "sprite_hover": "btn_pause_resume_hover.png",
+        "rect_px": [
+          218,
+          95,
+          204,
+          26
+        ],
+        "interactable": true,
+        "label": "继续值班 (RESUME)",
+        "unity_anchored_pos": [
+          0.0,
+          72.0
+        ],
+        "unity_size_delta": [
+          204,
+          26
+        ]
+      },
+      {
+        "id": "Btn_Save",
+        "type": "Button",
+        "sprite_normal": "btn_pause_save_normal.png",
+        "sprite_hover": "btn_pause_save_hover.png",
+        "rect_px": [
+          218,
+          127,
+          204,
+          26
+        ],
+        "interactable": true,
+        "label": "记录日志 (SAVE LOG)",
+        "unity_anchored_pos": [
+          0.0,
+          40.0
+        ],
+        "unity_size_delta": [
+          204,
+          26
+        ]
+      },
+      {
+        "id": "Btn_Settings",
+        "type": "Button",
+        "sprite_normal": "btn_pause_settings_normal.png",
+        "sprite_hover": "btn_pause_settings_hover.png",
+        "rect_px": [
+          218,
+          159,
+          204,
+          26
+        ],
+        "interactable": true,
+        "label": "系统设置 (SETTINGS)",
+        "unity_anchored_pos": [
+          0.0,
+          8.0
+        ],
+        "unity_size_delta": [
+          204,
+          26
+        ]
+      },
+      {
+        "id": "Btn_Mainmenu",
+        "type": "Button",
+        "sprite_normal": "btn_pause_mainmenu_normal.png",
+        "sprite_hover": "btn_pause_mainmenu_hover.png",
+        "rect_px": [
+          218,
+          191,
+          204,
+          26
+        ],
+        "interactable": true,
+        "label": "返回标题 (MAIN MENU)",
+        "unity_anchored_pos": [
+          0.0,
+          -24.0
+        ],
+        "unity_size_delta": [
+          204,
+          26
+        ]
+      },
+      {
+        "id": "Slider_MasterVolume",
+        "type": "Slider",
+        "sprite_track": "slider_track.png",
+        "sprite_fill": "slider_fill.png",
+        "sprite_handle_normal": "slider_handle_normal.png",
+        "sprite_handle_hover": "slider_handle_hover.png",
+        "rect_px": [
+          290,
+          243,
+          134,
+          12
+        ],
+        "interactable": true,
+        "label": "主音量滑条",
+        "unity_anchored_pos": [
+          37.0,
+          -69.0
+        ],
+        "unity_size_delta": [
+          134,
+          12
+        ]
+      },
+      {
+        "id": "Toggle_AmbientAudio",
+        "type": "Toggle",
+        "sprite_off": "toggle_off.png",
+        "sprite_on": "toggle_on.png",
+        "rect_px": [
+          390,
+          268,
+          34,
+          18
+        ],
+        "interactable": true,
+        "label": "环境音效开关",
+        "unity_anchored_pos": [
+          87.0,
+          -97.0
+        ],
+        "unity_size_delta": [
+          34,
+          18
+        ]
+      }
+    ]
+  }
+}

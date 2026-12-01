@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2bc21f2825ac7b4e8c159f16a56f104, type: 3}
+  m_Name: ZBArchivePalette
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: 4440458fe43f36c4fbc6e8279c11a240, type: 2}
+  - {fileID: 11400000, guid: 03e0687dbf7f00142a80512f237b9930, type: 2}
+  - {fileID: 11400000, guid: 63e7f500a190bdf4f88eb0259af3bbe8, type: 2}
+  - {fileID: 11400000, guid: 6cb75420301c75545b50b9882f4f4fe6, type: 2}
+  - {fileID: 11400000, guid: c0972621104dc624dba2c310d11f1ce5, type: 2}
+  - {fileID: 11400000, guid: 40097796a99bc974ca87234937cf861a, type: 2}
+  - {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+  - {fileID: 11400000, guid: e24d9332fa0eee54f8a90fae9732ec00, type: 2}
+  - {fileID: 11400000, guid: 1c337fa8b0eb2bc4da04de25479a4212, type: 2}
+  - {fileID: 11400000, guid: 9518d4b8b3ca43145afa06f93f718c19, type: 2}
+  - {fileID: 11400000, guid: f42b5da1d7f128b4980fb30528587be9, type: 2}
+  - {fileID: 11400000, guid: 82ea81b3b0236914cbb4110f65e19f7e, type: 2}
+  - {fileID: 11400000, guid: f684cdf97edb3a249acfa3e599279654, type: 2}
+  facilities:
+  - {fileID: 8140068051195112481, guid: f2ab4d518d24f1246b6d13689078f76b, type: 3}
+  - {fileID: 6244728725642435734, guid: b3d1fe7f97a3ca944ba0865e9bf75113, type: 3}
+  - {fileID: 8212345639683853926, guid: 0a0cc1aa5aabd674b8b6fe098de1887a, type: 3}
+  - {fileID: 3932428710705015702, guid: 93cd8c8cda70d414cb47389c149009c1, type: 3}
+  - {fileID: 3855577794696158243, guid: fbc74eb584ffd724795d458fed634b6a, type: 3}
+  - {fileID: 9086953424959719402, guid: 8cb9122c40e92d343bced2f479238930, type: 3}
+  - {fileID: 1381599186426460246, guid: 8a67fab0b7f181742aa39b7a1140997f, type: 3}
+  - {fileID: 5816584226139177958, guid: 5700d70d4a529cd4ebbd0b8e40d95617, type: 3}
+  - {fileID: 5238473584010710347, guid: 55dfa3bd722c56949ba241840bd8a146, type: 3}
+  - {fileID: 4527201155547597639, guid: a50989e86eb927249b48c1dd3d5d3e71, type: 3}

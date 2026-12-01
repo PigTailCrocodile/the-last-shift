@@ -1,0 +1,2438 @@
+{
+  "events": [
+    {
+      "day": 0,
+      "hour": 16,
+      "minute": 50,
+      "second": 0,
+      "location": "厂外 / 全厂",
+      "truth": "周边地震，外部电网线路断开",
+      "id": "grid_cut"
+    },
+    {
+      "day": 0,
+      "hour": 16,
+      "minute": 55,
+      "second": 0,
+      "location": "F04",
+      "truth": "柴油机成功接替供电，全厂在柴油电力下运转",
+      "id": "diesel_takeover"
+    },
+    {
+      "day": 0,
+      "hour": 17,
+      "minute": 35,
+      "second": 20,
+      "location": "F15/F01",
+      "truth": "维克托以“紧急培训”调走霍华德，让连续值班 24 小时的艾寇接管中控",
+      "id": "training_swap"
+    },
+    {
+      "day": 0,
+      "hour": 17,
+      "minute": 52,
+      "second": 10,
+      "location": "F01",
+      "truth": "艾寇交接主控权限，显露疲惫",
+      "id": "eko_takes_duty"
+    },
+    {
+      "day": 0,
+      "hour": 18,
+      "minute": 5,
+      "second": 40,
+      "location": "F04",
+      "truth": "维克托在仍供电的柴油机系统中留下隐蔽的延迟故障",
+      "id": "diesel_warning"
+    },
+    {
+      "day": 0,
+      "hour": 18,
+      "minute": 10,
+      "second": 12,
+      "location": "F06 / 远程控制",
+      "truth": "维克托撤销 P-B 缓冲剂泵的输出许可，A 路普通水仍流向反应堆，特殊材料不稳定性增长",
+      "id": "buffer_block"
+    },
+    {
+      "day": 0,
+      "hour": 18,
+      "minute": 16,
+      "second": 30,
+      "location": "F16",
+      "truth": "相位发电系统温度与相位读数首次异常；此时 TR-01 尚完整",
+      "id": "phase_initial"
+    },
+    {
+      "day": 0,
+      "hour": 18,
+      "minute": 19,
+      "second": 18,
+      "location": "F16",
+      "truth": "霍华德查看相位系统异常，靠近调频器",
+      "id": "howard_checks"
+    },
+    {
+      "day": 0,
+      "hour": 18,
+      "minute": 21,
+      "second": 3,
+      "location": "F16",
+      "truth": "霍华德为止损进行紧急隔离，TR-01 物理损坏；之后异常恶化速度下降",
+      "id": "trim_damage"
+    },
+    {
+      "day": 0,
+      "hour": 18,
+      "minute": 24,
+      "second": 16,
+      "location": "F16 设备间",
+      "truth": "霍华德与维克托对话，霍华德交出异常检修报告；双方当时的局部行为看起来正常",
+      "id": "handoff"
+    },
+    {
+      "day": 0,
+      "hour": 18,
+      "minute": 25,
+      "second": 40,
+      "location": "F16 / 流程系统",
+      "truth": "报告未正常送达中控",
+      "id": "missing_report"
+    },
+    {
+      "day": 0,
+      "hour": 18,
+      "minute": 30,
+      "second": 6,
+      "location": "Z-A/F06",
+      "truth": "维克托预置应急注水模板 EW-01。正式队列随后创建，提交与批准分别记录。",
+      "id": "route_preset"
+    },
+    {
+      "day": 0,
+      "hour": 18,
+      "minute": 35,
+      "second": 28,
+      "location": "F01",
+      "truth": "艾寇把部分报警置于维护静音，签名真实",
+      "id": "muted_alarm"
+    },
+    {
+      "day": 0,
+      "hour": 19,
+      "minute": 7,
+      "second": 12,
+      "location": "F15",
+      "truth": "霍华德对报警处理和培训安排表达不满",
+      "id": "howard_objects"
+    },
+    {
+      "day": 1,
+      "hour": 0,
+      "minute": 0,
+      "second": 8,
+      "location": "F01 审批队列",
+      "truth": "维克托预置异常应急注入请求，状态为待复核、尚未执行",
+      "id": "request_created"
+    },
+    {
+      "day": 1,
+      "hour": 3,
+      "minute": 12,
+      "second": 4,
+      "location": "F04",
+      "truth": "柴油机延迟故障造成供电失效；此时没有发生第二次地震",
+      "id": "diesel_failure"
+    },
+    {
+      "day": 1,
+      "hour": 3,
+      "minute": 14,
+      "second": 20,
+      "location": "全厂广播",
+      "truth": "全厂通报柴油供电故障",
+      "id": "broadcast"
+    },
+    {
+      "day": 1,
+      "hour": 3,
+      "minute": 15,
+      "second": 12,
+      "location": "F01/F16",
+      "truth": "霍华德主动前往 F16 调配端核实电力是否送出，再计划处理 F04 柴油机",
+      "id": "howard_departs"
+    },
+    {
+      "day": 1,
+      "hour": 3,
+      "minute": 18,
+      "second": 32,
+      "location": "F16 上方气闸",
+      "truth": "霍华德通过外门虹膜验证，但内门指纹因篡改记录验证失败，被困双门夹层；相位磁场干扰阻碍无线求援",
+      "id": "airlock_outer"
+    },
+    {
+      "id": "airlock_inner",
+      "day": 1,
+      "hour": 3,
+      "minute": 18,
+      "second": 41,
+      "location": "F16",
+      "truth": "内门指纹验证拒绝"
+    },
+    {
+      "day": 1,
+      "hour": 3,
+      "minute": 20,
+      "second": 10,
+      "location": "F16 主机区",
+      "truth": "维克托通过另一路有权访问的入口进一步破坏 P-G 主机，使相位与磁场异常恶化；霍华德仍在夹层",
+      "id": "phase_second"
+    },
+    {
+      "day": 1,
+      "hour": 3,
+      "minute": 28,
+      "second": 45,
+      "location": "F06",
+      "truth": "维克托关闭正常混合冷却剂总阀 MV-01，使正常冷却无法持续",
+      "id": "cooling_valve"
+    },
+    {
+      "day": 1,
+      "hour": 3,
+      "minute": 36,
+      "second": 24,
+      "location": "厂内权限档案",
+      "truth": "维克托仍在厂内。此时点缺少可核对的具体位置记录。",
+      "id": "victor_exits"
+    },
+    {
+      "day": 1,
+      "hour": 5,
+      "minute": 38,
+      "second": 14,
+      "location": "厂内终端 / F01",
+      "truth": "一条先前存在的请求从厂内终端远程提交。会话实际控制者需要独立证据。",
+      "id": "remote_submit"
+    },
+    {
+      "day": 1,
+      "hour": 5,
+      "minute": 40,
+      "second": 6,
+      "location": "F01",
+      "truth": "艾寇误以为应急注入可补救，亲自批准请求，系统记录其操作员签名",
+      "id": "eko_approval"
+    },
+    {
+      "day": 1,
+      "hour": 5,
+      "minute": 41,
+      "second": 20,
+      "location": "应急纯水回路/反应堆",
+      "truth": "独立的一次性应急水源经虚构的 EV-01 注入阀进入堆芯，触发已失稳相位材料的剧烈反应",
+      "id": "emergency_injection"
+    },
+    {
+      "day": 1,
+      "hour": 5,
+      "minute": 45,
+      "second": 0,
+      "location": "全厂",
+      "truth": "原始历史中核电站灾变，维克托试图嫁祸艾寇",
+      "id": "disaster"
+    }
+  ],
+  "clues": [
+    {
+      "id": "S15",
+      "tier": "P0",
+      "question": "艾寇在 D1 05:40 批准了致命请求，她是凶手？",
+      "carrierDescription": "F01 审批屏直接读签名",
+      "followUp": "批准前，这笔请求是怎么进入队列的？"
+    },
+    {
+      "id": "S04",
+      "tier": "P0",
+      "question": "F06 B 泵怎么会突然停止输出？",
+      "carrierDescription": "F06 DB-01 机器人 Scratch 修复→LG-01",
+      "followUp": "B 泵受到控制时，厂房还处于正常供电状态吗？F04 的供电记录也许能对上。"
+    },
+    {
+      "id": "S01",
+      "tier": "P0",
+      "question": "地震后厂房为何还能供电？",
+      "carrierDescription": "F04 机组背面供电状态屏",
+      "followUp": "接替之后，备用供电维持到什么时候？"
+    },
+    {
+      "id": "S09",
+      "tier": "P0",
+      "question": "柴油机运行多个小时后为何在 D1 03:12 失效？",
+      "carrierDescription": "F04 机组后侧黑匣子 Scratch",
+      "followUp": "机组失效之前，内部记录为什么已有异常？"
+    },
+    {
+      "id": "S05",
+      "tier": "P0",
+      "question": "霍华德损坏了 F16 调频器，是否造成温度异常？",
+      "carrierDescription": "F16 相位主机检修日志",
+      "followUp": "霍华德操作调频器之前，系统是否已经异常？F16 主机的检修日志留下了两次记录的时刻。"
+    },
+    {
+      "id": "S06",
+      "tier": "P0",
+      "followUp": "检修报告后来去了哪里？",
+      "question": "霍华德与维克托在 18:24 都在 F16，双方说了什么？",
+      "carrierDescription": "F16 · 检修回响"
+    },
+    {
+      "id": "S10",
+      "tier": "P0",
+      "question": "门禁面板只留下了外门记录。内门是否也有通行记录？",
+      "carrierDescription": "F16 北口气闸历史记录 + Scratch",
+      "followUp": "霍华德受困时，主机区还有别的记录吗？C05 的镜像也许能对照。",
+      "followUpAfter": "NOTE_F16_AIRLOCK_CALL"
+    },
+    {
+      "id": "S11",
+      "tier": "P0",
+      "question": "霍华德仍在 F16 时 03:20 又发生严重异常，是他吗？",
+      "carrierDescription": "C05 外部镜像 Scratch",
+      "followUp": "主机记录的时刻，能和北口的门禁缓存对上吗？"
+    },
+    {
+      "id": "S14",
+      "tier": "P0",
+      "question": "05:40 是艾寇批准，05:38 请求又来自何方？",
+      "carrierDescription": "F01 同一审批屏的深层审计 Scratch",
+      "followUp": "两项操作由同一次会话完成吗？"
+    },
+    {
+      "id": "S08",
+      "tier": "P1",
+      "question": "为什么午夜已有最终注入请求？",
+      "carrierDescription": "F01 请求队列离线副本"
+    },
+    {
+      "id": "S03",
+      "tier": "P1",
+      "question": "维克托在 18:05 到 F04 是维护还是破坏？",
+      "carrierDescription": "F04 检修登记和现场物证"
+    },
+    {
+      "id": "S02",
+      "tier": "P1",
+      "question": "为什么疲劳的艾寇替换霍华德？",
+      "carrierDescription": "F15 手写排班表、F01 同期签发原表与核查报告"
+    },
+    {
+      "id": "S12",
+      "tier": "P1",
+      "question": "F06 MV-01 总阀为何关闭？",
+      "carrierDescription": "F06 MV-01 物证 + 操作记录"
+    },
+    {
+      "id": "S16",
+      "tier": "P1",
+      "question": "总阀已关闭，怎么还能最后注入大量纯水？",
+      "carrierDescription": "注水黑匣子/应急水箱状态"
+    },
+    {
+      "id": "S17",
+      "tier": "P1",
+      "question": "多区域事件是否来自同一个策划者？",
+      "carrierDescription": "Z-B/F01 会话记录 + F04/F16 门禁 + F06"
+    },
+    {
+      "id": "S07",
+      "tier": "P2",
+      "question": "艾寇为什么把警报静音？",
+      "carrierDescription": "F01 报警设置日志与感知回溯"
+    },
+    {
+      "id": "S13",
+      "tier": "P2",
+      "question": "现有记录能核实维克托哪些厂内活动与权限？",
+      "carrierDescription": "厂内检修记录、历史观察和权限档案"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "NOTE_F01_INVESTIGATION_BLACKOUT",
+      "room": "F01",
+      "carrier": "正式目录调查",
+      "title": "查目录后因辐射失去意识",
+      "body": "查过正式目录后，我因辐射过量失去行动能力。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F15_MEDICAL_RETURN",
+      "room": "F15",
+      "carrier": "医务室苏醒",
+      "title": "医务室苏醒",
+      "body": "我因辐射失去意识，醒来时已在 F15 医务室。此前的调查记录还在。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F01_APPROVAL",
+      "clue": "S15",
+      "room": "F01",
+      "carrier": "F01-AUDIT-01",
+      "eventId": "eko_approval",
+      "title": "艾寇的批准签名",
+      "keyword": "人工签名有效",
+      "body": "操作员 艾寇（EKO）｜请求类型 最终应急注入｜结果 已批准，人工签名有效。",
+      "layer": "direct"
+    },
+    {
+      "id": "NOTE_F01_REMOTE_SUBMIT",
+      "clue": "S14",
+      "room": "F01",
+      "carrier": "F01-AUDIT-01",
+      "eventId": "remote_submit",
+      "title": "远程提交",
+      "keyword": "厂内终端远程提交",
+      "body": "紧急注入请求由厂内终端远程提交。提交会话与人工批准账号是两条独立记录。当前记录无法确认会话实际控制者。",
+      "layer": "deep"
+    },
+    {
+      "id": "NOTE_F06_B_BLOCK",
+      "clue": "S04",
+      "room": "F06",
+      "carrier": "F06-LG-01",
+      "eventId": "buffer_block",
+      "title": "B 泵操作日志",
+      "keyword": "A 路仍有普通水输出",
+      "body": "B 泵被远程停止。许可记录显示缓冲剂输出被禁止，当时 A 路仍有普通水输出。混合总阀随后关闭，两份操作是不同记录，时标均未保留。日志留有可到 F01 查询的厂内会话索引。",
+      "hideTiming": true,
+      "layer": "direct"
+    },
+    {
+      "id": "NOTE_ZB_MV01_FLOW",
+      "room": "Z-B",
+      "carrier": "F06 检测仪表",
+      "title": "MV-01 流量曲线",
+      "imageResource": "ShiftV52/P04/MV01Trace",
+      "keyword": "随后稳定在较低水平",
+      "body": "MV-01 混合总阀的注水量原本稳定。事故前一天 18:10 流量下降，随后稳定在较低水平。次日 03:28 流量归零。",
+      "requiresInvestigation": true,
+      "layer": "observation"
+    },
+    {
+      "id": "NOTE_ZB_F16_CURRENT",
+      "room": "Z-B",
+      "carrier": "F16 检测电流表",
+      "title": "F16 电流异常",
+      "imageResource": "ShiftV52/P04/F16CurrentTrace",
+      "keyword": "电流明显波动并急剧上升",
+      "body": "调频器的检测记录显示，18:19 起电流明显波动并急剧上升。",
+      "requiresInvestigation": true,
+      "layer": "observation"
+    },
+    {
+      "id": "RESULT_RECALL_MV01",
+      "room": "Z-B",
+      "carrier": "回忆",
+      "title": "回忆 · 混合总阀",
+      "body": "MV-01 在 F06 注水设备间，是正常混合供液的总出口。曲线只留了流量变化，谁操作过、为什么变化，我还得去技术档案里查。",
+      "thoughtResult": true
+    },
+    {
+      "id": "RESULT_RECALL_REGULATOR",
+      "room": "Z-B",
+      "carrier": "回忆",
+      "title": "回忆 · 调频器",
+      "body": "调频器用于调节 F16 相位系统的输出，电流表记录的是输出端现象。光凭这段波动，我没法判断异常从哪儿开始。得去查技术档案。",
+      "thoughtResult": true
+    },
+    {
+      "id": "RESULT_INFER_B_STOP",
+      "room": "F06",
+      "carrier": "Z-B 流量曲线与 F06 操作日志",
+      "eventId": "buffer_block",
+      "title": "B 泵远程停运时刻",
+      "body": "流量先下跌后重新稳定，符合 B 泵被远程停止而 A 路仍在出力的记录。",
+      "thoughtResult": true
+    },
+    {
+      "id": "RESULT_INFER_MV01_CLOSED",
+      "room": "F06",
+      "carrier": "Z-B 流量曲线与 F06 操作日志",
+      "eventId": "cooling_valve",
+      "title": "MV-01 混合总阀关闭时刻",
+      "body": "两路共用的出口流量完全归零，与日志中总阀关闭的操作相符。",
+      "thoughtResult": true
+    },
+    {
+      "id": "RESULT_CHALLENGE_EKO",
+      "room": "F01",
+      "carrier": "审批签名佐证",
+      "title": "请求是谁发起的？",
+      "body": "这条签名只证明艾寇批准了注水。请求在艾寇批准之前已经存在。当前记录无法确认发起者，我得查找原始提交。",
+      "thoughtResult": true
+    },
+    {
+      "id": "NOTE_F06_DIESEL_LOSS",
+      "clue": "S04",
+      "room": "F06",
+      "carrier": "F06-LG-01",
+      "eventId": "diesel_failure",
+      "title": "动力受限",
+      "supplemental": true,
+      "keyword": "持续动力受限",
+      "body": "柴油持续供电失效后，供水设备进入持续动力受限状态。",
+      "layer": "legacy"
+    },
+    {
+      "id": "NOTE_F04_GRID_LOSS",
+      "clue": "S01",
+      "room": "F04",
+      "carrier": "F04-STATUS-01",
+      "eventId": "grid_cut",
+      "title": "外电中断",
+      "keyword": "外部电网线路断开",
+      "body": "地震导致外部电网线路断开。",
+      "layer": "direct"
+    },
+    {
+      "id": "NOTE_F04_DIESEL_ACTIVE",
+      "clue": "S01",
+      "room": "F04",
+      "carrier": "F04-STATUS-01",
+      "eventId": "diesel_takeover",
+      "title": "柴油接替",
+      "keyword": "备用柴油机接替",
+      "body": "备用柴油机接替后，厂房获得持续供电。",
+      "layer": "direct"
+    },
+    {
+      "id": "NOTE_F04_EARLY_WARNING",
+      "clue": "S09",
+      "room": "F04",
+      "carrier": "F04-BB-01",
+      "eventId": "diesel_warning",
+      "title": "早期异常",
+      "keyword": "内部异常",
+      "body": "柴油机在承担供电期间记录到一条内部异常。",
+      "layer": "deep"
+    },
+    {
+      "id": "NOTE_F04_DELAYED_FAILURE",
+      "clue": "S09",
+      "room": "F04",
+      "carrier": "F04-BB-01",
+      "eventId": "diesel_failure",
+      "title": "持续供电失效",
+      "keyword": "柴油机发生延迟故障",
+      "body": "柴油机发生延迟故障，厂房持续供电中断。当时未录得新的地震事件。",
+      "layer": "deep"
+    },
+    {
+      "id": "NOTE_F16_TR_DAMAGE",
+      "clue": "S05",
+      "room": "F16",
+      "carrier": "F16-PG-01",
+      "eventId": "trim_damage",
+      "title": "调频器损坏",
+      "keyword": "TR-01 有物理损伤",
+      "body": "TR-01 有物理损伤，动作记录表明霍华德当时操作了设备。",
+      "layer": "deep"
+    },
+    {
+      "id": "NOTE_F16_TEMP_EARLY",
+      "clue": "S05",
+      "room": "F16",
+      "carrier": "F16-PG-01",
+      "eventId": "phase_initial",
+      "title": "首次温度异常",
+      "keyword": "首次温度异常",
+      "body": "相位主机的检修日志记录了系统首次温度异常。",
+      "layer": "deep"
+    },
+    {
+      "id": "NOTE_F16_SLOWDOWN",
+      "clue": "S05",
+      "room": "F16",
+      "carrier": "F16-PG-01",
+      "eventId": "trim_damage",
+      "title": "升温趋缓",
+      "supplemental": true,
+      "keyword": "升温速度减小",
+      "body": "检修日志显示 TR-01 损坏后，异常期间的升温速度减小。",
+      "layer": "deep"
+    },
+    {
+      "id": "NOTE_F16_MEETING",
+      "clue": "S06",
+      "room": "F16",
+      "carrier": "F16-TIMELINE-1824",
+      "eventId": "handoff",
+      "title": "F16 设备间会面",
+      "supplemental": true,
+      "keyword": "检查温度异常",
+      "body": "霍华德告诉维克托，他来 F16 检查温度异常。",
+      "layer": "jump"
+    },
+    {
+      "id": "NOTE_F16_REPORT_HANDOFF",
+      "clue": "S06",
+      "room": "F16",
+      "carrier": "F16-TIMELINE-1824",
+      "eventId": "handoff",
+      "title": "报告交接",
+      "keyword": "把检修说明交给维克托",
+      "body": "霍华德把检修说明交给维克托，维克托表示会送去主控。",
+      "layer": "jump"
+    },
+    {
+      "id": "NOTE_F16_HOWARD_AIRLOCK",
+      "clue": "S10",
+      "room": "F16",
+      "carrier": "F16-AIRLOCK-LOG-01",
+      "eventId": "airlock_outer",
+      "title": "外门虹膜通过",
+      "keyword": "通过外门虹膜验证",
+      "body": "霍华德通过外门虹膜验证，进入气闸。",
+      "layer": "direct"
+    },
+    {
+      "id": "NOTE_F16_INNER_DENIED",
+      "clue": "S10",
+      "room": "F16",
+      "carrier": "F16-AIRLOCK-LOG-01",
+      "eventId": "airlock_inner",
+      "title": "内门指纹被拒",
+      "supplemental": true,
+      "keyword": "内门指纹验证拒绝",
+      "body": "内门指纹验证拒绝。双门互锁，记录没有显示霍华德通过内门。",
+      "layer": "deep"
+    },
+    {
+      "id": "NOTE_F16_AIRLOCK_CALL",
+      "clue": "S10",
+      "room": "F16",
+      "carrier": "F16-AIRLOCK-LOG-01",
+      "eventId": "airlock_inner",
+      "title": "夹层求援缓存",
+      "supplemental": true,
+      "keyword": "双门夹层",
+      "body": "求援缓存来自双门夹层。无线通信当时受到干扰。",
+      "layer": "deep"
+    },
+    {
+      "id": "NOTE_F16_PHASE_FIRST",
+      "clue": "S11",
+      "room": "F16",
+      "carrier": "F16-L-01",
+      "eventId": "phase_initial",
+      "title": "主机首次异常",
+      "supplemental": true,
+      "keyword": "首次温度和相位异常",
+      "body": "相位系统记录到首次温度和相位异常。",
+      "layer": "legacy"
+    },
+    {
+      "id": "NOTE_F16_SECOND_EVENT",
+      "clue": "S11",
+      "room": "F16",
+      "carrier": "F16-L-01",
+      "eventId": "phase_second",
+      "title": "主机第二次严重异常",
+      "keyword": "新的严重异常",
+      "body": "C05 的主机镜像记录了一次新的严重异常。日志没有记录操作人。",
+      "layer": "deep"
+    },
+    {
+      "id": "NOTE_F01_COMM_INSPECTED",
+      "room": "F01",
+      "carrier": "F01 排班数据存放系统",
+      "title": "排班数据存放系统",
+      "body": "本机保存中控排班的原始签发快照。可以接入系统编写核查程序，逐项比较签发记录与 F15 手写排班表。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F15_ORIGINAL_SHIFT",
+      "clue": "S02",
+      "room": "F15",
+      "carrier": "F15 考勤排班板",
+      "title": "F15 手写工号表",
+      "keyword": "已连续值班约 24 小时",
+      "body": "当班现场张贴的手写工号表。纸边记有霍华德暂离培训，交接备注记载艾寇已连续值班约 24 小时。同期的签发原表留存在 F01 通讯终端。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F15_SHIFT_FLAG",
+      "clue": "S02",
+      "room": "F15",
+      "carrier": "F15 排班检测",
+      "title": "异常排班复核标记",
+      "body": "旧版核查标记。请到 F01 通讯终端比对同期签发原表。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F04_BLACKBOX_OPENED",
+      "room": "F04",
+      "carrier": "F04-BB-01",
+      "title": "黑匣子初查",
+      "body": "机组已停转，现状不足以判断何时停供。黑匣子仍可尝试回放。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F04_MAINT_FLAG",
+      "room": "F04",
+      "carrier": "F04 检修登记",
+      "title": "检修记录与自检窗口",
+      "supplemental": true,
+      "keyword": "运行良好",
+      "body": "检修登记显示维克托在这一时段检查机组，填写「运行良好」。若黑匣子同时记录异常，应对照原始记录复核。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S03",
+      "eventId": "diesel_warning"
+    },
+    {
+      "id": "NOTE_F04_PART_A",
+      "room": "F04",
+      "carrier": "F04 油污检查点",
+      "title": "条状元件 A",
+      "keyword": "壳体的型号标记",
+      "body": "油污下有一枚受损条状元件。壳体的型号标记仍有一段可辨，双卡口轮廓完整。我可以带着这些特征去 Z-A 查图册。独立序列号已经无法辨认。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S03"
+    },
+    {
+      "id": "NOTE_F04_LOCAL_FAULT",
+      "room": "F04",
+      "carrier": "F04 油污检查点",
+      "title": "局部损伤记录",
+      "supplemental": true,
+      "keyword": "损伤集中在该条状元件",
+      "body": "损伤集中在该条状元件，周边可见部位没有同样的痕迹。仅凭现场不能还原故障机制。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S03"
+    },
+    {
+      "id": "NOTE_F06_DB01_TIER2",
+      "room": "F06",
+      "carrier": "DB-01",
+      "title": "现场故障确认",
+      "body": "现场已确认故障类型。维修仅涉及这间设备间的维护电源。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F06_FAULT_CONNECTOR",
+      "room": "F06",
+      "carrier": "DB-01",
+      "title": "现场故障 · 接头脱落",
+      "body": "诊断显示这一轮的故障属于接头脱落。把这个结果带给维修机器人。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F06_FAULT_HARNESS",
+      "room": "F06",
+      "carrier": "DB-01",
+      "title": "现场故障 · 线束断裂",
+      "body": "诊断显示这一轮的故障属于线束断裂。把这个结果带给维修机器人。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F06_FAULT_TERMINAL",
+      "room": "F06",
+      "carrier": "DB-01",
+      "title": "现场故障 · 端子损坏",
+      "body": "诊断显示这一轮的故障属于端子损坏。把这个结果带给维修机器人。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F06_MV01_POSITION",
+      "room": "F06",
+      "carrier": "MV-01",
+      "title": "总阀现场位置",
+      "body": "总阀的机械指示停在关闭位置。它现在是关闭的，现场位置无法说明关闭时刻。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S12"
+    },
+    {
+      "id": "NOTE_F16_PROTECTION_FEEDBACK",
+      "room": "F16",
+      "carrier": "相位主机 · 保护反馈",
+      "title": "保护状态缓存",
+      "keyword": "动作完成反馈缺失",
+      "body": "主机保存的保护请求有记录，应有的动作完成反馈缺失。这份缓存只记录设备状态。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S05"
+    },
+    {
+      "id": "NOTE_F16_EMPTY_CORE_SEAT",
+      "room": "F16",
+      "carrier": "相位主机 · 芯座",
+      "title": "空置的保护芯座",
+      "keyword": "执行芯已经不在座上",
+      "body": "保护组件外壳与芯座仍在，执行芯已经不在座上。可见固定轮廓，找不到能与其他物件直接对应的唯一标识。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S05"
+    },
+    {
+      "id": "NOTE_F01_REPORT_DIR_GAP",
+      "room": "F01",
+      "carrier": "F01 维修面板 · 正式目录",
+      "title": "正式目录缺少 F16 报告",
+      "keyword": "查不到正式归档",
+      "body": "正式事故报告目录里找不到霍华德在 F16 交出的那份报告。目录只能说明当前查不到正式归档。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S06"
+    },
+    {
+      "id": "NOTE_F01_DECODER_CACHE_OPEN",
+      "room": "F01",
+      "carrier": "F01 维护译码器",
+      "title": "维护缓存已打开",
+      "body": "设备已通过译码检测，维护审计缓存可逐项查看。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F01_ALARM_AUDIT",
+      "room": "F01",
+      "carrier": "F01 维护审计",
+      "title": "报警维护静音记录",
+      "keyword": "维护静音",
+      "body": "记录显示部分报警转入维护静音，签名有效。缓存保存了此操作，当前未见删除历史的记录。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S07",
+      "eventId": "muted_alarm"
+    },
+    {
+      "id": "NOTE_F01_REQUEST_QUEUE",
+      "room": "F01",
+      "carrier": "F01 维护审计",
+      "title": "午夜请求队列",
+      "keyword": "预置请求",
+      "body": "工号 E-901｜D1 00:00｜预置请求：“紧急注水”。\n源模板 EW-01。队列待复核，尚未执行。远程提交与人工批准另有记录。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S08",
+      "eventId": "request_created"
+    },
+    {
+      "id": "NOTE_F01_SIGNED_ROSTER",
+      "room": "F01",
+      "carrier": "F01 通讯终端",
+      "title": "同期签发原表",
+      "keyword": "调班前签发快照",
+      "body": "通讯终端保存的调班前签发快照。原定岗位可在终端回查。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S02"
+    },
+    {
+      "id": "NOTE_F15_ROSTER_MISMATCH",
+      "room": "F01",
+      "carrier": "F01 通讯终端",
+      "title": "工号核查异常报告",
+      "keyword": "现场工号与签发原表存在差异",
+      "body": "逐行核查发现同一轮值的现场工号与签发原表存在差异。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S02"
+    },
+    {
+      "id": "NOTE_F15_PAPER_OVERWRITE",
+      "room": "F15",
+      "carrier": "F15 考勤排班板",
+      "title": "现场排班笔迹",
+      "supplemental": true,
+      "keyword": "重描和擦改痕迹",
+      "body": "复查表格后发现相应工号栏有重描和擦改痕迹。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S02"
+    },
+    {
+      "id": "NOTE_F15_ROSTER_ALL_MATCH",
+      "room": "F01",
+      "carrier": "F01 通讯终端",
+      "title": "工号核查报告",
+      "body": "同期排班核查已完成，详见通讯终端报告。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "clue": "S02"
+    },
+    {
+      "id": "NOTE_F01_BPUMP_SIGNED_COMMAND",
+      "room": "F01",
+      "carrier": "F01 后台 · 个人签令审计",
+      "title": "B 泵停机指令",
+      "keyword": "停止相位稳定剂供给",
+      "body": "个人签令｜工号 E-901｜签令校验通过。操作对象为 F06 B 泵，指令为停止相位稳定剂供给。设备已接收。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "eventId": "buffer_block"
+    },
+    {
+      "id": "NOTE_F01_MV01_SIGNED_COMMAND",
+      "room": "F01",
+      "carrier": "F01 后台 · 个人签令审计",
+      "title": "MV-01 关闭指令",
+      "keyword": "MV-01",
+      "body": "个人签令｜工号 E-901｜签令校验通过。操作对象为 F06 混合总阀 MV-01，指令为关闭。设备已接收。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "eventId": "cooling_valve"
+    },
+    {
+      "id": "NOTE_F01_INJECTION_PRESET_SIGNED",
+      "room": "F01",
+      "carrier": "F01 后台 · 个人签令审计",
+      "title": "应急注水预置签令",
+      "keyword": "预置模板 EW-01",
+      "body": "个人签令｜工号 E-901｜签令校验通过。操作为预置应急注水请求，生成预置模板 EW-01。此时记录状态为预置，尚未进入提交或审批。",
+      "layer": "observation",
+      "requiresInvestigation": true,
+      "eventId": "route_preset"
+    },
+    {
+      "id": "NOTE_F01_ACCESS_BADGE_INDEX",
+      "room": "F01",
+      "carrier": "F01 后台 · 工号索引",
+      "title": "维护工号对照表",
+      "keyword": "仅授予工号 E-901",
+      "body": "工号 E-901　维克托　维护调度权限。\n工号 E-104　霍华德　相位设备巡检。\n工号 E-207　艾寇　主控操作席。\n事发时段的中控后台远程操作权限仅授予工号 E-901。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F01_HOWARD_REPORT_BACKUP",
+      "room": "F01",
+      "carrier": "F01 后台 · 检修备份",
+      "title": "霍华德的相位检修报告备份",
+      "keyword": "PF-16A 保险丝缺失",
+      "body": "作者：霍华德（E-104）。档案状态：工作备份。\nF16 异常升温，PF-16A 保险丝缺失，需要紧急更换备用零件并启用应急措施。\n纸本已另行交接供中控核对。本备份只保留我的检查记录。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_ZA_BPUMP_TECH",
+      "room": "Z-A",
+      "carrier": "Z-A 工程图纸柜",
+      "title": "B 泵与相位稳定剂",
+      "keyword": "相位稳定效应会衰退",
+      "body": "F06 的 B 泵是厂内预置的相位稳定剂注入泵，A 路则输送普通水。正常混合注入时，B 泵提供的稳定剂使相位材料参与的核反应保持稳定。\n若 B 泵停止、A 路仍长时间单独注入纯水，相位稳定效应会衰退，核反应最终会失控。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_ZA_PHASE_FUSE",
+      "room": "Z-A",
+      "carrier": "Z-A 工程图纸柜",
+      "title": "相位发电机专用保险丝档案",
+      "keyword": "PF-16A",
+      "body": "型号 PF-16A｜相位发电机专用保险丝。原始图册列明 F16 相位发电机使用此型号，轮廓及外壳型号标记与 F04 找到的条状件吻合。档案按型号索引，未登记该枚实物的序列号。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F04_DAY_VISITS",
+      "room": "F04",
+      "carrier": "F04 黑匣子 · 当日到访汇总",
+      "title": "F04 当日到访工号",
+      "keyword": "到访工号：E-901",
+      "body": "检修当日 D0 的 F04 现场进入登记（合并重复记录）。到访工号：E-901。汇总同时覆盖当日登记的检修与值守人员。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F16_DAY_VISITS",
+      "room": "F16",
+      "carrier": "F16 主机 · 当日到访汇总",
+      "title": "F16 当日到访工号",
+      "keyword": "到访工号：E-104、E-901",
+      "body": "检修当日 D0 的 F16 现场进入登记（合并重复记录）。到访工号：E-104、E-901。此页仅保留当日到访工号。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    },
+    {
+      "id": "NOTE_F16_FACILITY_FUSE",
+      "room": "F16",
+      "carrier": "相位主机 · 现场检查",
+      "title": "相位主机设施熔断",
+      "supplemental": true,
+      "keyword": "保护回路已经断开",
+      "body": "相位主机保护回路的熔断指示已经弹出，保险丝位置有清楚的焦痕。现场能确认保护回路已经断开，熔断原因仍需对照检修日志。",
+      "layer": "observation",
+      "requiresInvestigation": true
+    }
+  ],
+  "inferences": [
+    {
+      "id": "RESULT_RECALL_F01_DIRECTORY",
+      "room": "F01",
+      "operation": "recall",
+      "question": "回忆 F01：我查的是哪一套目录？",
+      "conclusion": "前台目录是否完整？",
+      "visibleAfter": "NOTE_F15_MEDICAL_RETURN",
+      "required": [
+        "NOTE_F01_REPORT_DIR_GAP",
+        "NOTE_F15_MEDICAL_RETURN"
+      ],
+      "optional": [
+        "NOTE_F01_INVESTIGATION_BLACKOUT"
+      ]
+    },
+    {
+      "id": "RESULT_CHALLENGE_F01_DIRECTORY",
+      "room": "F01",
+      "operation": "challenge",
+      "question": "佐证前台目录可能不完整",
+      "conclusion": "更新调查方向：重新检查 F01 中控终端。",
+      "visibleAfter": "NOTE_F01_REPORT_DIR_GAP",
+      "required": [
+        "NOTE_F01_REPORT_DIR_GAP",
+        "NOTE_F01_APPROVAL"
+      ]
+    },
+    {
+      "id": "INFER_F06_NOT_POWER_FAILURE",
+      "room": "F06",
+      "question": "B 泵停供时厂房有电吗？",
+      "conclusion": "柴油机已在先前接替供电，B 泵日志明确记录了远程撤销许可，同期 A 路仍有输出。",
+      "required": [
+        "NOTE_F04_DIESEL_ACTIVE",
+        "NOTE_F06_B_BLOCK"
+      ],
+      "visibleAfter": "NOTE_F06_B_BLOCK",
+      "optional": [
+        "NOTE_F04_DELAYED_FAILURE"
+      ]
+    },
+    {
+      "id": "INFER_F04_DELAYED_FAULT",
+      "room": "F04",
+      "question": "柴油机供电如何中断？",
+      "conclusion": "柴油机在地震后成功接替，至次日才失效。仅凭这两条记录无法判定故障是谁造成的。",
+      "required": [
+        "NOTE_F04_DIESEL_ACTIVE",
+        "NOTE_F04_DELAYED_FAILURE"
+      ],
+      "visibleAfter": "NOTE_F04_EARLY_WARNING",
+      "optional": [
+        "NOTE_F04_EARLY_WARNING"
+      ]
+    },
+    {
+      "id": "INFER_F16_TEMP_BEFORE_DAMAGE",
+      "room": "F16",
+      "question": "温度异常与调频器损坏，哪个在先？",
+      "conclusion": "首次温度异常早于调频器损坏。",
+      "required": [
+        "NOTE_F16_TEMP_EARLY",
+        "NOTE_F16_TR_DAMAGE"
+      ],
+      "visibleAfter": "NOTE_F16_TEMP_EARLY"
+    },
+    {
+      "id": "INFER_F16_MITIGATION_POSSIBLE",
+      "room": "F16",
+      "question": "调频器损坏后，温度趋势支持什么解释？",
+      "conclusion": "升温趋缓与应急止损假设相符；仍需检修报告解释动机。",
+      "required": [
+        "NOTE_F16_TEMP_EARLY",
+        "NOTE_F16_TR_DAMAGE",
+        "NOTE_F16_SLOWDOWN"
+      ],
+      "visibleAfter": "NOTE_F16_SLOWDOWN"
+    },
+    {
+      "id": "INFER_F16_HOWARD_NOT_AT_MACHINE",
+      "room": "F16",
+      "question": "北口门禁和 C05 主机镜像的时刻能对上吗？",
+      "conclusion": "北侧门禁没有记录霍华德通过内门，主机后来又发生严重异常。记录尚未确认主机旁的人员身份。",
+      "required": [
+        "NOTE_F16_INNER_DENIED",
+        "NOTE_F16_SECOND_EVENT"
+      ],
+      "visibleAfter": "NOTE_F16_INNER_DENIED",
+      "optional": [
+        "NOTE_F16_AIRLOCK_CALL"
+      ]
+    },
+    {
+      "id": "INFER_F01_APPROVAL_NOT_SUBMISSION",
+      "room": "F01",
+      "question": "批准与发出请求，是同一次操作吗？",
+      "conclusion": "远程会话提交与艾寇的人工批准是两项操作。仅凭会话标识和账号无法确认各自的实际操作人。",
+      "required": [
+        "NOTE_F01_APPROVAL",
+        "NOTE_F01_REMOTE_SUBMIT"
+      ],
+      "visibleAfter": "NOTE_F01_REMOTE_SUBMIT"
+    },
+    {
+      "id": "RESULT_CHALLENGE_F04_OVERLOAD",
+      "room": "F04",
+      "operation": "challenge",
+      "question": "局部损伤只由普通负荷异常引起吗？",
+      "conclusion": "负荷仍可能参与。黑匣子异常与局部物证不足以支持单一解释，需要比对原装件与独立档案。现有记录无法确认更换者。",
+      "visibleAfter": "NOTE_F04_LOCAL_FAULT",
+      "required": [
+        "NOTE_F04_EARLY_WARNING",
+        "NOTE_F04_LOCAL_FAULT"
+      ],
+      "optional": []
+    },
+    {
+      "id": "RESULT_CHALLENGE_F06_POWER",
+      "room": "F06",
+      "operation": "challenge",
+      "question": "B 泵是因为后来的供电中断才停的吗？",
+      "conclusion": "B 泵已有独立的许可变化，同一记录期间 A 路有输出。后来的持续供电中断并非这次停运的直接原因。会话索引不能确认操作人。",
+      "visibleAfter": "NOTE_F06_B_BLOCK",
+      "required": [
+        "NOTE_F06_B_BLOCK",
+        "NOTE_F04_DELAYED_FAILURE"
+      ],
+      "optional": []
+    },
+    {
+      "id": "RESULT_INFER_F16_PROTECTION",
+      "room": "F16",
+      "question": "相位主机的保护是否完整动作？",
+      "conclusion": "异常读数、保护反馈与空置芯座共同表明保护未正常完成。仍需独立证据查明执行芯为何不在位。",
+      "visibleAfter": "NOTE_F16_PROTECTION_FEEDBACK",
+      "required": [
+        "NOTE_F16_TEMP_EARLY",
+        "NOTE_F16_TR_DAMAGE",
+        "NOTE_F16_PROTECTION_FEEDBACK",
+        "NOTE_F16_EMPTY_CORE_SEAT"
+      ],
+      "optional": [
+        "NOTE_F16_FACILITY_FUSE"
+      ]
+    },
+    {
+      "id": "RESULT_INFER_CORE_HYPOTHESIS",
+      "room": "F16",
+      "question": "F04 元件 A 与 F16 芯座可能有关吗？",
+      "conclusion": "两处外观表现可以形成同一物件被转移的假说。还需独立档案中的唯一编号或等价识别资料核对。",
+      "visibleAfter": "NOTE_F16_EMPTY_CORE_SEAT",
+      "required": [
+        "NOTE_F04_PART_A",
+        "NOTE_F16_EMPTY_CORE_SEAT"
+      ],
+      "optional": []
+    },
+    {
+      "id": "RESULT_RECALL_REPORT_DRAFT",
+      "room": "F01",
+      "operation": "recall",
+      "question": "纸本交接之后，还有哪里可能留下报告？",
+      "conclusion": "我看见过纸本交接。正式目录没有列出它，别处也许还留有工作草稿或备份。先从档案索引查起。",
+      "visibleAfter": "NOTE_F01_REPORT_DIR_GAP",
+      "required": [
+        "NOTE_F16_REPORT_HANDOFF",
+        "NOTE_F01_REPORT_DIR_GAP"
+      ],
+      "optional": []
+    },
+    {
+      "id": "INFER_F04_SERVICE_CONFLICT",
+      "room": "F04",
+      "question": "检修登记和黑匣子记录是否一致？",
+      "conclusion": "同一时段的检修登记写着运行良好，黑匣子却保存了内部警告。两份记录有出入，现有资料不足以判断登记者的意图。",
+      "visibleAfter": "NOTE_F04_MAINT_FLAG",
+      "required": [
+        "NOTE_F04_MAINT_FLAG",
+        "NOTE_F04_EARLY_WARNING"
+      ],
+      "optional": []
+    },
+    {
+      "id": "Q_F15_NORMAL_SHIFT_CHANGE",
+      "room": "F01",
+      "question": "能把这当作普通换班吗？",
+      "conclusion": "同一轮值的签发原表仍记录原定人员，岗位调动只出现在现场手写表上。主控席的临时替换未列入正式签发排班。",
+      "operation": "challenge",
+      "required": [
+        "NOTE_F15_ROSTER_MISMATCH",
+        "NOTE_F01_SIGNED_ROSTER"
+      ]
+    },
+    {
+      "id": "I_F15_PAPER_ROSTER_EDIT",
+      "room": "F15",
+      "question": "现场班表的哪一栏被改写过？",
+      "conclusion": "F01 核查确认，C01 主控操作席在签发原表上由霍华德值守，现场班表却换成了艾寇。改动发生在现场表的主控席一栏。经手人仍待查证。",
+      "operation": "inference",
+      "required": [
+        "NOTE_F15_ROSTER_MISMATCH",
+        "NOTE_F01_SIGNED_ROSTER"
+      ],
+      "optional": [
+        "NOTE_F15_ORIGINAL_SHIFT",
+        "NOTE_F15_PAPER_OVERWRITE"
+      ]
+    },
+    {
+      "id": "RESULT_INFER_HOWARD_BACKUP",
+      "room": "F01",
+      "operation": "inference",
+      "question": "这份电子记录是霍华德交接的检修报告吗？",
+      "conclusion": "报告作者和检查事项与感知回溯中看到的纸本交接吻合。正式目录之外确有电子备份，纸本是否送达仍待核查。",
+      "required": [
+        "NOTE_F16_REPORT_HANDOFF",
+        "NOTE_F01_HOWARD_REPORT_BACKUP"
+      ],
+      "optional": [
+        "NOTE_F01_REPORT_DIR_GAP"
+      ],
+      "requiresResult": "RESULT_RECALL_REPORT_DRAFT"
+    },
+    {
+      "id": "RESULT_CHALLENGE_FUSE_MODEL",
+      "room": "Z-A",
+      "operation": "challenge",
+      "question": "F04 捡到的元件是普通柴油机保险丝吗？",
+      "conclusion": "残存型号标记、外壳轮廓和原始图册相符，F04 元件属于 PF-16A 相位发电机专用保险丝。",
+      "required": [
+        "NOTE_F04_PART_A",
+        "NOTE_ZA_PHASE_FUSE"
+      ],
+      "optional": [
+        "NOTE_F04_LOCAL_FAULT"
+      ]
+    },
+    {
+      "id": "RESULT_INFER_FUSE_SAME_MODEL",
+      "room": "Z-A",
+      "operation": "inference",
+      "question": "F04 的保险丝和 F16 的保险丝是否同型号？",
+      "conclusion": "Z-A 图册列明 F16 使用 PF-16A，与 F04 找到的保险丝同型号。具体是哪一枚、是否由 F16 转移，仍需独立的实物记录。",
+      "required": [
+        "NOTE_F04_PART_A",
+        "NOTE_ZA_PHASE_FUSE"
+      ],
+      "optional": [
+        "NOTE_F16_EMPTY_CORE_SEAT"
+      ],
+      "requiresResult": "RESULT_CHALLENGE_FUSE_MODEL"
+    },
+    {
+      "id": "RESULT_INFER_VICTOR_COMMON_VISIT",
+      "room": "F16",
+      "operation": "inference",
+      "question": "当天谁同时到过 F04 和 F16？",
+      "conclusion": "两个房间的到访名单交集只有 E-901。工号表对应维克托，他是两处设备异常的共同嫌疑人。",
+      "required": [
+        "NOTE_F04_DAY_VISITS",
+        "NOTE_F16_DAY_VISITS",
+        "NOTE_F01_ACCESS_BADGE_INDEX"
+      ],
+      "optional": [
+        "NOTE_F04_PART_A",
+        "NOTE_ZA_PHASE_FUSE"
+      ]
+    },
+    {
+      "id": "RESULT_INFER_VICTOR_SIGNED_COMMANDS",
+      "room": "F01",
+      "operation": "challenge",
+      "question": "哪些记录能佐证 B 泵与总阀是由谁远程关闭的？",
+      "conclusion": "B 泵停机与 MV-01 关闭指令均由 E-901 签发。D1 00:00 的紧急注水预置也使用该工号。权限表显示，事发时段只有维克托能够从中控后台远程操作。",
+      "required": [
+        "NOTE_F01_BPUMP_SIGNED_COMMAND",
+        "NOTE_F01_MV01_SIGNED_COMMAND",
+        "NOTE_F01_REQUEST_QUEUE",
+        "NOTE_F01_ACCESS_BADGE_INDEX"
+      ],
+      "optional": [
+        "NOTE_F01_INJECTION_PRESET_SIGNED",
+        "NOTE_F01_APPROVAL"
+      ],
+      "onVerified": [
+        "当时只有维克托拥有中控后台的权限。",
+        "也就是说，只有他能做到即便不到达 F06，也能远程操控阀门。"
+      ]
+    },
+    {
+      "id": "RESULT_INFER_PLAIN_WATER_RISK",
+      "room": "F06",
+      "operation": "inference",
+      "question": "B 泵停机以后，持续供水就安全吗？",
+      "conclusion": "B 泵停运时 A 路仍供普通水。技术档案说明，长期只注入纯水会使虚构的相位材料失稳，后续流量归零来自另一项总阀操作。",
+      "required": [
+        "NOTE_ZA_BPUMP_TECH",
+        "NOTE_F06_B_BLOCK",
+        "NOTE_ZB_MV01_FLOW"
+      ],
+      "optional": []
+    }
+  ],
+  "jumpLengthSeconds": 64,
+  "jumpLines": [
+    {
+      "speaker": "维克托",
+      "text": "霍华德？你不是应该去参加培训吗？"
+    },
+    {
+      "speaker": "霍华德",
+      "text": "F16 的温度不对，我过来检查。"
+    },
+    {
+      "speaker": "维克托",
+      "text": "调频器的问题？"
+    },
+    {
+      "speaker": "霍华德",
+      "text": "不完全是。我已经写了检修说明。"
+    },
+    {
+      "speaker": "维克托",
+      "text": "给我吧，我会送去主控。"
+    },
+    {
+      "speaker": "霍华德",
+      "text": "别再当成普通维护记录了。"
+    }
+  ],
+  "quests": [
+    {
+      "id": "MQ01",
+      "title": "核对最后一次审批",
+      "area": "F01 中央控制室",
+      "travelHint": "事故简报只提到最后一次批准。签名保存在 F01。",
+      "localHint": "弧形审批台留存了事故前最后一次人工批准。",
+      "room": "F01",
+      "requires": [
+        "NOTE_F01_APPROVAL"
+      ]
+    },
+    {
+      "id": "MQ_F04_POWER",
+      "title": "查清震后供电",
+      "area": "F04 柴油机房",
+      "travelHint": "J0 通往 F04 柴油机房。那里或许还留着震后的供电记录。",
+      "localHint": "机组后侧的供电屏和黑匣子都保存了供电切换记录。",
+      "room": "F04",
+      "events": [
+        "grid_cut",
+        "diesel_takeover"
+      ]
+    },
+    {
+      "id": "MQ_F16_REPLAY",
+      "title": "回看检修交接",
+      "area": "脑内时间线",
+      "travelHint": "脑内时间线出现了 F16 的「检修回响」，对应一次报告交接。",
+      "localHint": "脑内时间线出现了 F16 的「检修回响」，对应一次报告交接。",
+      "requires": [
+        "APPROACH/F16-1824-TRANSCRIPT",
+        "NOTE_F16_MEETING",
+        "NOTE_F16_REPORT_HANDOFF"
+      ],
+      "events": [
+        "handoff"
+      ],
+      "action": "timeline"
+    },
+    {
+      "id": "MQ_F01_DIRECTORY",
+      "title": "查找检修报告的去向",
+      "area": "F01 中央控制室",
+      "travelHint": "交出去的检修报告，按理应有一条 F01 归档记录。",
+      "localHint": "F01 的维修面板连接正式事故报告目录。",
+      "room": "F01",
+      "backend": true,
+      "after": [
+        "NOTE_F01_APPROVAL",
+        "APPROACH/F16-1824-TRANSCRIPT",
+        "NOTE_F16_MEETING",
+        "NOTE_F16_REPORT_HANDOFF"
+      ],
+      "requires": [
+        "NOTE_F01_REPORT_DIR_GAP"
+      ]
+    },
+    {
+      "id": "MQ_F01_CORROBORATE",
+      "title": "检查前台记录是否齐全",
+      "area": "调查笔记 · F01",
+      "travelHint": "报告没出现在正式目录里。笔记里的目录记录留下了一个待佐证的疑问。",
+      "localHint": "报告没出现在正式目录里。笔记里的目录记录留下了一个待佐证的疑问。",
+      "action": "f01-directory",
+      "backend": true,
+      "after": [
+        "NOTE_F01_REPORT_DIR_GAP",
+        "NOTE_F01_APPROVAL"
+      ],
+      "requires": [
+        "RESULT_CHALLENGE_F01_DIRECTORY"
+      ]
+    },
+    {
+      "id": "MQ_F01_BACKEND",
+      "title": "寻找审批台的维护接口",
+      "area": "F01 中央控制室",
+      "travelHint": "F01 弧形审批台可能还接着一条隐藏的维护通路。",
+      "localHint": "弧形审批台的前台只显示部分记录，或许还有扫描才能发现的接口。",
+      "room": "F01",
+      "backend": true,
+      "after": [
+        "RESULT_CHALLENGE_F01_DIRECTORY",
+        "APPROACH/F16-1824-TRANSCRIPT",
+        "NOTE_F16_MEETING",
+        "NOTE_F16_REPORT_HANDOFF"
+      ],
+      "requires": [
+        "NOTE_F01_DECODER_CACHE_OPEN"
+      ]
+    },
+    {
+      "id": "MQ_F01_ARCHIVES",
+      "title": "查阅后台审计分区",
+      "area": "F01 中央控制室",
+      "travelHint": "弧形审批台已恢复后台档案寻址。",
+      "localHint": "维护审计里有检修备份、请求记录和设备操作签令。",
+      "room": "F01",
+      "backend": true,
+      "after": [
+        "NOTE_F01_DECODER_CACHE_OPEN"
+      ],
+      "events": [
+        "muted_alarm",
+        "route_preset",
+        "request_created",
+        "remote_submit"
+      ]
+    },
+    {
+      "id": "MQ_F04_HISTORY",
+      "title": "恢复柴油机故障记录",
+      "area": "F04 柴油机房",
+      "travelHint": "F04 黑匣子记录了柴油机接替供电后的运行情况。",
+      "localHint": "黑匣子还有原始采样，异常记录的索引损坏了。",
+      "room": "F04",
+      "events": [
+        "diesel_warning",
+        "diesel_failure"
+      ]
+    },
+    {
+      "id": "MQ_F16_TEMPERATURE",
+      "title": "核对 F16 升温记录",
+      "area": "F16 相位设备间",
+      "travelHint": "F16 相位主机保留了首次升温和调频器受损的记录。",
+      "localHint": "相位主机南侧的控制面板可以读取检修日志。",
+      "room": "F16",
+      "events": [
+        "phase_initial",
+        "trim_damage"
+      ]
+    },
+    {
+      "id": "MQ_J0_AIRLOCK",
+      "title": "读取北口门禁",
+      "area": "J0 · F16 北口",
+      "travelHint": "F16 北口有一座气闸。谁在异常发生前经过那里？",
+      "localHint": "外门旁的门禁面板可能留存了最后一次通行记录。",
+      "room": "J0",
+      "events": [
+        "airlock_outer"
+      ]
+    },
+    {
+      "id": "MQ_C05_MIRROR",
+      "title": "追查后续主机异常",
+      "area": "C05 · F16 东侧",
+      "travelHint": "F16 东口和 F06 西口之间的 C05 留有主机备份。",
+      "localHint": "墙上的主机镜像接口可能保留了后来一次异常的日志。",
+      "room": "C05",
+      "events": [
+        "phase_second"
+      ]
+    },
+    {
+      "id": "MQ_F06_DIAGNOSIS",
+      "title": "诊断日志终端的断电",
+      "area": "F06 注水设备间 · 二楼",
+      "travelHint": "F06 二楼的日志终端失去了供电。",
+      "localHint": "总配电箱外壳受损。箱内接线的情况，光看外壳还无法确定。",
+      "room": "F06_2F",
+      "power": "off",
+      "requires": [
+        "NOTE_F06_DB01_TIER2"
+      ],
+      "skipWhenEvents": [
+        "buffer_block",
+        "cooling_valve"
+      ]
+    },
+    {
+      "id": "MQ_F06_REPAIR",
+      "title": "恢复日志终端供电",
+      "area": "F06 注水设备间 · 二楼",
+      "travelHint": "F06 二楼的维修机器人在总配电箱附近待机。",
+      "localHint": "总配电箱的故障已记录。旁边的机器人有维修编程接口。",
+      "room": "F06_2F",
+      "power": "off",
+      "after": [
+        "NOTE_F06_DB01_TIER2"
+      ],
+      "requires": [
+        "NOTE_F06_B_BLOCK"
+      ],
+      "skipWhenEvents": [
+        "buffer_block",
+        "cooling_valve"
+      ]
+    },
+    {
+      "id": "MQ_F06_LOG",
+      "title": "读取 B 泵操作日志",
+      "area": "F06 注水设备间 · 二楼",
+      "travelHint": "F06 二楼的日志终端恢复了供电。",
+      "localHint": "通电的日志终端仍保存着 B 泵和混合总阀的操作记录。",
+      "room": "F06_2F",
+      "power": "on",
+      "requires": [
+        "NOTE_F06_B_BLOCK"
+      ],
+      "skipWhenEvents": [
+        "buffer_block",
+        "cooling_valve"
+      ]
+    },
+    {
+      "id": "MQ_ZB_FLOW",
+      "title": "读取混合总阀流量",
+      "area": "Z-B 仪表室",
+      "travelHint": "Z-B 仪表室保留了注水设备的独立监测数据。",
+      "localHint": "主水表终端留有 MV-01 混合总阀的历史流量曲线。",
+      "room": "Z-B",
+      "requires": [
+        "NOTE_ZB_MV01_FLOW"
+      ],
+      "skipWhenEvents": [
+        "buffer_block",
+        "cooling_valve"
+      ]
+    },
+    {
+      "id": "MQ_FLOW_COMPARE",
+      "title": "把泵阀操作对上时间",
+      "area": "调查笔记",
+      "travelHint": "日志里的两次操作都缺时间。笔记的「思考」可以对照操作记录与流量变化。",
+      "localHint": "日志里的两次操作都缺时间。笔记的「思考」可以对照操作记录与流量变化。",
+      "after": [
+        "NOTE_ZB_MV01_FLOW",
+        "NOTE_F06_B_BLOCK"
+      ],
+      "events": [
+        "buffer_block",
+        "cooling_valve"
+      ],
+      "action": "index",
+      "mysteryId": "M_PB_REMOTE_STOP"
+    },
+    {
+      "id": "SQ_F15_SHIFT",
+      "title": "取回现场手写班表",
+      "area": "F15 值班区",
+      "travelHint": "F15 的考勤排班板可能还留着当班人员的手写工号。",
+      "localHint": "F15 的考勤排班板可能还留着当班人员的手写工号。",
+      "room": "F15",
+      "supplemental": true,
+      "requires": [
+        "NOTE_F15_ORIGINAL_SHIFT"
+      ]
+    },
+    {
+      "id": "SQ_F01_SHIFT",
+      "title": "对照现场与签发排班",
+      "area": "F01 通讯终端",
+      "travelHint": "F01 通讯终端的排班数据存放系统留有原始签发岗位。",
+      "localHint": "F01 通讯终端的排班数据存放系统留有原始签发岗位。",
+      "room": "F01",
+      "supplemental": true,
+      "after": [
+        "NOTE_F15_ORIGINAL_SHIFT"
+      ],
+      "requiresAny": [
+        "NOTE_F15_ROSTER_MISMATCH",
+        "NOTE_F15_ROSTER_ALL_MATCH"
+      ]
+    },
+    {
+      "id": "SQ_SHIFT_COMPARE",
+      "title": "查清手写班表的异常",
+      "area": "调查笔记 · 悬疑页",
+      "travelHint": "笔记的悬疑页里，两份班表对同一岗位的记录出现了差异。",
+      "localHint": "笔记的悬疑页里，两份班表对同一岗位的记录出现了差异。",
+      "action": "index",
+      "supplemental": true,
+      "after": [
+        "NOTE_F15_ROSTER_MISMATCH",
+        "NOTE_F01_SIGNED_ROSTER"
+      ],
+      "requires": [
+        "I_F15_PAPER_ROSTER_EDIT"
+      ]
+    },
+    {
+      "id": "SQ_F04_PART",
+      "title": "检查柴油机附近的元件",
+      "area": "F04 柴油机房",
+      "travelHint": "柴油机过滤装置旁有油污，里面露出一件条状元件。",
+      "localHint": "柴油机过滤装置旁有油污，里面露出一件条状元件。",
+      "room": "F04",
+      "supplemental": true,
+      "after": [
+        "NOTE_F04_BLACKBOX_OPENED"
+      ],
+      "requires": [
+        "NOTE_F04_PART_A"
+      ]
+    },
+    {
+      "id": "SQ_F16_LOCAL",
+      "title": "调查相位主机",
+      "area": "F16 相位设备间",
+      "travelHint": "相位主机南侧能看到熔断位置，也能找到设备的检修日志。",
+      "localHint": "相位主机南侧能看到熔断位置，也能找到设备的检修日志。",
+      "room": "F16",
+      "supplemental": true,
+      "after": [
+        "NOTE_F16_MEETING"
+      ],
+      "requires": [
+        "NOTE_F16_FACILITY_FUSE",
+        "NOTE_F16_DAY_VISITS"
+      ]
+    },
+    {
+      "id": "SQ_ZB_CURRENT",
+      "title": "读取相位主机的电流曲线",
+      "area": "Z-B 仪表室",
+      "travelHint": "Z-B 的主电表独立记录了 F16 的历史电流。",
+      "localHint": "Z-B 的主电表独立记录了 F16 的历史电流。",
+      "room": "Z-B",
+      "supplemental": true,
+      "after": [
+        "NOTE_F16_MEETING"
+      ],
+      "requires": [
+        "NOTE_ZB_F16_CURRENT"
+      ]
+    },
+    {
+      "id": "SQ_METER_RECALL",
+      "title": "回想仪表对应的设备",
+      "area": "调查笔记",
+      "travelHint": "笔记「思考」中的混合总阀和调频器，可能唤起对这两台设备的记忆。",
+      "localHint": "笔记「思考」中的混合总阀和调频器，可能唤起对这两台设备的记忆。",
+      "action": "journal",
+      "supplemental": true,
+      "after": [
+        "NOTE_ZB_MV01_FLOW",
+        "NOTE_ZB_F16_CURRENT"
+      ],
+      "requires": [
+        "RESULT_RECALL_MV01",
+        "RESULT_RECALL_REGULATOR"
+      ]
+    },
+    {
+      "id": "SQ_ZA_PUMP",
+      "title": "查 B 泵的技术档案",
+      "area": "Z-A 调度档案室",
+      "travelHint": "Z-A 的工程图纸柜保留了 B 泵的技术档案。",
+      "localHint": "Z-A 的工程图纸柜保留了 B 泵的技术档案。",
+      "room": "Z-A",
+      "supplemental": true,
+      "after": [
+        "NOTE_F06_B_BLOCK"
+      ],
+      "requires": [
+        "NOTE_ZA_BPUMP_TECH"
+      ]
+    },
+    {
+      "id": "SQ_ZA_FUSE",
+      "title": "用图纸识别条状元件",
+      "area": "Z-A 调度档案室",
+      "travelHint": "F04 元件上的标记也许能在 Z-A 工程图纸柜里找到出处。",
+      "localHint": "F04 元件上的标记也许能在 Z-A 工程图纸柜里找到出处。",
+      "room": "Z-A",
+      "supplemental": true,
+      "after": [
+        "NOTE_F04_PART_A"
+      ],
+      "requires": [
+        "NOTE_ZA_PHASE_FUSE"
+      ]
+    },
+    {
+      "id": "SQ_FUSE_COMPARE",
+      "title": "交叉核对保险丝型号",
+      "area": "调查笔记 · 悬疑页",
+      "travelHint": "笔记的悬疑页可以追查现场元件和设备图纸是否指向同一型号。",
+      "localHint": "笔记的悬疑页可以追查现场元件和设备图纸是否指向同一型号。",
+      "action": "index",
+      "supplemental": true,
+      "after": [
+        "NOTE_F04_PART_A",
+        "NOTE_ZA_PHASE_FUSE"
+      ],
+      "requires": [
+        "RESULT_INFER_FUSE_SAME_MODEL"
+      ]
+    },
+    {
+      "id": "SQ_WATER_RISK",
+      "title": "查证供水失衡的后果",
+      "area": "调查笔记 · 悬疑页",
+      "travelHint": "笔记的悬疑页里，还有一个问题：失去 B 泵后，继续注入普通水会怎样？",
+      "localHint": "笔记的悬疑页里，还有一个问题：失去 B 泵后，继续注入普通水会怎样？",
+      "action": "index",
+      "supplemental": true,
+      "after": [
+        "NOTE_ZA_BPUMP_TECH",
+        "NOTE_F06_B_BLOCK",
+        "NOTE_ZB_MV01_FLOW"
+      ],
+      "requires": [
+        "RESULT_INFER_PLAIN_WATER_RISK"
+      ]
+    },
+    {
+      "id": "SQ_F01_REPORT",
+      "title": "寻找霍华德的报告备份",
+      "area": "F01 后台维护审计",
+      "travelHint": "后台维护审计中可能有未出现在正式目录里的检修备份。",
+      "localHint": "后台维护审计中可能有未出现在正式目录里的检修备份。",
+      "room": "F01",
+      "supplemental": true,
+      "after": [
+        "NOTE_F01_DECODER_CACHE_OPEN"
+      ],
+      "requires": [
+        "NOTE_F01_HOWARD_REPORT_BACKUP"
+      ]
+    },
+    {
+      "id": "SQ_REPORT_COMPARE",
+      "title": "核对电子备份与纸本交接",
+      "area": "调查笔记 · 悬疑页",
+      "travelHint": "笔记的悬疑页里，纸本交接与电子备份之间的关系仍待查证。",
+      "localHint": "笔记的悬疑页里，纸本交接与电子备份之间的关系仍待查证。",
+      "action": "index",
+      "supplemental": true,
+      "after": [
+        "NOTE_F16_REPORT_HANDOFF",
+        "NOTE_F01_REPORT_DIR_GAP",
+        "NOTE_F01_HOWARD_REPORT_BACKUP"
+      ],
+      "requires": [
+        "RESULT_INFER_HOWARD_BACKUP"
+      ]
+    },
+    {
+      "id": "SQ_F04_VISITS",
+      "title": "取得柴油机房的到访记录",
+      "area": "F04 柴油机黑匣子",
+      "travelHint": "F04 机组背面的黑匣子保留了检修当天的进入登记。",
+      "localHint": "F04 机组背面的黑匣子保留了检修当天的进入登记。",
+      "room": "F04",
+      "supplemental": true,
+      "after": [
+        "NOTE_F16_DAY_VISITS"
+      ],
+      "requires": [
+        "NOTE_F04_DAY_VISITS"
+      ]
+    },
+    {
+      "id": "SQ_F01_ACCESS",
+      "title": "查询工号权限索引",
+      "area": "F01 后台维护审计",
+      "travelHint": "F01 维护审计保存了工号与权限的对应关系。",
+      "localHint": "F01 维护审计保存了工号与权限的对应关系。",
+      "room": "F01",
+      "supplemental": true,
+      "after": [
+        "NOTE_F01_DECODER_CACHE_OPEN"
+      ],
+      "requires": [
+        "NOTE_F01_ACCESS_BADGE_INDEX",
+        "NOTE_F01_BPUMP_SIGNED_COMMAND",
+        "NOTE_F01_MV01_SIGNED_COMMAND"
+      ]
+    },
+    {
+      "id": "SQ_COMMON_VISITS",
+      "title": "比较两处到访工号",
+      "area": "调查笔记 · 悬疑页",
+      "travelHint": "谁在两处异常设备的到访登记里都出现过？这个疑问已记在笔记的悬疑页。",
+      "localHint": "谁在两处异常设备的到访登记里都出现过？这个疑问已记在笔记的悬疑页。",
+      "action": "index",
+      "supplemental": true,
+      "after": [
+        "NOTE_F04_DAY_VISITS",
+        "NOTE_F16_DAY_VISITS",
+        "NOTE_F01_ACCESS_BADGE_INDEX"
+      ],
+      "requires": [
+        "RESULT_INFER_VICTOR_COMMON_VISIT"
+      ]
+    },
+    {
+      "id": "SQ_SIGNED_COMMANDS",
+      "title": "佐证远程停运指令",
+      "area": "调查笔记 · 悬疑页",
+      "travelHint": "午夜请求笔记旁留有一个疑问：两次设备停运是谁签发的？",
+      "localHint": "午夜请求笔记旁留有一个疑问：两次设备停运是谁签发的？",
+      "action": "index",
+      "supplemental": true,
+      "after": [
+        "NOTE_F01_BPUMP_SIGNED_COMMAND",
+        "NOTE_F01_MV01_SIGNED_COMMAND",
+        "NOTE_F01_REQUEST_QUEUE",
+        "NOTE_F01_ACCESS_BADGE_INDEX"
+      ],
+      "requires": [
+        "RESULT_INFER_VICTOR_SIGNED_COMMANDS"
+      ]
+    },
+    {
+      "id": "SQ_APPROVAL",
+      "title": "区分批准与发起请求",
+      "area": "调查笔记",
+      "travelHint": "笔记「思考」里的「批准」值得细看：这条请求究竟从哪里来？",
+      "localHint": "笔记「思考」里的「批准」值得细看：这条请求究竟从哪里来？",
+      "action": "index",
+      "supplemental": true,
+      "after": [
+        "NOTE_F01_APPROVAL"
+      ],
+      "requires": [
+        "RESULT_CHALLENGE_EKO"
+      ]
+    },
+    {
+      "id": "SQ_F04_TIMING",
+      "title": "查证柴油机的停供过程",
+      "area": "调查笔记",
+      "travelHint": "笔记的悬疑页里，还可以核对柴油接替供电与最终失效之间的空档。",
+      "localHint": "笔记的悬疑页里，还可以核对柴油接替供电与最终失效之间的空档。",
+      "action": "index",
+      "supplemental": true,
+      "after": [
+        "NOTE_F04_DIESEL_ACTIVE",
+        "NOTE_F04_DELAYED_FAILURE",
+        "NOTE_F04_EARLY_WARNING"
+      ],
+      "requires": [
+        "INFER_F04_DELAYED_FAULT"
+      ]
+    },
+    {
+      "id": "SQ_F16_PROTECTION",
+      "title": "对上升温与保护动作",
+      "area": "调查笔记",
+      "travelHint": "F16 主机的检修日志和现场熔断记录，可以用来对照升温与保护动作。",
+      "localHint": "F16 主机的检修日志和现场熔断记录，可以用来对照升温与保护动作。",
+      "action": "index",
+      "supplemental": true,
+      "after": [
+        "NOTE_F16_TEMP_EARLY",
+        "NOTE_F16_TR_DAMAGE"
+      ],
+      "requires": [
+        "INFER_F16_TEMP_BEFORE_DAMAGE",
+        "RESULT_INFER_F16_PROTECTION"
+      ]
+    }
+  ],
+  "introduction": {
+    "id": "D00_BRIEFING",
+    "title": "上级通讯",
+    "requires": [],
+    "fullRequires": [],
+    "alternateWhen": [],
+    "lines": [
+      {
+        "speaker": "上级",
+        "text": "事故报告你应该看过了。{eko_approval}，值班操作员艾寇批准了一条异常注水指令。之后不到五分钟，反应堆发生灾难。"
+      },
+      {
+        "speaker": "上级",
+        "text": "现有结论认为她负主要责任，但还缺少可以支持最终定责的完整证据。"
+      },
+      {
+        "speaker": "上级",
+        "text": "你曾负责这座厂的运行管理。进入厂房，恢复当晚记录，查清她究竟做了什么。"
+      },
+      {
+        "speaker": "主角",
+        "text": "如果调查结果不支持现有结论呢？"
+      },
+      {
+        "speaker": "上级",
+        "text": "先把证据带回来。"
+      }
+    ],
+    "alternate": []
+  },
+  "timelineIntroduction": {
+    "id": "TIMELINE_INTRODUCTION",
+    "title": "脑内时间线",
+    "lines": [
+      {
+        "speaker": "主角",
+        "text": "我能同时记住的时间点只有这么多……"
+      },
+      {
+        "speaker": "主角",
+        "text": "利用这台设备，我可以将感知投放到过去，观察过去的情景"
+      }
+    ]
+  },
+  "cues": [
+    {
+      "id": "V71_C03",
+      "title": "医务室苏醒",
+      "requires": [
+        "NOTE_F01_INVESTIGATION_BLACKOUT"
+      ],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "刚才那片区域的辐射比预想的严重。"
+        },
+        {
+          "speaker": "主角",
+          "text": "醒过来就好。调查记录还在。"
+        }
+      ]
+    },
+    {
+      "id": "V71_C04",
+      "title": "回忆 F01",
+      "requires": [
+        "RESULT_RECALL_F01_DIRECTORY"
+      ],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "我一直在查阅中控室的正式报告目录。"
+        },
+        {
+          "speaker": "主角",
+          "text": "可正式目录之外，会不会还保存着别的历史数据？"
+        }
+      ]
+    },
+    {
+      "id": "V71_C05",
+      "title": "佐证正式目录可能缺项",
+      "requires": [
+        "RESULT_CHALLENGE_F01_DIRECTORY"
+      ],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "没有出现在正式目录，不代表记录从未存在。"
+        },
+        {
+          "speaker": "主角",
+          "text": "也许我一直查看的，只是终端允许直接显示的那部分内容。"
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "title": "地震之后",
+      "requires": [
+        "NOTE_F04_GRID_LOSS",
+        "NOTE_F04_DIESEL_ACTIVE"
+      ],
+      "fullRequires": [],
+      "alternateWhen": [
+        "NOTE_F06_B_BLOCK"
+      ],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "{grid_cut}，地震切断外部电网。五分钟后，柴油机接上了。"
+        },
+        {
+          "speaker": "主角",
+          "text": "厂房在地震后仍然运行。持续供电是什么时候断的？"
+        }
+      ],
+      "alternate": [
+        {
+          "speaker": "主角",
+          "text": "{grid_cut} 外电断开。{diesel_takeover} 柴油机就接替了。B 泵的远程命令出现在这之后，可以把两份记录放到一起核对。"
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "title": "走廊里的两人",
+      "requires": [
+        "NOTE_F16_MEETING",
+        "NOTE_F16_REPORT_HANDOFF"
+      ],
+      "fullRequires": [],
+      "alternateWhen": [],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "霍华德和维克托都来过这条走廊。霍华德检查过温度异常。"
+        },
+        {
+          "speaker": "主角",
+          "text": "维克托接走了他的检修报告。我只看见了他们交接的这一段。"
+        },
+        {
+          "speaker": "主角",
+          "text": "但他后来是否真的把报告送回了中控，我还不能确定。"
+        }
+      ],
+      "alternate": []
+    },
+    {
+      "id": "D04",
+      "title": "B 泵的远程命令",
+      "requires": [
+        "NOTE_F06_B_BLOCK"
+      ],
+      "fullRequires": [
+        "NOTE_F04_DIESEL_ACTIVE"
+      ],
+      "alternateWhen": [],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "B 泵的输出许可被远程撤销。A 路还有输出。"
+        },
+        {
+          "speaker": "主角",
+          "text": "那时已经切到柴油供电。B 泵收到的是一条主动下达的命令。"
+        },
+        {
+          "speaker": "主角",
+          "text": "谁有权限下达这条命令？"
+        }
+      ],
+      "alternate": [
+        {
+          "speaker": "主角",
+          "text": "B 泵的输出许可被远程撤销。那时厂房从哪一路取电，还得查 F04 的记录。"
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "title": "升温的起点",
+      "requires": [
+        "NOTE_F16_TEMP_EARLY",
+        "NOTE_F16_TR_DAMAGE"
+      ],
+      "fullRequires": [],
+      "alternateWhen": [],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "{phase_initial} 温度已经异常。到 {trim_damage}，调频器才损坏。"
+        },
+        {
+          "speaker": "主角",
+          "text": "霍华德操作调频器之前，系统已经在升温。"
+        },
+        {
+          "speaker": "主角",
+          "text": "他当时为什么要操作调频器？"
+        }
+      ],
+      "alternate": []
+    },
+    {
+      "id": "D06",
+      "title": "柴油机内部故障",
+      "requires": [
+        "NOTE_F04_EARLY_WARNING",
+        "NOTE_F04_DELAYED_FAILURE"
+      ],
+      "fullRequires": [
+        "NOTE_F04_DIESEL_ACTIVE"
+      ],
+      "alternateWhen": [],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "柴油机到次日 {diesel_failure} 才停供。"
+        },
+        {
+          "speaker": "主角",
+          "text": "机组早在 {diesel_warning} 就留下了内部异常。后来那次停供有一段前史。"
+        }
+      ],
+      "alternate": [
+        {
+          "speaker": "主角",
+          "text": "黑匣子在 {diesel_warning} 记录内部异常，到 {diesel_failure} 才记录停供。黑匣子里的供电切换记录可以补上早先接替供电的时刻。"
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "title": "气闸夹层",
+      "requires": [
+        "NOTE_F16_HOWARD_AIRLOCK",
+        "NOTE_F16_INNER_DENIED"
+      ],
+      "fullRequires": [],
+      "alternateWhen": [
+        "NOTE_F16_SECOND_EVENT",
+        "NOTE_F16_AIRLOCK_CALL"
+      ],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "霍华德过了外门虹膜验证，内门没有放行。记录只把他带到夹层。"
+        },
+        {
+          "speaker": "主角",
+          "text": "如果主机后来又出故障，我得核对那个时刻还有哪些记录。"
+        }
+      ],
+      "alternate": [
+        {
+          "speaker": "主角",
+          "text": "霍华德过了外门，内门没有放行。主机在夹层求援之后又出了严重异常。我得核对这两个时刻的记录。"
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "title": "第二次主机异常",
+      "requires": [
+        "NOTE_F16_SECOND_EVENT"
+      ],
+      "fullRequires": [
+        "NOTE_F16_INNER_DENIED",
+        "NOTE_F16_AIRLOCK_CALL"
+      ],
+      "alternateWhen": [],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "{phase_second}，相位主机又发生一轮严重异常。"
+        },
+        {
+          "speaker": "主角",
+          "text": "门禁记录显示那时霍华德仍在气闸夹层。我得查主机区还有谁能进入。"
+        }
+      ],
+      "alternate": [
+        {
+          "speaker": "主角",
+          "text": "{phase_second}，相位主机又发生严重异常。这份镜像只记录了设备状态。"
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "title": "批准之前",
+      "requires": [
+        "NOTE_F01_REMOTE_SUBMIT",
+        "NOTE_F01_APPROVAL"
+      ],
+      "fullRequires": [
+        "NOTE_F06_B_BLOCK",
+        "NOTE_F04_EARLY_WARNING",
+        "NOTE_F16_SECOND_EVENT"
+      ],
+      "alternateWhen": [],
+      "lines": [
+        {
+          "speaker": "主角",
+          "text": "{remote_submit}，请求从远程会话提交。{eko_approval}，艾寇在主控台批准。"
+        },
+        {
+          "speaker": "主角",
+          "text": "两份记录对应不同操作。凭这些日志，我还无法确认实际操作人。"
+        },
+        {
+          "speaker": "主角",
+          "text": "柴油机、冷却剂供应和相位主机在批准前都已出现异常。把这些时刻放在一起，看看还有哪一段没有证据。"
+        }
+      ],
+      "alternate": [
+        {
+          "speaker": "主角",
+          "text": "{remote_submit} 是远程提交，{eko_approval} 才是人工批准。两道操作的记录分开保存。跨房间的证据还需要查齐。"
+        }
+      ]
+    }
+  ],
+  "report": {
+    "id": "D10_REPORT",
+    "title": "第一章 · 阶段调查报告",
+    "requires": ["NOTE_F01_APPROVAL", "NOTE_F01_REMOTE_SUBMIT", "NOTE_F04_DELAYED_FAILURE", "NOTE_F06_B_BLOCK", "NOTE_F16_SECOND_EVENT"],
+    "fullRequires": [],
+    "alternateWhen": [],
+    "lines": [
+      {
+        "speaker": "上级",
+        "text": "艾寇的责任证据找到了吗？"
+      },
+      {
+        "speaker": "主角",
+        "text": "我确认了她批准过最后的请求。"
+      },
+      {
+        "speaker": "上级",
+        "text": "那就足够了。"
+      },
+      {
+        "speaker": "主角",
+        "text": "还不够。柴油机、冷却剂供应和相位发电装置，在那次批准前都已发生独立异常。"
+      },
+      {
+        "speaker": "上级",
+        "text": "你想说明什么？"
+      },
+      {
+        "speaker": "主角",
+        "text": "艾寇按下了最后的按钮。请求何时准备、何时发出，要看各自的原始记录。"
+      },
+      {
+        "speaker": "上级",
+        "text": "……继续调查。"
+      }
+    ],
+    "alternate": []
+  },
+  "mysteries": [
+    {
+      "id": "M_F01_DIRECTORY_CHALLENGE",
+      "question": "霍华德的检修报告在哪里？",
+      "discoveredBy": [
+        "NOTE_F01_REPORT_DIR_GAP"
+      ],
+      "related": [
+        "NOTE_F01_REPORT_DIR_GAP",
+        "NOTE_F01_APPROVAL",
+        "NOTE_F16_REPORT_HANDOFF",
+        "NOTE_F01_HOWARD_REPORT_BACKUP"
+      ],
+      "comparisons": [
+        "RESULT_CHALLENGE_F01_DIRECTORY",
+        "RESULT_RECALL_REPORT_DRAFT",
+        "RESULT_INFER_HOWARD_BACKUP"
+      ],
+      "solvedBy": "RESULT_INFER_HOWARD_BACKUP"
+    },
+    {
+      "id": "M_AIKO_GUILT",
+      "question": "艾寇批准前，注水请求已经存在吗？",
+      "discoveredBy": [
+        "NOTE_F01_APPROVAL"
+      ],
+      "related": [
+        "NOTE_F01_APPROVAL",
+        "NOTE_F01_REMOTE_SUBMIT",
+        "NOTE_F01_REQUEST_QUEUE"
+      ],
+      "comparisons": [
+        "RESULT_CHALLENGE_EKO",
+        "INFER_F01_APPROVAL_NOT_SUBMISSION"
+      ],
+      "solvedBy": ""
+    },
+    {
+      "id": "M_PB_REMOTE_STOP",
+      "question": "B 泵和混合总阀是什么时候关闭的？",
+      "discoveredBy": [
+        "NOTE_F06_B_BLOCK",
+        "NOTE_ZB_MV01_FLOW"
+      ],
+      "related": [
+        "NOTE_F06_B_BLOCK",
+        "NOTE_ZB_MV01_FLOW"
+      ],
+      "comparisons": [
+        "RESULT_INFER_B_STOP",
+        "RESULT_INFER_MV01_CLOSED"
+      ],
+      "solvedBy": ""
+    },
+    {
+      "id": "M_DIESEL_EARTHQUAKE",
+      "question": "地震和柴油机停机是同一时刻吗？",
+      "discoveredBy": [
+        "NOTE_F04_DIESEL_ACTIVE",
+        "NOTE_F04_EARLY_WARNING"
+      ],
+      "related": [
+        "NOTE_F04_GRID_LOSS",
+        "NOTE_F04_DIESEL_ACTIVE",
+        "NOTE_F04_EARLY_WARNING",
+        "NOTE_F04_DELAYED_FAILURE"
+      ],
+      "comparisons": [
+        "INFER_F04_DELAYED_FAULT"
+      ],
+      "solvedBy": "INFER_F04_DELAYED_FAULT"
+    },
+    {
+      "id": "M_F16_SECOND_ACTOR",
+      "question": "第二次异常时，霍华德能接近主机吗？",
+      "discoveredBy": [
+        "NOTE_F16_INNER_DENIED",
+        "NOTE_F16_SECOND_EVENT"
+      ],
+      "related": [
+        "NOTE_F16_INNER_DENIED",
+        "NOTE_F16_AIRLOCK_CALL",
+        "NOTE_F16_SECOND_EVENT"
+      ],
+      "comparisons": [
+        "INFER_F16_HOWARD_NOT_AT_MACHINE"
+      ],
+      "solvedBy": "INFER_F16_HOWARD_NOT_AT_MACHINE"
+    },
+    {
+      "id": "M_F15_SHIFT_REVIEW",
+      "question": "F15 的手写排班哪里被改过？",
+      "discoveredBy": [
+        "NOTE_F15_ROSTER_MISMATCH"
+      ],
+      "related": [
+        "NOTE_F15_ORIGINAL_SHIFT",
+        "NOTE_F15_ROSTER_MISMATCH",
+        "NOTE_F01_SIGNED_ROSTER",
+        "NOTE_F15_PAPER_OVERWRITE"
+      ],
+      "comparisons": [
+        "I_F15_PAPER_ROSTER_EDIT"
+      ],
+      "solvedBy": "I_F15_PAPER_ROSTER_EDIT"
+    },
+    {
+      "id": "M_F16_PROTECTION_STATE",
+      "question": "F16 的升温和保护动作，哪个在先？",
+      "discoveredBy": [
+        "NOTE_F16_TEMP_EARLY",
+        "NOTE_F16_PROTECTION_FEEDBACK"
+      ],
+      "related": [
+        "NOTE_F16_TEMP_EARLY",
+        "NOTE_F16_TR_DAMAGE",
+        "NOTE_F16_PROTECTION_FEEDBACK",
+        "NOTE_F16_EMPTY_CORE_SEAT",
+        "NOTE_F16_FACILITY_FUSE"
+      ],
+      "comparisons": [
+        "INFER_F16_TEMP_BEFORE_DAMAGE",
+        "RESULT_INFER_F16_PROTECTION"
+      ],
+      "solvedBy": ""
+    },
+    {
+      "id": "M_F16_CORE_HYPOTHESIS",
+      "question": "F04 的保险丝与 F16 是否同型号？",
+      "discoveredBy": [
+        "NOTE_F04_PART_A"
+      ],
+      "related": [
+        "NOTE_F04_PART_A",
+        "NOTE_ZA_PHASE_FUSE",
+        "NOTE_F16_EMPTY_CORE_SEAT",
+        "NOTE_F04_LOCAL_FAULT"
+      ],
+      "comparisons": [
+        "RESULT_CHALLENGE_FUSE_MODEL",
+        "RESULT_INFER_FUSE_SAME_MODEL"
+      ],
+      "solvedBy": "RESULT_INFER_FUSE_SAME_MODEL"
+    },
+    {
+      "id": "M_VICTOR_INTERNAL_TRACE",
+      "question": "检修当天谁同时到过 F04 和 F16？",
+      "discoveredBy": [
+        "NOTE_F04_DAY_VISITS",
+        "NOTE_F16_DAY_VISITS"
+      ],
+      "related": [
+        "NOTE_F04_DAY_VISITS",
+        "NOTE_F16_DAY_VISITS",
+        "NOTE_F01_ACCESS_BADGE_INDEX",
+        "NOTE_F04_PART_A",
+        "NOTE_ZA_PHASE_FUSE"
+      ],
+      "comparisons": [
+        "RESULT_INFER_VICTOR_COMMON_VISIT"
+      ],
+      "solvedBy": "RESULT_INFER_VICTOR_COMMON_VISIT"
+    },
+    {
+      "id": "M_F01_SIGNED_COMMANDS",
+      "question": "谁能在中控后台远程关闭 B 泵和总阀？",
+      "discoveredBy": [
+        "NOTE_F01_BPUMP_SIGNED_COMMAND",
+        "NOTE_F01_MV01_SIGNED_COMMAND",
+        "NOTE_F01_INJECTION_PRESET_SIGNED",
+        "NOTE_F01_REQUEST_QUEUE"
+      ],
+      "related": [
+        "NOTE_F01_BPUMP_SIGNED_COMMAND",
+        "NOTE_F01_MV01_SIGNED_COMMAND",
+        "NOTE_F01_INJECTION_PRESET_SIGNED",
+        "NOTE_F01_ACCESS_BADGE_INDEX",
+        "NOTE_F01_REQUEST_QUEUE"
+      ],
+      "comparisons": [
+        "RESULT_INFER_VICTOR_SIGNED_COMMANDS"
+      ],
+      "solvedBy": "RESULT_INFER_VICTOR_SIGNED_COMMANDS"
+    },
+    {
+      "id": "M_F06_PLAIN_WATER_RISK",
+      "question": "B 泵停运后继续注入纯水有什么后果？",
+      "discoveredBy": [
+        "NOTE_ZA_BPUMP_TECH"
+      ],
+      "related": [
+        "NOTE_ZA_BPUMP_TECH",
+        "NOTE_F06_B_BLOCK",
+        "NOTE_ZB_MV01_FLOW"
+      ],
+      "comparisons": [
+        "RESULT_INFER_PLAIN_WATER_RISK"
+      ],
+      "solvedBy": "RESULT_INFER_PLAIN_WATER_RISK"
+    }
+  ]
+}

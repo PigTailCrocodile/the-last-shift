@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1121685a24960dd4c80eae62ae152002, type: 3}
+  m_Name: ShiftMenuRegistry
+  m_EditorClassIdentifier: 
+  title: {fileID: 6879743503667463723, guid: 6c919961d12d6a54ea0d085bc53326bd, type: 3}
+  pause: {fileID: 4606488687920699164, guid: d50bbf8a51e4fbb4983c9257fbef64ca, type: 3}
+  cutscene: {fileID: 40627407744994207, guid: 0595f18a9c660644788a1891da58b61b, type: 3}

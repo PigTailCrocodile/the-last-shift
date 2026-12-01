@@ -1,0 +1,245 @@
+{
+  "game_title_cn": "最后的换班",
+  "game_title_en": "The Last SHIFT",
+  "canvas_reference_resolution": [
+    640,
+    360
+  ],
+  "default_typewriter_chars_per_sec": 26,
+  "ui_sprites": {
+    "subtitle_box": "cutscene_subtitle_box.png",
+    "skip_normal": "btn_skip_normal.png",
+    "skip_hover": "btn_skip_hover.png",
+    "next_prompt": "ui_next_prompt.png"
+  },
+  "intro": [
+    {
+      "index": 1,
+      "id": "intro_01",
+      "cg_sprite": "intro_01.png",
+      "text": "那一天，大地摇晃，但反应堆本不该停下。",
+      "fade_duration": 0.6,
+      "auto_hold_seconds": 4.5
+    },
+    {
+      "index": 2,
+      "id": "intro_02",
+      "cg_sprite": "intro_02.png",
+      "text": "水阀正常运转，柴油机如期轰鸣，一切都在预案之中。",
+      "fade_duration": 0.5,
+      "auto_hold_seconds": 4.5
+    },
+    {
+      "index": 3,
+      "id": "intro_03",
+      "cg_sprite": "intro_03.png",
+      "text": "直到 18 点 10 分，水流无声下跌；18 点 19 分，电流开始尖叫。",
+      "fade_duration": 0.4,
+      "auto_hold_seconds": 5.0
+    },
+    {
+      "index": 4,
+      "id": "intro_04",
+      "cg_sprite": "intro_04.png",
+      "text": "中控台的记录被抹成一片空白，只留下一条“已批准”的指令，和一座在辐射中沉默的厂房。",
+      "fade_duration": 0.6,
+      "auto_hold_seconds": 5.5
+    },
+    {
+      "index": 5,
+      "id": "intro_05",
+      "cg_sprite": "intro_05.png",
+      "text": "你从医务室醒来，脑海里只剩下零碎的片段。",
+      "fade_duration": 0.7,
+      "auto_hold_seconds": 4.5
+    },
+    {
+      "index": 6,
+      "id": "intro_06",
+      "cg_sprite": "intro_06.png",
+      "text": "去吧——把被藏起来的时间，一秒一秒找回来。",
+      "fade_duration": 0.6,
+      "auto_hold_seconds": 5.0
+    }
+  ],
+  "ending": [
+    {
+      "index": 1,
+      "id": "ending_01",
+      "cg_sprite": "ending_01.png",
+      "text": "地震没有摧毁这座厂房，蓄意才是最精密的故障。",
+      "fade_duration": 0.6,
+      "auto_hold_seconds": 4.8
+    },
+    {
+      "index": 2,
+      "id": "ending_02",
+      "cg_sprite": "ending_02.png",
+      "text": "一枚被调换的保险丝，两条被删去的后台日志，一次从未录入系统的调班。",
+      "fade_duration": 0.5,
+      "auto_hold_seconds": 5.5
+    },
+    {
+      "index": 3,
+      "id": "ending_03",
+      "cg_sprite": "ending_03.png",
+      "text": "所有巧合都被拆穿，真相终于从空白的终端里浮现。",
+      "fade_duration": 0.5,
+      "auto_hold_seconds": 4.8
+    },
+    {
+      "index": 4,
+      "id": "ending_04",
+      "cg_sprite": "ending_04.png",
+      "text": "警报声渐渐远去，断裂的时间线重新闭合。",
+      "fade_duration": 0.8,
+      "auto_hold_seconds": 5.0
+    },
+    {
+      "index": 5,
+      "id": "ending_05",
+      "cg_sprite": "ending_05.png",
+      "text": "这一次，记录已经写定——再也没有人能按下删除键。",
+      "fade_duration": 0.8,
+      "auto_hold_seconds": 6.0
+    }
+  ],
+  "case_return": [
+    {
+      "id": "return_d0_1650",
+      "timestamp": "D0 16:50",
+      "resource_sprite": "Cutscenes/CaseReturn/d0_1650",
+      "text": "暴雨与震动撕断了厂外的高压线，整座白岬核电站瞬间坠入黑暗。",
+      "fade_duration": 0.6,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d0_1655",
+      "timestamp": "D0 16:55",
+      "resource_sprite": "Cutscenes/CaseReturn/d0_1655",
+      "text": "五分钟后，F04 的柴油机如约轰鸣，灯火重新亮起，仿佛一切都能被预案兜住。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d0_1805",
+      "timestamp": "D0 18:05",
+      "resource_sprite": "Story/Cinematics/Shots/SH02",
+      "text": "可一个小时刚过，平稳运转的柴油机房里，第一次传出了不该出现的微小杂音。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d0_1810",
+      "timestamp": "D0 18:10",
+      "resource_sprite": "Story/Cinematics/Shots/SH04",
+      "text": "五分钟后，一道冷冰冰的远程指令落入 F06，无声地掐断了 B 泵的冷却水流。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d0_1816",
+      "timestamp": "D0 18:16",
+      "resource_sprite": "Cutscenes/CaseReturn/d0_1816",
+      "text": "紧接着，F16 的纸带划出一道刺眼的红峰，记录下相位系统第一声无声的警告。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d0_1821",
+      "timestamp": "D0 18:21",
+      "resource_sprite": "Cutscenes/CaseReturn/d0_1821",
+      "text": "霍华德冲到巨型核心前徒手强切调频器，火星迸裂的瞬间，失控的升温终于缓了下来。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d0_1824",
+      "timestamp": "D0 18:24",
+      "resource_sprite": "Story/Cinematics/Shots/SH03A",
+      "text": "三分钟后，幽暗的北侧走廊里出现了两个短暂停驻的身影，低语很快消散在金属回声中。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d0_1830",
+      "timestamp": "D0 18:30",
+      "resource_sprite": "Cutscenes/CaseReturn/d0_1835",
+      "text": "傍晚六点半，一份“应急注水”的预置签令被悄悄写进 F01，像一颗提前埋下的引信。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d0_1835",
+      "timestamp": "D0 18:35",
+      "resource_sprite": "Cutscenes/CaseReturn/d0_1835",
+      "text": "随后，一张有效的工卡贴上中控台，刺耳的警报被逐一按入维护静音，只剩缓存默默记下这一刻。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d1_0000",
+      "timestamp": "D1 00:00",
+      "resource_sprite": "Cutscenes/CaseReturn/d1_0000",
+      "text": "零点钟声刚过，空无一人的终端独自亮起，那条沉睡的注水请求悄然滑入审批队列。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d1_0312",
+      "timestamp": "D1 03:12",
+      "resource_sprite": "Cutscenes/CaseReturn/d1_0312",
+      "text": "凌晨三点，大地没有再晃，维持全厂呼吸的柴油机却在浓重黑烟中彻底熄火。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d1_0318",
+      "timestamp": "D1 03:18",
+      "resource_sprite": "Cutscenes/CaseReturn/d1_0318",
+      "text": "六分钟后，一束青光扫过霍华德的眼睛，沉重的 F16 外门气闸在他面前缓缓滑开。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d1_0320",
+      "timestamp": "D1 03:20",
+      "resource_sprite": "Cutscenes/CaseReturn/d1_0320",
+      "text": "又过了两分钟，无人署名的 F16 主机彻底暴走，炽红电弧吞没了整段记录纸带。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d1_0328",
+      "timestamp": "D1 03:28",
+      "resource_sprite": "Cutscenes/CaseReturn/d1_0538",
+      "text": "紧接着，F01 发出一道冰冷的关闭指令，将主阀 MV-01 死死锁死在最后的退路上。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d1_0538",
+      "timestamp": "D1 05:38",
+      "resource_sprite": "Cutscenes/CaseReturn/d1_0538",
+      "text": "黎明前夕，一道看不清面容的黑影站在 F01 终端前，将那条预置请求悄然推向了终点。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d1_0540",
+      "timestamp": "D1 05:40",
+      "resource_sprite": "Story/Cinematics/Shots/SH01",
+      "text": "两分钟后，疲惫的艾寇在混乱的中控台前伸出手指，按下了那枚亮着暖光的“批准”键。",
+      "fade_duration": 0.45,
+      "auto_hold_seconds": 3.2
+    },
+    {
+      "id": "return_d1_0545",
+      "timestamp": "D1 05:45",
+      "cg_sprite": "intro_01.png",
+      "text": "五分钟后，反应堆在辐射与沉默中停摆——只留下一段被抹去真相的时间。",
+      "fade_duration": 0.6,
+      "auto_hold_seconds": 4.5
+    }
+  ]
+}

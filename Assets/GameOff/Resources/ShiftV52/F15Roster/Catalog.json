@@ -1,0 +1,325 @@
+{
+  "blocks": [
+    {
+      "blockId": "B01",
+      "label": "当点击核对",
+      "category": "event",
+      "shape": "hat",
+      "runtimeOpId": "OnStartAudit",
+      "slotNames": [],
+      "svg": "03_可导入素材/Scratch_积木SVG/B01_event.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B01_event.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "把这块接在最上面。点击运行，系统从这里开始读下方程序。"
+    },
+    {
+      "blockId": "B02",
+      "label": "读取 F15 手写清单",
+      "category": "data",
+      "shape": "reporter",
+      "runtimeOpId": "ReadPaperRoster",
+      "slotNames": [],
+      "svg": "03_可导入素材/Scratch_积木SVG/B02_data.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B02_data.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer"
+    },
+    {
+      "blockId": "B03",
+      "label": "将序号设为 1",
+      "category": "variable",
+      "shape": "assignment",
+      "runtimeOpId": "SetIndex",
+      "slotNames": [
+        "value"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B03_variable.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B03_variable.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "先用它把序号置为第一行，再进入循环读取。"
+    },
+    {
+      "blockId": "B04",
+      "label": "当序号 ≤ 排班数时重复",
+      "category": "control",
+      "shape": "c",
+      "runtimeOpId": "RepeatUntilAllChecked",
+      "slotNames": [
+        "condition",
+        "substack"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B04_control.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B04_control.png",
+      "imageWidth": 560,
+      "imageHeight": 190,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "接入序号值。它会重复执行内部步骤，直到序号越过最后一行。"
+    },
+    {
+      "blockId": "B05",
+      "label": "读取列表中的一项",
+      "category": "data",
+      "shape": "stack",
+      "runtimeOpId": "GetPaperRow",
+      "slotNames": [
+        "index"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B05_data.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B05_data.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "接入序号值，从 F15 手写表读取对应行，作为当前核查对象。"
+    },
+    {
+      "blockId": "B06",
+      "label": "获取当前选中工号",
+      "category": "data",
+      "shape": "stack",
+      "runtimeOpId": "GetWrittenEmployeeId",
+      "slotNames": [
+        "row"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B06_data.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B06_data.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "读取右栏选中的 F15 排班行，用于每次核查一人的方案。"
+    },
+    {
+      "blockId": "B07",
+      "label": "查询 F01 原始岗位",
+      "category": "communication",
+      "shape": "stack",
+      "runtimeOpId": "QueryOfficialById",
+      "slotNames": [
+        "employeeId"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B07_communication.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B07_communication.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "用当前工号和轮值窗口查询本机签发快照。查询结果可放进岗位比较。"
+    },
+    {
+      "blockId": "B08",
+      "label": "该条查询有效？",
+      "category": "logic",
+      "shape": "boolean",
+      "runtimeOpId": "IsQueryValid",
+      "slotNames": [
+        "query"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B08_logic.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B08_logic.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "放入条件槽，判断签发快照是否返回了可核实的岗位。"
+    },
+    {
+      "blockId": "B09",
+      "label": "两个岗位相同？",
+      "category": "logic",
+      "shape": "boolean",
+      "runtimeOpId": "StationSlotEqual",
+      "slotNames": [
+        "written",
+        "official"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B09_logic.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B09_logic.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "接入一个 F01 原始岗位和一个 F15 手写岗位。两者相同才成立。"
+    },
+    {
+      "blockId": "B10",
+      "label": "如果 / 否则",
+      "category": "control",
+      "shape": "c_else",
+      "runtimeOpId": "IfElse",
+      "slotNames": [
+        "condition",
+        "then",
+        "else"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B10_control.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B10_control.png",
+      "imageWidth": 560,
+      "imageHeight": 190,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "接入判断条件。成立和否则两条分支各自执行接入的动作。"
+    },
+    {
+      "blockId": "B11",
+      "label": "标记不一致",
+      "category": "evidence",
+      "shape": "stack",
+      "runtimeOpId": "AppendMismatch",
+      "slotNames": [
+        "employeeId"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B11_evidence.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B11_evidence.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "仅放在判断分支里。把本次比较得到的岗位差异加入核查结果。"
+    },
+    {
+      "blockId": "B12",
+      "label": "序号增加 1",
+      "category": "variable",
+      "shape": "stack",
+      "runtimeOpId": "IncrementIndex",
+      "slotNames": [],
+      "svg": "03_可导入素材/Scratch_积木SVG/B12_variable.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B12_variable.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "接在循环内部合适的位置，使下一轮读取下一行。"
+    },
+    {
+      "blockId": "B13",
+      "label": "记录为未核实",
+      "category": "evidence",
+      "shape": "stack",
+      "runtimeOpId": "AppendUnknown",
+      "slotNames": [
+        "employeeId"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B13_evidence.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B13_evidence.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "签发快照缺少有效记录时，在相应分支内标记未核实。"
+    },
+    {
+      "blockId": "B14",
+      "label": "输出核查报告",
+      "category": "output",
+      "shape": "cap",
+      "runtimeOpId": "PublishAuditReport",
+      "slotNames": [],
+      "svg": "03_可导入素材/Scratch_积木SVG/B14_output.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B14_output.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "提交本次程序结果。整张排班核对通过后可查看报告。"
+    },
+    {
+      "blockId": "B15",
+      "label": "F01 原始岗位",
+      "category": "data",
+      "shape": "reporter",
+      "runtimeOpId": "ReadOfficialSlot",
+      "slotNames": [
+        "query"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B15_data.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B15_data.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "取本次工号查询返回的签发岗位，用于岗位比较。"
+    },
+    {
+      "blockId": "B16",
+      "label": "F15 手写岗位",
+      "category": "data",
+      "shape": "reporter",
+      "runtimeOpId": "ReadWrittenSlot",
+      "slotNames": [
+        "row"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B16_data.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B16_data.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "取当前排班行记载的手写岗位，用于岗位比较。"
+    },
+    {
+      "blockId": "B17",
+      "label": "查询岗位原定工号",
+      "category": "communication",
+      "shape": "reporter",
+      "runtimeOpId": "QueryOriginalBySlot",
+      "slotNames": [
+        "slot"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B17_communication.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B17_communication.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer"
+    },
+    {
+      "blockId": "B18",
+      "label": "查询改签审批",
+      "category": "communication",
+      "shape": "reporter",
+      "runtimeOpId": "QueryAmendmentApproval",
+      "slotNames": [
+        "slot",
+        "employee"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B18_communication.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B18_communication.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer"
+    },
+    {
+      "blockId": "B19",
+      "label": "重复 [次数] 次",
+      "category": "control",
+      "shape": "c",
+      "runtimeOpId": "RepeatNTimes",
+      "slotNames": [
+        "count",
+        "substack"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B19_control.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B19_control.png",
+      "imageWidth": 560,
+      "imageHeight": 190,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer"
+    },
+    {
+      "blockId": "B20",
+      "label": "标记不一致",
+      "category": "output",
+      "shape": "stack",
+      "runtimeOpId": "FlagShiftForReview",
+      "slotNames": [
+        "row"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B20_output.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B20_output.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "标记岗位不一致，作用与标准标记块相同。"
+    },
+    {
+      "blockId": "B21",
+      "runtimeOpId": "ReadIndex",
+      "label": "序号",
+      "shape": "reporter",
+      "description": "取程序当前的序号，可接入读取列表和重复条件。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 766dd6985cfb0b94ca7d51446d73e260, type: 3}
+  m_Name: F16_Wall_01_after
+  m_EditorClassIdentifier: 
+  m_Sprite: {fileID: 622199504357668197, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Transform:
+    e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: 0
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  m_InstancedGameObject: {fileID: 0}
+  m_Flags: 1
+  m_ColliderType: 2
+  autoConnect: 1
+  family: station_shared_walls
+  variants:
+  - {fileID: 622199504357668197, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: 8440967062216684606, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: -9033448678209780885, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: -136774874461795876, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: 1303689654136619259, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: 6371315605187808722, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: 1413407455603905653, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: -8953051145603228850, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: -9150050341307920946, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: 2391480159649472050, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: -6005274245002458562, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: 6722872795285110956, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: -584791860807829934, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: -4228056862857320492, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: 2025767779896832382, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  - {fileID: 468735285777256900, guid: fc57ed766145758439adeed64e6692e2, type: 3}
+  wallMaterial: {fileID: 0}
+  fixedPerspective: 1
+  facadeVariations: []

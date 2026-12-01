@@ -1,0 +1,221 @@
+{
+  "text": [
+    {
+      "source": "发电系统失事的核心问题是什么？",
+      "english": "What caused the power system to fail?"
+    },
+    {
+      "source": "保险丝被错误安置",
+      "english": "The fuse was put in the wrong place"
+    },
+    {
+      "source": "反应堆失控导致电流异常升高",
+      "english": "A runaway reaction drove the current up"
+    },
+    {
+      "source": "没有人员及时进行正确修理",
+      "english": "No one made the right repair in time"
+    },
+    {
+      "source": "为什么他要关闭总阀门？",
+      "english": "Why did he close the master valve?"
+    },
+    {
+      "source": "为了嫁祸给艾寇",
+      "english": "To frame Eko"
+    },
+    {
+      "source": "为了暂缓反应堆的失控进程",
+      "english": "To slow the runaway reaction for a while"
+    },
+    {
+      "source": "为了使反应堆彻底失去冷却剂",
+      "english": "To cut off the last coolant supply"
+    },
+    {
+      "source": "有意策划一切的幕后者是？",
+      "english": "Who planned the whole thing?"
+    },
+    {
+      "source": "艾寇",
+      "english": "Eko"
+    },
+    {
+      "source": "必需的信息已经集齐了，是时候回去了。",
+      "english": "I've got what I need. It's time to go back."
+    },
+    {
+      "source": "拉下 R 档，返回。",
+      "english": "Shift into R to return."
+    },
+    {
+      "source": "拉下 R 档返回",
+      "english": "Shift into R to return"
+    },
+    {
+      "source": "这一刻的影像可以回溯。到当时的设备间看看。",
+      "english": "This moment can be rewound. See what happened in the equipment room."
+    },
+    {
+      "source": "……又一条紧急注水请求。",
+      "english": "...Another emergency injection request."
+    },
+    {
+      "source": "……批准。",
+      "english": "...Approved."
+    },
+    {
+      "source": "机组还在运行……先检查这处接口。",
+      "english": "The unit's still running. I'll check this connection first."
+    },
+    {
+      "source": "……按常规检修登记。",
+      "english": "...Log it as routine maintenance."
+    },
+    {
+      "source": "F16 的读数不太对，我来确认一下。",
+      "english": "The readings in F16 don't look right. I came to check."
+    },
+    {
+      "source": "又是调频器？",
+      "english": "The frequency regulator again?"
+    },
+    {
+      "source": "不只是。温度升得太快，我已经写了说明。",
+      "english": "More than that. It's heating up too fast. I've written a report."
+    },
+    {
+      "source": "交给我吧。我会送回主控。",
+      "english": "Hand it over. I'll take it to Control."
+    },
+    {
+      "source": "别再归进普通维护档了。",
+      "english": "Don't bury it in routine maintenance this time."
+    },
+    {
+      "source": "不会。",
+      "english": "I won't."
+    },
+    {
+      "source": "一个人也没有……",
+      "english": "No one was here..."
+    },
+    {
+      "source": "最后的换班",
+      "english": "The Last SHIFT"
+    },
+    {
+      "source": "那一天，大地摇晃，但反应堆本不该停下。",
+      "english": "The ground shook that day. The reactor should have kept running."
+    },
+    {
+      "source": "水阀正常运转，柴油机如期轰鸣，一切都在预案之中。",
+      "english": "The valves worked and the diesel took over. So far, everything went to plan."
+    },
+    {
+      "source": "直到 18 点 10 分，水流无声下跌；18 点 19 分，电流开始尖叫。",
+      "english": "At 18:10 the flow quietly fell. At 18:19 the current began to scream."
+    },
+    {
+      "source": "中控台的记录被抹成一片空白，只留下一条“已批准”的指令，和一座在辐射中沉默的厂房。",
+      "english": "The console logs had been wiped. What remained was one approved command and a plant silent with radiation."
+    },
+    {
+      "source": "你从医务室醒来，脑海里只剩下零碎的片段。",
+      "english": "You wake in the Infirmary with only fragments of the night in your mind."
+    },
+    {
+      "source": "去吧——把被藏起来的时间，一秒一秒找回来。",
+      "english": "Go. Recover the missing shift, second by second."
+    },
+    {
+      "source": "地震没有摧毁这座厂房，蓄意才是最精密的故障。",
+      "english": "The quake didn't undo the plant. The most precise failure was deliberate."
+    },
+    {
+      "source": "一枚被调换的保险丝，两条被删去的后台日志，一次从未录入系统的调班。",
+      "english": "One swapped fuse. Two erased back-end logs. One shift change that never made it into the system."
+    },
+    {
+      "source": "所有巧合都被拆穿，真相终于从空白的终端里浮现。",
+      "english": "Every coincidence fell apart. At last, the truth surfaced in an empty terminal."
+    },
+    {
+      "source": "警报声渐渐远去，断裂的时间线重新闭合。",
+      "english": "The alarms faded. The broken timeline came back together."
+    },
+    {
+      "source": "这一次，记录已经写定——再也没有人能按下删除键。",
+      "english": "This time the record is written. No one can hit Delete again."
+    },
+    {
+      "source": "暴雨与震动撕断了厂外的高压线，整座白岬核电站瞬间坠入黑暗。",
+      "english": "Rain and tremors tore down the off-site power lines. White Cape went dark in an instant."
+    },
+    {
+      "source": "五分钟后，F04 的柴油机如约轰鸣，灯火重新亮起，仿佛一切都能被预案兜住。",
+      "english": "Five minutes later the F04 diesel roared to life. The lights came back. It looked as if the contingency plan would hold."
+    },
+    {
+      "source": "可一个小时刚过，平稳运转的柴油机房里，第一次传出了不该出现的微小杂音。",
+      "english": "Just over an hour later, a faint sound broke the steady hum of the diesel room."
+    },
+    {
+      "source": "五分钟后，一道冷冰冰的远程指令落入 F06，无声地掐断了 B 泵的冷却水流。",
+      "english": "Five minutes later a remote command reached F06 and quietly cut off pump B's coolant flow."
+    },
+    {
+      "source": "紧接着，F16 的纸带划出一道刺眼的红峰，记录下相位系统第一声无声的警告。",
+      "english": "A sharp red spike crossed the F16 printout. The phase system had just given its first silent warning."
+    },
+    {
+      "source": "霍华德冲到巨型核心前徒手强切调频器，火星迸裂的瞬间，失控的升温终于缓了下来。",
+      "english": "Howard rushed to the core and cut the regulator by hand. Sparks flew, and the runaway heating finally slowed."
+    },
+    {
+      "source": "三分钟后，幽暗的北侧走廊里出现了两个短暂停驻的身影，低语很快消散在金属回声中。",
+      "english": "Three minutes later two figures paused in the dark north corridor. Their whispers vanished in the metallic echoes."
+    },
+    {
+      "source": "傍晚六点半，一份“应急注水”的预置签令被悄悄写进 F01，像一颗提前埋下的引信。",
+      "english": "At half past six someone quietly staged an emergency injection request in F01, like laying a fuse in advance."
+    },
+    {
+      "source": "随后，一张有效的工卡贴上中控台，刺耳的警报被逐一按入维护静音，只剩缓存默默记下这一刻。",
+      "english": "A valid badge touched the console. One alarm after another went mute. Only the cache kept that moment."
+    },
+    {
+      "source": "零点钟声刚过，空无一人的终端独自亮起，那条沉睡的注水请求悄然滑入审批队列。",
+      "english": "Just after midnight the empty terminal lit up. The dormant injection request slipped into the approval queue."
+    },
+    {
+      "source": "凌晨三点，大地没有再晃，维持全厂呼吸的柴油机却在浓重黑烟中彻底熄火。",
+      "english": "At three in the morning the ground was still. In thick smoke, the diesel keeping the plant alive finally died."
+    },
+    {
+      "source": "六分钟后，一束青光扫过霍华德的眼睛，沉重的 F16 外门气闸在他面前缓缓滑开。",
+      "english": "Six minutes later a blue-green beam swept Howard's eyes. F16's heavy outer airlock door slid open."
+    },
+    {
+      "source": "又过了两分钟，无人署名的 F16 主机彻底暴走，炽红电弧吞没了整段记录纸带。",
+      "english": "Two minutes later the unattended F16 mainframe ran wild. A red arc swallowed the printout."
+    },
+    {
+      "source": "紧接着，F01 发出一道冰冷的关闭指令，将主阀 MV-01 死死锁死在最后的退路上。",
+      "english": "F01 issued a cold command. Master valve MV-01 shut for good, cutting off the last way out."
+    },
+    {
+      "source": "黎明前夕，一道看不清面容的黑影站在 F01 终端前，将那条预置请求悄然推向了终点。",
+      "english": "Before dawn a faceless figure at the F01 terminal sent the staged request on its final leg."
+    },
+    {
+      "source": "两分钟后，疲惫的艾寇在混乱的中控台前伸出手指，按下了那枚亮着暖光的“批准”键。",
+      "english": "Two minutes later an exhausted Eko reached across the chaotic console and pressed the warm glow of Approve."
+    },
+    {
+      "source": "五分钟后，反应堆在辐射与沉默中停摆——只留下一段被抹去真相的时间。",
+      "english": "Five minutes later the reactor fell silent in radiation. The truth had been wiped from that last shift."
+    }
+  ],
+  "templates": []
+}

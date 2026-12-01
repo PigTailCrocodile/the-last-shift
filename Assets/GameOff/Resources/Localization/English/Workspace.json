@@ -1,0 +1,814 @@
+{
+  "text": [
+    {
+      "source": "匹配的档案均已取出。",
+      "english": "All matching files have been retrieved."
+    },
+    {
+      "source": "已记录过这件零件的索引。到对应柜位取档。",
+      "english": "The part is already indexed. Retrieve its file from the indicated cabinet."
+    },
+    {
+      "source": "匹配完成。请到对应柜位取档。",
+      "english": "Match found. Retrieve the file from the indicated cabinet."
+    },
+    {
+      "source": "档案室设备校验",
+      "english": "Archive Equipment Check"
+    },
+    {
+      "source": "该档案的笔记条目尚未配置。",
+      "english": "No journal entry is configured for this archive."
+    },
+    {
+      "source": "部件索引",
+      "english": "Parts Index"
+    },
+    {
+      "source": "校验样本",
+      "english": "Test Sample"
+    },
+    {
+      "source": "查询终端未获得局部供电。",
+      "english": "No local power at the lookup terminal."
+    },
+    {
+      "source": "接通本机检修电源",
+      "english": "Connect Local Service Power"
+    },
+    {
+      "source": "查询槽为空。需要先取得一件零件。",
+      "english": "The query slot is empty. Find a part first."
+    },
+    {
+      "source": "选择一件随身零件，放入查询槽。",
+      "english": "Select a part from your inventory and put it in the query slot."
+    },
+    {
+      "source": "放入 ",
+      "english": "Insert "
+    },
+    {
+      "source": "设备校验",
+      "english": "Equipment Check"
+    },
+    {
+      "source": "校验样本可用来测试查询机与柜位索引。",
+      "english": "Use the test samples to check the lookup terminal and cabinet index."
+    },
+    {
+      "source": "已领取 ",
+      "english": "Collected "
+    },
+    {
+      "source": "领取 ",
+      "english": "Collect "
+    },
+    {
+      "source": "回到索引",
+      "english": "Back to Index"
+    },
+    {
+      "source": "重读 ",
+      "english": "Read Again "
+    },
+    {
+      "source": "取档 ",
+      "english": "Retrieve "
+    },
+    {
+      "source": "上一页",
+      "english": "Previous Page"
+    },
+    {
+      "source": "下一页",
+      "english": "Next Page"
+    },
+    {
+      "source": "结案",
+      "english": "Case Review"
+    },
+    {
+      "source": "梳理调查",
+      "english": "Put the Evidence Together"
+    },
+    {
+      "source": "回看时间线",
+      "english": "Review Timeline"
+    },
+    {
+      "source": "设备状态",
+      "english": "Equipment Status"
+    },
+    {
+      "source": "运行指示亮起",
+      "english": "Running indicator lit"
+    },
+    {
+      "source": "外壳和线路可见破损",
+      "english": "Visible casing and wiring damage"
+    },
+    {
+      "source": "待机",
+      "english": "Standby"
+    },
+    {
+      "source": "F 检查 ",
+      "english": "F Inspect "
+    },
+    {
+      "source": "现场检查",
+      "english": "On-site Inspection"
+    },
+    {
+      "source": "F 调查相位主机",
+      "english": "F Inspect Phase Mainframe"
+    },
+    {
+      "source": "相位主机",
+      "english": "Phase Mainframe"
+    },
+    {
+      "source": "主机底座上的控制面板还有反应。",
+      "english": "The control panel at the base of the mainframe is still responding."
+    },
+    {
+      "source": "现场检查与检修记录",
+      "english": "On-site Inspection & Service Log"
+    },
+    {
+      "source": "检查设施熔断",
+      "english": "Inspect Blown Fuse"
+    },
+    {
+      "source": "查看检修日志",
+      "english": "View Service Log"
+    },
+    {
+      "source": "感知回溯",
+      "english": "Sensory Rewind"
+    },
+    {
+      "source": " · 对话",
+      "english": " · Dialogue"
+    },
+    {
+      "source": "F 调查 ",
+      "english": "F Investigate "
+    },
+    {
+      "source": "这块仪表还留着一段读数。",
+      "english": "There's still a reading on this meter."
+    },
+    {
+      "source": "调频器",
+      "english": "frequency regulator"
+    },
+    {
+      "source": "18:10 流量下降",
+      "english": "at 18:10 flow dropped"
+    },
+    {
+      "source": "03:28 流量归零",
+      "english": "at 03:28 flow reached zero"
+    },
+    {
+      "source": "B 泵被远程停止",
+      "english": "pump B was stopped remotely"
+    },
+    {
+      "source": "混合总阀随后关闭",
+      "english": "the master mixing valve closed later"
+    },
+    {
+      "source": "批准",
+      "english": "approved"
+    },
+    {
+      "source": "主水表历史终端",
+      "english": "Main Water Meter History"
+    },
+    {
+      "source": "主电表历史终端",
+      "english": "Main Electric Meter History"
+    },
+    {
+      "source": "F 查询 ",
+      "english": "F Look Up "
+    },
+    {
+      "source": "这台仪表带着一块历史数据查询屏。",
+      "english": "This meter has a terminal for history."
+    },
+    {
+      "source": "暂无可读取的历史记录。",
+      "english": "No history is available."
+    },
+    {
+      "source": "操作 H",
+      "english": "Controls H"
+    },
+    {
+      "source": "指引",
+      "english": "Leads"
+    },
+    {
+      "source": "地图 M",
+      "english": "Map M"
+    },
+    {
+      "source": "笔记 J",
+      "english": "Journal J"
+    },
+    {
+      "source": "时间线 T",
+      "english": "Timeline T"
+    },
+    {
+      "source": "继续结案",
+      "english": "Continue Case Review"
+    },
+    {
+      "source": "新内容已添加到时间线",
+      "english": "New records added to the Timeline"
+    },
+    {
+      "source": "调查已完成",
+      "english": "Investigation Complete"
+    },
+    {
+      "source": "返回过去\n应急排班",
+      "english": "Shift Back in Time\nEmergency Shift Roster"
+    },
+    {
+      "source": "梳理已取得的调查记录\n脑内时间线",
+      "english": "Review Collected Evidence\nMind Timeline"
+    },
+    {
+      "source": "查找尚待确认的事件",
+      "english": "Look for Unconfirmed Events"
+    },
+    {
+      "source": "仍可翻阅笔记与时间线。",
+      "english": "You can still read the Journal and Timeline."
+    },
+    {
+      "source": "回到现场梳理线索。",
+      "english": "Return to the field to review the clues."
+    },
+    {
+      "source": "打开时间线，核对尚未收录的记录。",
+      "english": "Open the Timeline and check for missing records."
+    },
+    {
+      "source": "阶段报告已收录，可在「通讯回放」重听",
+      "english": "Interim report saved. Replay it under Call Replay."
+    },
+    {
+      "source": "调查指引",
+      "english": "Investigation Leads"
+    },
+    {
+      "source": "补充调查",
+      "english": "Supplemental Leads"
+    },
+    {
+      "source": "当前没有待跟进的补充线索。",
+      "english": "No supplemental leads to follow right now."
+    },
+    {
+      "source": "悬疑页",
+      "english": "Mysteries"
+    },
+    {
+      "source": "打开笔记",
+      "english": "Open Journal"
+    },
+    {
+      "source": "地图定位",
+      "english": "Locate on Map"
+    },
+    {
+      "source": "地图",
+      "english": "Map"
+    },
+    {
+      "source": "白岬核电站 · 区域图",
+      "english": "White Cape Power Plant · Area Map"
+    },
+    {
+      "source": "调查区域",
+      "english": "Investigation Area"
+    },
+    {
+      "source": "审批台的屏幕还亮着。",
+      "english": "The approval console screen is still lit."
+    },
+    {
+      "source": "机组背面的状态屏还留着供电记录。",
+      "english": "The status screen behind the generator has a power log."
+    },
+    {
+      "source": "机组背面还有一只记录盒。",
+      "english": "There's another recorder behind the generator."
+    },
+    {
+      "source": "这台仪器的手柄有点不对劲。",
+      "english": "Something is wrong with this instrument's handle."
+    },
+    {
+      "source": "北口的门禁面板裂了。",
+      "english": "The north access panel is cracked."
+    },
+    {
+      "source": "走廊墙上有一个备用接口。",
+      "english": "There's a spare terminal in the corridor wall."
+    },
+    {
+      "source": "应急审批记录与维护接口",
+      "english": "Emergency Approval Records & Maintenance Port"
+    },
+    {
+      "source": "已取得北口夹层缓存，可按缓存时刻重新筛选。",
+      "english": "North airlock cache found. Filter the log using the cached time."
+    },
+    {
+      "source": "便携读取",
+      "english": "Portable Reader"
+    },
+    {
+      "source": "查看内门认证记录",
+      "english": "View Inner Door Authorization"
+    },
+    {
+      "source": "读取深层记录",
+      "english": "Read Deeper Records"
+    },
+    {
+      "source": "打开编程面板",
+      "english": "Open Programming Panel"
+    },
+    {
+      "source": "侧盖下方有一道不寻常的缝。",
+      "english": "There is an unusual seam under the side cover."
+    },
+    {
+      "source": "调频器现场检查",
+      "english": "Inspect Frequency Regulator"
+    },
+    {
+      "source": "握柄有断口，表针停在刻度外。设备外观无法说明故障发生的时间。",
+      "english": "The handle is broken and the needle is off-scale. Its appearance doesn't tell me when it failed."
+    },
+    {
+      "source": "现场调查",
+      "english": "Field Investigation"
+    },
+    {
+      "source": "金色  目标区域     青白  所在位置",
+      "english": "Gold: Target Area    Pale Cyan: Your Location"
+    },
+    {
+      "source": "关闭地图",
+      "english": "Close Map"
+    },
+    {
+      "source": "无匹配输出",
+      "english": "No matching output"
+    },
+    {
+      "source": "条件成立时，执行同一行的动作。",
+      "english": "Run the action in the same row when the condition is true."
+    },
+    {
+      "source": "左侧条件成立时执行此动作。",
+      "english": "This action runs when the condition on the left is true."
+    },
+    {
+      "source": "条件积木",
+      "english": "Condition Blocks"
+    },
+    {
+      "source": "动作积木",
+      "english": "Action Blocks"
+    },
+    {
+      "source": "开始 · 逐条读取记录",
+      "english": "Start · Read Each Record"
+    },
+    {
+      "source": "积木库是空的。打开「思维回响」寻找积木。",
+      "english": "The block library is empty. Open Thought Echoes to discover blocks."
+    },
+    {
+      "source": "把条件和动作积木接在一起。可拖拽，也可选中后点击槽位。",
+      "english": "Shift conditions and actions together. Drag a block, or select it and click a slot."
+    },
+    {
+      "source": "读历史日志",
+      "english": "Read the Historical Log"
+    },
+    {
+      "source": "无事件输出",
+      "english": "No events output"
+    },
+    {
+      "source": " · 最终位置 ",
+      "english": " · Final location "
+    },
+    {
+      "source": "\n\n预期  ",
+      "english": "\n\nExpected  "
+    },
+    {
+      "source": "未知",
+      "english": "Unknown"
+    },
+    {
+      "source": "正常",
+      "english": "Normal"
+    },
+    {
+      "source": "人工批准",
+      "english": "Manual Approval"
+    },
+    {
+      "source": "时刻",
+      "english": "Time"
+    },
+    {
+      "source": "升温速度",
+      "english": "Heating Rate"
+    },
+    {
+      "source": "外门通过",
+      "english": "Outer Door Passed"
+    },
+    {
+      "source": "内门通过",
+      "english": "Inner Door Passed"
+    },
+    {
+      "source": "内门拒绝",
+      "english": "Inner Door Denied"
+    },
+    {
+      "source": "求援",
+      "english": "Distress Call"
+    },
+    {
+      "source": "物理损坏",
+      "english": "Physical Damage"
+    },
+    {
+      "source": "首次异常",
+      "english": "First Anomaly"
+    },
+    {
+      "source": "严重异常",
+      "english": "Severe Anomaly"
+    },
+    {
+      "source": "主机区",
+      "english": "Mainframe Area"
+    },
+    {
+      "source": "外门外",
+      "english": "Outside Outer Door"
+    },
+    {
+      "source": "已选中 ",
+      "english": "Selected "
+    },
+    {
+      "source": "，点工作区的同类槽位。",
+      "english": ". Click a matching slot in the workspace."
+    },
+    {
+      "source": "条件和动作可继续调整。",
+      "english": "You can still shift conditions and actions around."
+    },
+    {
+      "source": "如果 · 条件槽",
+      "english": "If · Condition Slot"
+    },
+    {
+      "source": "执行 · 动作槽",
+      "english": "Run · Action Slot"
+    },
+    {
+      "source": "调查结论 · ",
+      "english": "Investigation Findings · "
+    },
+    {
+      "source": "现场事实 · ",
+      "english": "On-site Evidence · "
+    },
+    {
+      "source": "已验证推论",
+      "english": "Verified Deduction"
+    },
+    {
+      "source": "F16 · 相位主机检修日志",
+      "english": "F16 · Phase Mainframe Service Log"
+    },
+    {
+      "source": "F16 · 感知回溯",
+      "english": "F16 · Sensory Rewind"
+    },
+    {
+      "source": "C05 · 主机镜像",
+      "english": "C05 · Mainframe Mirror"
+    },
+    {
+      "source": "记录待发现",
+      "english": "Undiscovered Record"
+    },
+    {
+      "source": "调查后可读取",
+      "english": "Available after Investigation"
+    },
+    {
+      "source": "可感知回溯",
+      "english": "Rewind Available"
+    },
+    {
+      "source": "开场简报",
+      "english": "Opening Briefing"
+    },
+    {
+      "source": "白岬核电站 · 事故档案",
+      "english": "White Cape Power Plant · Incident Archive"
+    },
+    {
+      "source": "调查取得的记录会出现在这里。",
+      "english": "Records will appear here as you investigate."
+    },
+    {
+      "source": "选择",
+      "english": "Select"
+    },
+    {
+      "source": "详情",
+      "english": "Details"
+    },
+    {
+      "source": "回溯",
+      "english": "Rewind"
+    },
+    {
+      "source": "选择事件进行感知回溯",
+      "english": "Select a moment to shift your senses back"
+    },
+    {
+      "source": "Esc  返回时间线",
+      "english": "Esc Back to Timeline"
+    },
+    {
+      "source": "R  感知回溯",
+      "english": "R  Sensory Rewind"
+    },
+    {
+      "source": "事故简报 · 注水指令获批",
+      "english": "Incident Briefing · Injection Approved"
+    },
+    {
+      "source": "开场简报提到，值班操作员艾寇批准了一条异常注水指令。原始审批记录仍需到现场核对。",
+      "english": "The briefing says the shift operator, Eko, approved an anomalous injection command. Verify the original approval on site."
+    },
+    {
+      "source": "事故简报 · 反应堆事故",
+      "english": "Incident Briefing · Reactor Failure"
+    },
+    {
+      "source": "按开场简报，反应堆事故发生在该指令获批后不到五分钟。",
+      "english": "The opening briefing puts the reactor failure less than five minutes after the approval."
+    },
+    {
+      "source": "这个节点需要先取得对应的调查记录。",
+      "english": "Find the corresponding record to unlock this event."
+    },
+    {
+      "source": "　｜　R 感知回溯",
+      "english": " | R Sensory Rewind"
+    },
+    {
+      "source": "请先选中一个已解锁的节点。",
+      "english": "Select an unlocked event first."
+    },
+    {
+      "source": "无可回溯的影像",
+      "english": "No replay footage"
+    },
+    {
+      "source": "已选中正文词条。",
+      "english": "Term selected from the text."
+    },
+    {
+      "source": "请先选择一个已解锁的时间节点。",
+      "english": "First select an unlocked point on the Timeline."
+    },
+    {
+      "source": "此事件暂无可回溯的影像。",
+      "english": "No replay is available for this event."
+    },
+    {
+      "source": "当前无法进行感知回溯。",
+      "english": "You cannot rewind right now."
+    },
+    {
+      "source": "暂时无法播放此事件。",
+      "english": "The replay is temporarily unavailable."
+    },
+    {
+      "source": "发电机停转",
+      "english": "Diesel Stopped"
+    },
+    {
+      "source": "相位保护熔断",
+      "english": "Phase Protection Tripped"
+    },
+    {
+      "source": "B 泵停机",
+      "english": "Pump B Stopped"
+    },
+    {
+      "source": "发电机恢复",
+      "english": "Diesel Restored"
+    },
+    {
+      "source": "保护复位",
+      "english": "Protection Reset"
+    },
+    {
+      "source": "B 泵恢复",
+      "english": "Pump B Restored"
+    },
+    {
+      "source": "主角返回中控台。",
+      "english": "You returned to the Control desk."
+    },
+    {
+      "source": "中控：权限被锁定。",
+      "english": "Control: Access locked."
+    },
+    {
+      "source": "电房：有人被关在门外。",
+      "english": "Electrical Room: Someone is locked outside."
+    },
+    {
+      "source": "只剩一个回合。",
+      "english": "One round left."
+    },
+    {
+      "source": "倒计时归零。",
+      "english": "Countdown reached zero."
+    },
+    {
+      "source": "本回合没有仪表清单。",
+      "english": "No Instrument Room report this round."
+    },
+    {
+      "source": "空岗",
+      "english": "Unstaffed"
+    },
+    {
+      "source": "记录缺失",
+      "english": "Record Missing"
+    },
+    {
+      "source": "堆芯：已记录升温。",
+      "english": "Core: Temperature rise recorded."
+    },
+    {
+      "source": "堆芯：暂无升温记录。",
+      "english": "Core: No temperature rise recorded."
+    },
+    {
+      "source": "仪表室交回状态清单。",
+      "english": "The Instrument Room sent a status report."
+    },
+    {
+      "source": "权限锁定",
+      "english": "Access Locked"
+    },
+    {
+      "source": "权限正常",
+      "english": "Access OK"
+    },
+    {
+      "source": "情报岗位",
+      "english": "Intel Post"
+    },
+    {
+      "source": "失效",
+      "english": "Failed"
+    },
+    {
+      "source": "应急排班",
+      "english": "Emergency Shift Roster"
+    },
+    {
+      "source": "开发试玩",
+      "english": "Developer Preview"
+    },
+    {
+      "source": "试行规则",
+      "english": "Trial Rules"
+    },
+    {
+      "source": "说明",
+      "english": "Help"
+    },
+    {
+      "source": "职员   /   待命 · 已派",
+      "english": "Crew / Standby · Assigned"
+    },
+    {
+      "source": "中控状态",
+      "english": "Control Status"
+    },
+    {
+      "source": "开门",
+      "english": "Unlock Door"
+    },
+    {
+      "source": "远程重启 B 泵",
+      "english": "Remote Restart Pump B"
+    },
+    {
+      "source": "主角返回中控台",
+      "english": "Return to Control"
+    },
+    {
+      "source": "值班日志",
+      "english": "Shift Log"
+    },
+    {
+      "source": "拖动职员卡到空岗，也可先选人再点岗位。",
+      "english": "Shift crew cards to open posts, or select a person and click a post."
+    },
+    {
+      "source": "仪表室最近清单",
+      "english": "Latest Instrument Room Report"
+    }
+  ],
+  "templates": [
+    {
+      "source": "此处存放{0}。当前没有可提取的索引记录。",
+      "english": "This cabinet holds {0}. There are no indexed files to retrieve yet."
+    },
+    {
+      "source": "可查阅的{0}",
+      "english": "Available {0}"
+    },
+    {
+      "source": "第 {0} / {1} 题",
+      "english": "Question {0} / {1}"
+    },
+    {
+      "source": "事故调查   ·   时间线 {0}/{1}",
+      "english": "Investigation · Timeline {0}/{1}"
+    },
+    {
+      "source": "{0}值得看一眼。",
+      "english": "{0} is worth a look."
+    },
+    {
+      "source": " · 最终状态 {0}",
+      "english": " · Final state {0}"
+    },
+    {
+      "source": "目标请求 {0}\n",
+      "english": "Target Request {0}\n"
+    },
+    {
+      "source": "样本 {0}/{1}  {2}\n\n{3}{4}\n",
+      "english": "Sample {0}/{1}  {2}\n\n{3}{4}\n"
+    },
+    {
+      "source": "通过 {0} 组测试。已按夹层缓存时刻筛选主机日志。",
+      "english": "Passed {0} tests. Mainframe log filtered using the airlock cache time."
+    },
+    {
+      "source": "通过 {0} 组测试及历史记录回放。现在可以读取日志。",
+      "english": "Passed {0} tests and replayed the historical records. The log is ready to read."
+    },
+    {
+      "source": "{0}未通过。当前输出 {1}。检查条件、槽位和顺序。",
+      "english": "{0} failed. Your output: {1}. Check conditions, slots and order."
+    },
+    {
+      "source": "已选词条「{0}」",
+      "english": "Selected term “{0}”"
+    },
+    {
+      "source": "{0} · {1} 回合",
+      "english": "{0} · {1} rounds"
+    },
+    {
+      "source": "第 {0} 回合 · {1}",
+      "english": "Round {0} · {1}"
+    }
+  ]
+}

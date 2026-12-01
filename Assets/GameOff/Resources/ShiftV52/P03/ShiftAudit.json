@@ -1,0 +1,35 @@
+{
+  "reviewHours": 16,
+  "trainingSamples": [
+    {
+      "title": "练习 1 · 常规与临时调班",
+      "rows": [
+        {"id":"A3","employee":"练习员丙","replacement":"练习员丁","hours":21,"training":false,"approved":false},
+        {"id":"A1","employee":"练习员甲","replacement":"练习员乙","hours":16,"training":true,"approved":true},
+        {"id":"A2","employee":"练习员乙","replacement":"练习员丙","hours":8,"training":true,"approved":true}
+      ]
+    },
+    {
+      "title": "练习 2 · 审批待核与双条件",
+      "rows": [
+        {"id":"B2","employee":"练习员戊","replacement":"练习员己","hours":22,"training":true,"approved":false},
+        {"id":"B3","employee":"练习员庚","replacement":"练习员辛","hours":18,"training":false,"approved":true},
+        {"id":"B1","employee":"练习员壬","replacement":"练习员癸","hours":6,"training":true,"approved":false}
+      ]
+    },
+    {
+      "title": "练习 3 · 无须复核",
+      "rows": [
+        {"id":"C2","employee":"练习员子","replacement":"练习员丑","hours":15,"training":true,"approved":true},
+        {"id":"C1","employee":"练习员寅","replacement":"练习员卯","hours":12,"training":false,"approved":false},
+        {"id":"C3","employee":"练习员辰","replacement":"练习员巳","hours":12,"training":false,"approved":true}
+      ]
+    }
+  ],
+  "stationRecord": {
+    "title": "F15 正式排班",
+    "rows": [
+      {"id":"S02","employee":"霍华德","replacement":"艾寇","hours":24,"training":true,"approved":false}
+    ]
+  }
+}

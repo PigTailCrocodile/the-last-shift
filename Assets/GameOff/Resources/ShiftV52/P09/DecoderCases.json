@@ -1,0 +1,12 @@
+{
+  "samples": [
+    {"expected":"SHIFT-F1","fragments":[
+      {"address":6,"text":"F"},{"address":4,"text":"T"},{"address":1,"text":"H"},{"address":0,"text":"S"},
+      {"address":3,"text":"F"},{"address":7,"text":"1"},{"address":5,"text":"-"},{"address":2,"text":"I"}
+    ]},
+    {"expected":"AUDIT-02","fragments":[
+      {"address":5,"text":"-"},{"address":6,"text":"0"},{"address":2,"text":"D"},{"address":7,"text":"2"},
+      {"address":0,"text":"A"},{"address":4,"text":"T"},{"address":1,"text":"U"},{"address":3,"text":"I"}
+    ]}
+  ]
+}

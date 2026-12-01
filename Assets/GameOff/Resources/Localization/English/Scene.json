@@ -1,0 +1,257 @@
+{
+  "text": [
+    {
+      "source": "拖动积木拼装；右键删除；运行前需 帽子入口 + 检测赋值 + 三分支",
+      "english": "Shift blocks into place. Right-click to remove. Use a start block, a sensor assignment and three branches."
+    },
+    {
+      "source": "尚未获取调查资料\n靠近联动控制箱\n按 F 进行调查",
+      "english": "No investigation records yet.\nApproach the interlock panel.\nPress F to investigate."
+    },
+    {
+      "source": "RC-01 控制采集模块",
+      "english": "RC-01 Control Acquisition Module"
+    },
+    {
+      "source": "双门气闸历史审计",
+      "english": "Interlocked Airlock History Audit"
+    },
+    {
+      "source": "外部供电中断",
+      "english": "External Power Lost"
+    },
+    {
+      "source": "F04 · 电网中断",
+      "english": "F04 · Grid Outage"
+    },
+    {
+      "source": "地震导致[[term:GRID|外部电网]]线路断开。",
+      "english": "The earthquake severed the [[term:GRID|external grid]] line."
+    },
+    {
+      "source": "外部电网",
+      "english": "External Grid"
+    },
+    {
+      "source": "能源来源笔记",
+      "english": "Power Source Note"
+    },
+    {
+      "source": "柴油机接替供电",
+      "english": "Diesel Takes Over"
+    },
+    {
+      "source": "F04 · 厂房恢复持续供电",
+      "english": "F04 · Sustained Plant Power Restored"
+    },
+    {
+      "source": "[[term:F04|F04 柴油机房]]的备用机组接替后，厂房获得持续供电。",
+      "english": "The standby generator in the [[term:F04|F04 Diesel Generator Room]] took over and restored sustained power."
+    },
+    {
+      "source": "柴油机房详情",
+      "english": "Diesel Generator Room Details"
+    },
+    {
+      "source": "B 泵输出被禁止",
+      "english": "Pump B Output Disabled"
+    },
+    {
+      "source": "F06 · 远程命令",
+      "english": "F06 · Remote Command"
+    },
+    {
+      "source": "流量曲线在 D0 18:10 下跌后重新稳定。结合操作日志，可确认 [[term:PB|P-B 缓冲剂泵]] 当时由 [[term:REMOTE|远程控制会话]] 停运，A 路仍有输出。",
+      "english": "Flow fell at D0 18:10 and then steadied. The operating log confirms that the [[term:PB|P-B stabilizer pump]] was stopped by a [[term:REMOTE|remote control session]] while Line A continued supplying water."
+    },
+    {
+      "source": "P-B 缓冲剂泵",
+      "english": "P-B Stabilizer Pump"
+    },
+    {
+      "source": "关联泵状态",
+      "english": "Linked Pump Status"
+    },
+    {
+      "source": "远程控制会话",
+      "english": "Remote Control Session"
+    },
+    {
+      "source": "关联审计证据",
+      "english": "Linked Audit Evidence"
+    },
+    {
+      "source": "相位温度异常",
+      "english": "Phase Temperature Anomaly"
+    },
+    {
+      "source": "检修日志记录了相位系统的[[term:TEMP|首次温度异常]]。",
+      "english": "The service log recorded the phase system's [[term:TEMP|first temperature anomaly]]."
+    },
+    {
+      "source": "关联相位主机检修日志",
+      "english": "Linked Phase Mainframe Service Log"
+    },
+    {
+      "source": "北侧走廊会面",
+      "english": "Meeting in the North Corridor"
+    },
+    {
+      "source": "J0 · 历史观察",
+      "english": "J0 · Historical Observation"
+    },
+    {
+      "source": "[[term:HOWARD|霍华德]]告诉[[term:VICTOR|维克托]]，他来 F16 检查温度异常。",
+      "english": "[[term:HOWARD|Howard]] told [[term:VICTOR|Viktor]] that he came to F16 to check the temperature anomaly."
+    },
+    {
+      "source": "人物档案",
+      "english": "Personnel File"
+    },
+    {
+      "source": "柴油供电失效",
+      "english": "Diesel Supply Fails"
+    },
+    {
+      "source": "F04 / F06 · 延迟故障",
+      "english": "F04 / F06 · Delayed Failure"
+    },
+    {
+      "source": "[[term:DIESEL|柴油机]]发生延迟故障，厂房持续供电中断。当时未录得新的地震事件。",
+      "english": "The [[term:DIESEL|diesel generator]] suffered a delayed failure and sustained plant power was lost. No new earthquake was recorded."
+    },
+    {
+      "source": "柴油机状态档案",
+      "english": "Diesel Status Record"
+    },
+    {
+      "source": "气闸内门认证受阻",
+      "english": "Inner Airlock Access Denied"
+    },
+    {
+      "source": "F16 · 气闸记录",
+      "english": "F16 · Airlock Record"
+    },
+    {
+      "source": "[[term:AIRLOCK|气闸内门]]指纹验证拒绝。双门互锁，记录没有显示霍华德通过内门。",
+      "english": "The [[term:AIRLOCK|inner airlock door]] rejected the fingerprint scan. The doors interlock. No record shows Howard passing the inner door."
+    },
+    {
+      "source": "气闸内门",
+      "english": "Inner Airlock Door"
+    },
+    {
+      "source": "定位门禁记录",
+      "english": "Locate Access Record"
+    },
+    {
+      "source": "F16 第二次异常",
+      "english": "F16 Second Anomaly"
+    },
+    {
+      "source": "C05 的[[term:PHASE|相位主机]]镜像记录了一次新的严重异常。日志没有记录操作人。",
+      "english": "The C05 [[term:PHASE|phase mainframe]] mirror recorded another severe anomaly. The operator was not logged."
+    },
+    {
+      "source": "设备记录",
+      "english": "Equipment Record"
+    },
+    {
+      "source": "艾寇最终批准",
+      "english": "Eko's Final Approval"
+    },
+    {
+      "source": "F01 · 人工审批",
+      "english": "F01 · Manual Approval"
+    },
+    {
+      "source": "操作员 [[term:AIKO|艾寇]]（EKO）｜请求类型 最终应急注入｜结果 [[term:REQUEST|已批准，人工签名有效]]。",
+      "english": "Operator: [[term:AIKO|Eko]] (EKO) | Request: Final emergency injection | Result: [[term:REQUEST|Approved with a valid manual signature]]."
+    },
+    {
+      "source": "相关审计",
+      "english": "Linked Audit Record"
+    },
+    {
+      "source": "线缆本体完整，连接器已脱离插座。将预制插头重新对位并锁定。",
+      "english": "The cable is intact. The connector has come out of its socket. Realign the plug and lock it in place."
+    },
+    {
+      "source": "F06 总配电箱",
+      "english": "F06 Main Distribution Panel"
+    },
+    {
+      "source": "线缆外皮及内部导线均已破损，需更换匹配的完整预制线束。",
+      "english": "Both the insulation and conductors are damaged. Replace the entire harness with a matching assembly."
+    },
+    {
+      "source": "外部线束可能完好，但接线匣内部连接桥断开，需替换标准模块。",
+      "english": "The outside harness may be intact. The terminal bridge inside the box is broken. Swap in a standard replacement module."
+    },
+    {
+      "source": "入口安全点",
+      "english": "Entry Safe Point"
+    },
+    {
+      "source": "值班与医护区",
+      "english": "Duty & Medical Wing"
+    },
+    {
+      "source": "调度档案区",
+      "english": "Dispatch Archive"
+    },
+    {
+      "source": "中央控制室",
+      "english": "Central Control Room"
+    },
+    {
+      "source": "仪表区",
+      "english": "Instrument Area"
+    },
+    {
+      "source": "应急柴油机房",
+      "english": "Emergency Diesel Generator Room"
+    },
+    {
+      "source": "支路隔离间",
+      "english": "Branch Isolation Room"
+    },
+    {
+      "source": "注水设备间",
+      "english": "Injection Room"
+    },
+    {
+      "source": "入口联络通道",
+      "english": "Entry Connection"
+    },
+    {
+      "source": "值班至 Z-A 通道",
+      "english": "Duty Wing to Z-A"
+    },
+    {
+      "source": "Z-A 至中控通道",
+      "english": "Z-A to Control"
+    },
+    {
+      "source": "中控至 Z-B 通道",
+      "english": "Control to Z-B"
+    },
+    {
+      "source": "隔离至注水通道",
+      "english": "Isolation to Injection"
+    },
+    {
+      "source": "检修主走廊",
+      "english": "Main Service Corridor"
+    },
+    {
+      "source": "备用绕行通道",
+      "english": "Backup Bypass"
+    },
+    {
+      "source": "泵房返回短廊",
+      "english": "Pump Room Return Corridor"
+    }
+  ],
+  "templates": []
+}

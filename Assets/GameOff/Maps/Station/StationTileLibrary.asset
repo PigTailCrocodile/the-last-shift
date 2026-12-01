@@ -1,0 +1,375 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b9d808ae6122e443a875264d2dabd80, type: 3}
+  m_Name: StationTileLibrary
+  m_EditorClassIdentifier: 
+  styles:
+  - key: Floor_Clean
+    source: {fileID: 21300000, guid: 46bb0eabe42b95d408bd65cc88aa517a, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 8302290dac0bd4d4e87c8fa78f6a9fd7, type: 2}
+  - key: Floor_Metal
+    source: {fileID: 21300000, guid: 6bdc8cfd3e2268a4790785b1537beeb7, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 981148cb0bb66ea4884cca87f3465b82, type: 2}
+  - key: Floor_Damaged
+    source: {fileID: 21300000, guid: 1ea6e9dc99ea43a5b7640a54fdd0bd8f, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: b6262d571b0fdfd47b677dc58c8cd875, type: 2}
+  - key: Wall_Concrete
+    source: {fileID: 21300000, guid: 46bb0eabe42b95d408bd65cc88aa517a, type: 3}
+    tint: {r: 0.34, g: 0.4, b: 0.46, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 8f9d3081d652ef844afbb09caefe8be7, type: 2}
+  - key: Wall_Metal
+    source: {fileID: 21300000, guid: 6bdc8cfd3e2268a4790785b1537beeb7, type: 3}
+    tint: {r: 0.43, g: 0.49, b: 0.55, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: e16fad699faed4943826de69682d4cba, type: 2}
+  - key: Wall_Damaged
+    source: {fileID: 21300000, guid: 1ea6e9dc99ea43a5b7640a54fdd0bd8f, type: 3}
+    tint: {r: 0.55, g: 0.63, b: 0.68, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 3363559103c43034a8d424f07345b4f5, type: 2}
+  - key: Floor_F06_Post_r03c01
+    source: {fileID: 21300000, guid: 1cbe4f8bb9574264b98000256dfcb5c0, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 2b2beb6300cc0a44bbd7d03225cfaac6, type: 2}
+  - key: Floor_F06_Post_r03c14
+    source: {fileID: 21300000, guid: 2a47e5fd1d5f2b04796dacd81e08feb8, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: d0be41e24def2ff499b808899c7a08aa, type: 2}
+  - key: Floor_F06_Post_r04c03
+    source: {fileID: 21300000, guid: 8fcd1e576d5759d4bb3991807c17e9a9, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 52513caa038e8814f8a3ed166a04b0ee, type: 2}
+  - key: Floor_F06_Post_r04c04
+    source: {fileID: 21300000, guid: bbee249860741e2439bed3bbb58cebb1, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 6b7ee594be1c22e4abe9cbf4d44c086b, type: 2}
+  - key: Floor_F06_Post_r04c05
+    source: {fileID: 21300000, guid: 35cac02e7b279e84aad8f7af4d6d3572, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 14c1eb082b213e14da8b29469b32a642, type: 2}
+  - key: Floor_F06_Post_r04c06
+    source: {fileID: 21300000, guid: f88977802d5e58049bdc56b3d013c61f, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: b617f1256d9572649b2683be79d247a0, type: 2}
+  - key: Floor_F06_Post_r05c02
+    source: {fileID: 21300000, guid: e669c65968e099045875ec08e00ffd16, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 40103be54ba835b489a0cc011ab5b770, type: 2}
+  - key: Floor_F06_Post_r05c09
+    source: {fileID: 21300000, guid: bc9265b956f97324cbb3659ed09f36d7, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 885e00439d7c5bb4b926ce1e0ec3f08a, type: 2}
+  - key: Floor_F06_Post_r05c13
+    source: {fileID: 21300000, guid: b03dfc526f983ae42bd61456ff1bedc4, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 3f7ac7677f558e643a53527c61caa2c8, type: 2}
+  - key: Floor_F06_Post_r05c16
+    source: {fileID: 21300000, guid: 07e9821204c0af648a9f9c7d43ccfd0c, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 1f7d690a954d3af458b0ab8ba03acdeb, type: 2}
+  - key: Floor_F06_Post_r05c17
+    source: {fileID: 21300000, guid: 291d99bc5cd190a4d854baea3c4f89f3, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: d0f4040caae4279439cd2ed72363808f, type: 2}
+  - key: Floor_F06_Post_r06c04
+    source: {fileID: 21300000, guid: c81b9253ad057524285cbe841f28f345, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 4d417e82861dba4458011303f91c9f63, type: 2}
+  - key: Floor_F06_Post_r06c05
+    source: {fileID: 21300000, guid: f4382a639eca94d48b887920f675dac8, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: d2b836cb08f7489408dc49ba2b7a8752, type: 2}
+  - key: Floor_F06_Post_r06c06
+    source: {fileID: 21300000, guid: b77f37853b924ce4dbf81b310178066d, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 23849942e7c9eaa4ca41533657a6b51d, type: 2}
+  - key: Floor_F06_Post_r06c12
+    source: {fileID: 21300000, guid: 6629dc3caa28c674cb650b7048bd36a2, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 8b4fa3327ac0721468930d2b5a971b86, type: 2}
+  - key: Floor_F06_Post_r06c16
+    source: {fileID: 21300000, guid: ff1e0e9e0ca1d434f9ea48e81ee484ae, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 00eacdaca9d468c4994bee7b3f66d716, type: 2}
+  - key: Floor_F06_Post_r06c17
+    source: {fileID: 21300000, guid: 7499389bdd797334f8fa95066077a8e2, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 503a385382418f24fb06184c7d1b8b3d, type: 2}
+  - key: Floor_F06_Post_r07c01
+    source: {fileID: 21300000, guid: fd0d9a6f5fa9aa94ea8d4f7496aecb5f, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 1e69a3c639e572e4e85b0736a9434beb, type: 2}
+  - key: Floor_F06_Post_r07c03
+    source: {fileID: 21300000, guid: e404f48f584b19545841074b241a9d83, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: d4fe8d723ae474042accc8314870d0f4, type: 2}
+  - key: Floor_F06_Post_r07c04
+    source: {fileID: 21300000, guid: c3e8b6a5df83c3648aa28c94105529ab, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: a4e48434dbba3494eba2606a27930065, type: 2}
+  - key: Floor_F06_Post_r07c05
+    source: {fileID: 21300000, guid: 0463dc9a4dd2eb04fa4f39e6d600c990, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: bcde1f2e9133a854ab2aa046e36a34ae, type: 2}
+  - key: Floor_F06_Post_r07c07
+    source: {fileID: 21300000, guid: e4f25bad523f5fe43a4aac35a992538e, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 3137ad857451b0544b541e0c55e681db, type: 2}
+  - key: Floor_F06_Post_r07c11
+    source: {fileID: 21300000, guid: 33738fb5d46d35b4ab4ebd6731ed0447, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: fb0fe450707b3ea4d93cd897e1dbe66c, type: 2}
+  - key: Floor_F06_Post_r07c18
+    source: {fileID: 21300000, guid: 3523d7ce5dd5f524694a8be26961871d, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 51323dc7ef761f94398c5c6349ea0ec9, type: 2}
+  - key: Floor_F06_Post_r08c01
+    source: {fileID: 21300000, guid: e13538fabfd677141a0ef92848e0f8bd, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 94ce3e77f7661ee4a98f5f5a9f612a74, type: 2}
+  - key: Floor_F06_Post_r08c03
+    source: {fileID: 21300000, guid: 448a7098c80615c42ae7364e59569866, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 1b3b02fe517d4964eb7d30db988e612d, type: 2}
+  - key: Floor_F06_Post_r08c04
+    source: {fileID: 21300000, guid: 84c1b21ded7001142afb881fda869381, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: a5d288cdfede6654b966a2c07369d8be, type: 2}
+  - key: Floor_F06_Post_r08c05
+    source: {fileID: 21300000, guid: 924dc2caadea2fe42ac37855b01f4deb, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: f923099649be45b4ba173ecbf4a80659, type: 2}
+  - key: Floor_F06_Post_r08c06
+    source: {fileID: 21300000, guid: 24c0e79cdcb20ab46854e128384fe6cd, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 2af85f236a309174d9423f8d81e56161, type: 2}
+  - key: Floor_F06_Post_r08c07
+    source: {fileID: 21300000, guid: ab1fe8b2caac448419bffb2ec975b35b, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: a7fa619ff9173bc4e83007cbe63ad1c4, type: 2}
+  - key: Floor_F06_Post_r08c08
+    source: {fileID: 21300000, guid: 5837b8bf46dd5ab49b40263cca9a7a03, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: d0dc85191938c0c46a3905e3e1825267, type: 2}
+  - key: Floor_F06_Post_r08c09
+    source: {fileID: 21300000, guid: 12e99adb565eeb34c84d67780b40faed, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: fc417ca7fcab9fd47ab24d4414441001, type: 2}
+  - key: Floor_F06_Post_r08c10
+    source: {fileID: 21300000, guid: 580d4cbb2b66aec40a6fd62f2c4295e8, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: cea9e0cb38960924f8dfe7b7bb602bd5, type: 2}
+  - key: Floor_F06_Post_r09c01
+    source: {fileID: 21300000, guid: 6c2d88f348c1c9f4b95f1217a2cb0546, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 5a3afd8de2bc67e4883a20d306b1ea34, type: 2}
+  - key: Floor_F06_Post_r09c02
+    source: {fileID: 21300000, guid: 0d38002d4fcc2594c86c724ff571d0ba, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: b2df44daae411b445a85bdcf8a59022d, type: 2}
+  - key: Floor_F06_Post_r09c03
+    source: {fileID: 21300000, guid: a59156df4d36fef41bacfabd07d86a0a, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: bdb465a86ffc8e74e9707bae7c44069c, type: 2}
+  - key: Floor_F06_Post_r09c04
+    source: {fileID: 21300000, guid: b2a1974dbaee69f44b1d993f5247122c, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 096dec72e0687fb46889a48ebd7f3a98, type: 2}
+  - key: Floor_F06_Post_r09c06
+    source: {fileID: 21300000, guid: 88ca57842f879ec47a4fcf7fc3706e40, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 6e7ef5d39f2506844a334b37279d689e, type: 2}
+  - key: Floor_F06_Post_r09c10
+    source: {fileID: 21300000, guid: 857863315de73f049918f1efb424ec53, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 58b6f59b7d674cb47aaafa5f97267e34, type: 2}
+  - key: Floor_F06_Post_r09c17
+    source: {fileID: 21300000, guid: be97cf47c560cca49a0247ac49904cf5, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: e4ec61295649aed428cdfe87d7c591d4, type: 2}
+  - key: Floor_F06_Post_r10c01
+    source: {fileID: 21300000, guid: 9e4003f86434005449080834c128e814, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 859136c25018cbb4aa7066e98523e868, type: 2}
+  - key: Floor_F06_Post_r10c02
+    source: {fileID: 21300000, guid: 47fb118da040b9d47a093118dd12eb74, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 92f8d6b100392ef48b7728f6f3b59853, type: 2}
+  - key: Floor_F06_Post_r10c03
+    source: {fileID: 21300000, guid: 22bb386949b79c74a923e723308a9aee, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 2a581744619bcbf4e97d1d0f108b897a, type: 2}
+  - key: Floor_F06_Post_r10c11
+    source: {fileID: 21300000, guid: 10bf8f9117fd1de49ae794ced91e7754, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 301ad491d392cf848b62bac73197235e, type: 2}
+  - key: Floor_F06_Post_r10c13
+    source: {fileID: 21300000, guid: ab2a35c7cde104f41890de0e9f27136f, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 60557fc1930aed644867ed2fee899c73, type: 2}
+  - key: Floor_F06_Post_r10c16
+    source: {fileID: 21300000, guid: daaf85c6946a33a4a8f81fb7ba728b0d, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 15cac35041096a04cb541c6bdac39bd5, type: 2}
+  - key: Floor_F06_Post_r11c02
+    source: {fileID: 21300000, guid: ade2535f3eba8374181b888753ec5a03, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 566fb697ff0cc2d47b9daef24253ccbd, type: 2}
+  - key: Floor_F06_Post_r11c04
+    source: {fileID: 21300000, guid: 5e98603fa48abf84d8a9f2e0eb96b4ec, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 22a048e52a614c341b508e4673eb4fee, type: 2}
+  - key: Floor_F06_Post_r11c05
+    source: {fileID: 21300000, guid: bc8321402d0776c4ab7d66fd4295ba52, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: d3218af16b84e904590e86790ebf1b98, type: 2}
+  - key: Floor_F06_Post_r11c09
+    source: {fileID: 21300000, guid: a2345996413318b428786a3d2af7c226, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 235d742a2ec454c41825e1a022a06ef5, type: 2}
+  - key: Floor_F06_Post_r11c12
+    source: {fileID: 21300000, guid: 11dc899f0b46c774ba61809f881ce359, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 6d78ead656c712d488ec987dcc8ac429, type: 2}
+  - key: Floor_F06_Post_r11c13
+    source: {fileID: 21300000, guid: 680310205d6f7aa4dacb5bdafbb7c1eb, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: fb9c08850caedd24a84f437dfd85e300, type: 2}
+  - key: Floor_F06_Post_r12c01
+    source: {fileID: 21300000, guid: 16487c5b1c0a9bc42906613bdacaf846, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: f7a8fb7313ddd754fa003569259f6a34, type: 2}
+  - key: Floor_F06_Post_r12c08
+    source: {fileID: 21300000, guid: be976c4e6ee4a7b42895bebf3566dc53, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 2a63b76231f983e46b2764f6a1792756, type: 2}
+  - key: Floor_F06_Post_r12c12
+    source: {fileID: 21300000, guid: 3ecc51ffff5f7ac459fc54b20dcdb999, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 86bc9e84348e15a4b988a4b08e7590ff, type: 2}
+  - key: Floor_F06_Post_Base
+    source: {fileID: 21300000, guid: 41ca82acfad232d4f85035ab1cfa3659, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 75ab03ce87e1eb14e87633037d3dd41b, type: 2}
+  - key: Wall_F06_Post_C01
+    source: {fileID: 21300000, guid: ee3a5797f6861b54e81edffa6a5512ce, type: 3}
+    tint: {r: 0.82, g: 0.9, b: 0.95, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 360dfed5a468e9a4fb7746be496b3ab0, type: 2}
+  - key: Wall_F06_Post_C02
+    source: {fileID: 21300000, guid: 1c001c3e79863bf4c99a8fbaca5bfb5f, type: 3}
+    tint: {r: 0.82, g: 0.9, b: 0.95, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 0c100990b93ebbd46a8aa59f5c3b67fd, type: 2}
+  - key: Wall_F06_Post_C03
+    source: {fileID: 21300000, guid: 0efdba0c6afc0a546bc79609f9da251b, type: 3}
+    tint: {r: 0.82, g: 0.9, b: 0.95, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 9c94ba610740aca4b8decc578ee0a9c9, type: 2}
+  - key: Wall_F06_Post_C04
+    source: {fileID: 21300000, guid: 176e05a396b1c714dbc6717abfd96268, type: 3}
+    tint: {r: 0.82, g: 0.9, b: 0.95, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: c8c8e8966734f404ba39a6a6d36b617d, type: 2}
+  - key: Wall_F06_Post_C05
+    source: {fileID: 21300000, guid: d32af9a08beb38d438af4ef3bdaa1329, type: 3}
+    tint: {r: 0.82, g: 0.9, b: 0.95, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 70c0373195eec6b4c994302f993edfa5, type: 2}
+  - key: Wall_F06_Post_C06
+    source: {fileID: 21300000, guid: f8bb6bc2119d87d4ab14ca9af25a400a, type: 3}
+    tint: {r: 0.82, g: 0.9, b: 0.95, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 4c595a133e018e04680463067349f272, type: 2}
+  - key: Wall_F06_Post_C07
+    source: {fileID: 21300000, guid: f20c1e5543b146e45bc01d6f2c2914b8, type: 3}
+    tint: {r: 0.82, g: 0.9, b: 0.95, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 7ae583d66fe23a64093cb689377c1bcc, type: 2}
+  - key: Wall_F06_Post_C08
+    source: {fileID: 21300000, guid: 6cd44bad4d8276744a8b85dd08c2e2a3, type: 3}
+    tint: {r: 0.82, g: 0.9, b: 0.95, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 9049193d325cfea48bad998a60674b5f, type: 2}
+  - key: Wall_F06_Post_C09
+    source: {fileID: 21300000, guid: 368437d299c1c334bb7e345d7ed88378, type: 3}
+    tint: {r: 0.82, g: 0.9, b: 0.95, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 0650726645ee4324f8d29d3eeb98bbd4, type: 2}
+  - key: Wall_F06_Post_Plain
+    source: {fileID: 21300000, guid: aab9962b00667c54cbb248e9d74b255d, type: 3}
+    tint: {r: 0.82, g: 0.9, b: 0.95, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 0fb38092dda364548b6f1ef53f8de36a, type: 2}

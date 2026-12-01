@@ -1,0 +1,713 @@
+{
+  "text": [
+    {
+      "source": "审计记录分类",
+      "english": "Sort Audit Records"
+    },
+    {
+      "source": "记录目标请求的远程提交和人工批准。第三行可留空，或将「目标请求 · 取消」接到「忽略取消」。",
+      "english": "Record the target request's remote submission and manual approval. Leave row three empty or connect Target Request · Canceled to Ignore Cancellation."
+    },
+    {
+      "source": "请求编号",
+      "english": "Request ID"
+    },
+    {
+      "source": "事件类型",
+      "english": "Event Type"
+    },
+    {
+      "source": "目标请求 · 远程提交",
+      "english": "Target Request · Remote Submission"
+    },
+    {
+      "source": "目标请求 · 人工批准",
+      "english": "Target Request · Manual Approval"
+    },
+    {
+      "source": "任意请求 · 提交",
+      "english": "Any Request · Submission"
+    },
+    {
+      "source": "目标请求 · 取消",
+      "english": "Target Request · Canceled"
+    },
+    {
+      "source": "记录远程会话",
+      "english": "Log Remote Session"
+    },
+    {
+      "source": "远程会话",
+      "english": "Remote Session"
+    },
+    {
+      "source": "记录人工签名",
+      "english": "Log Manual Signature"
+    },
+    {
+      "source": "人工签名",
+      "english": "Manual Signature"
+    },
+    {
+      "source": "忽略取消",
+      "english": "Ignore Cancellation"
+    },
+    {
+      "source": "同一请求",
+      "english": "Same Request"
+    },
+    {
+      "source": "远程会话:1",
+      "english": "Remote Session:1"
+    },
+    {
+      "source": "人工签名:2",
+      "english": "Manual Signature:2"
+    },
+    {
+      "source": "混合请求",
+      "english": "Mixed Requests"
+    },
+    {
+      "source": "只有提交",
+      "english": "Submission Only"
+    },
+    {
+      "source": "远程会话:4",
+      "english": "Remote Session:4"
+    },
+    {
+      "source": "取消混入",
+      "english": "With a Cancellation"
+    },
+    {
+      "source": "顺序打乱",
+      "english": "Shuffled Order"
+    },
+    {
+      "source": "远程会话:6",
+      "english": "Remote Session:6"
+    },
+    {
+      "source": "人工签名:8",
+      "english": "Manual Signature:8"
+    },
+    {
+      "source": "缺失请求或事件",
+      "english": "Request or Event Missing"
+    },
+    {
+      "source": "同一记录的重复副本",
+      "english": "Duplicate Copies"
+    },
+    {
+      "source": "原始请求回放",
+      "english": "Replay Original Request"
+    },
+    {
+      "source": "远程会话记录",
+      "english": "Remote Session Record"
+    },
+    {
+      "source": "人工签名记录",
+      "english": "Manual Signature Record"
+    },
+    {
+      "source": "远程会话:远程会话记录",
+      "english": "Remote Session:Remote Session Record"
+    },
+    {
+      "source": "人工签名:人工签名记录",
+      "english": "Manual Signature:Manual Signature Record"
+    },
+    {
+      "source": "机组黑匣子 · 异常恢复",
+      "english": "Generator Black Box · Restore Anomalies"
+    },
+    {
+      "source": "区分正常供电、机组内部异常和停供。保留异常仍在供电的记录，读数缺失时不要猜测。",
+      "english": "Distinguish normal power, internal faults and outages. Keep warnings even when power was still on. Leave missing readings unclassified."
+    },
+    {
+      "source": "外电",
+      "english": "Grid"
+    },
+    {
+      "source": "柴油机",
+      "english": "Diesel Generator"
+    },
+    {
+      "source": "内部自检",
+      "english": "Internal Self-test"
+    },
+    {
+      "source": "外电正常",
+      "english": "Grid OK"
+    },
+    {
+      "source": "外电停供且柴油运行",
+      "english": "Grid Down and Diesel Running"
+    },
+    {
+      "source": "外电及柴油都停供",
+      "english": "Grid and Diesel Both Down"
+    },
+    {
+      "source": "外电停供",
+      "english": "Grid Down"
+    },
+    {
+      "source": "柴油运行且自检异常",
+      "english": "Diesel Running and Self-test Failed"
+    },
+    {
+      "source": "记录外部供电",
+      "english": "Log Grid Power"
+    },
+    {
+      "source": "外部供电",
+      "english": "Grid Power"
+    },
+    {
+      "source": "记录柴油供电",
+      "english": "Log Diesel Power"
+    },
+    {
+      "source": "柴油供电",
+      "english": "Diesel Power"
+    },
+    {
+      "source": "保存供电中断",
+      "english": "Save the Outage"
+    },
+    {
+      "source": "持续供电中断",
+      "english": "Sustained Outage"
+    },
+    {
+      "source": "保存内部故障记录",
+      "english": "Save Internal Fault"
+    },
+    {
+      "source": "外部供电:1",
+      "english": "Grid Power:1"
+    },
+    {
+      "source": "停电后接替",
+      "english": "Takeover after the Outage"
+    },
+    {
+      "source": "柴油供电:1",
+      "english": "Diesel Power:1"
+    },
+    {
+      "source": "柴油延迟失效",
+      "english": "Delayed Diesel Failure"
+    },
+    {
+      "source": "持续供电中断:2",
+      "english": "Sustained Outage:2"
+    },
+    {
+      "source": "未知状态",
+      "english": "Unknown State"
+    },
+    {
+      "source": "乱序并有恢复",
+      "english": "Shuffled with Recovery"
+    },
+    {
+      "source": "外部供电:3",
+      "english": "Grid Power:3"
+    },
+    {
+      "source": "异常时仍在供电",
+      "english": "Power Continued During Anomaly"
+    },
+    {
+      "source": "内部异常:1",
+      "english": "Internal Anomaly:1"
+    },
+    {
+      "source": "机组故障缓存",
+      "english": "Generator Fault Cache"
+    },
+    {
+      "source": "自检异常",
+      "english": "Self-test Anomaly"
+    },
+    {
+      "source": "停供",
+      "english": "Power Lost"
+    },
+    {
+      "source": "内部异常:自检异常",
+      "english": "Internal Anomaly:Self-test Anomaly"
+    },
+    {
+      "source": "持续供电中断:停供",
+      "english": "Sustained Outage:Power Lost"
+    },
+    {
+      "source": "双门气闸 · 路径复盘",
+      "english": "Interlocked Airlock · Trace Access"
+    },
+    {
+      "source": "用门禁记录还原人员位置。可在测试样本中查看多种通行情况。",
+      "english": "Use access records to reconstruct where each person went. Run the samples to try different paths."
+    },
+    {
+      "source": "门禁事件",
+      "english": "Access Event"
+    },
+    {
+      "source": "外门后内门通过",
+      "english": "Outer Door, Then Inner Door Passed"
+    },
+    {
+      "source": "外门后内门拒绝",
+      "english": "Outer Door, Then Inner Door Denied"
+    },
+    {
+      "source": "确认退回外门外",
+      "english": "Return Outside Confirmed"
+    },
+    {
+      "source": "已确认夹层且求援",
+      "english": "In Vestibule and Calling for Help"
+    },
+    {
+      "source": "等待内门证据",
+      "english": "Wait for Inner Door Evidence"
+    },
+    {
+      "source": "标记主机区",
+      "english": "Mark Mainframe Area"
+    },
+    {
+      "source": "标记气闸夹层",
+      "english": "Mark Airlock Vestibule"
+    },
+    {
+      "source": "标记外门外",
+      "english": "Mark Outside the Airlock"
+    },
+    {
+      "source": "记录夹层求援",
+      "english": "Log Vestibule Distress Call"
+    },
+    {
+      "source": "夹层求援",
+      "english": "Vestibule Distress Call"
+    },
+    {
+      "source": "双门通过",
+      "english": "Both Doors Passed"
+    },
+    {
+      "source": "仅外门通过，内门拒绝",
+      "english": "Outer Door Passed, Inner Door Denied"
+    },
+    {
+      "source": "退回外门",
+      "english": "Returned Outside"
+    },
+    {
+      "source": "内门记录缺失",
+      "english": "Inner Door Entry Missing"
+    },
+    {
+      "source": "乱序与求援",
+      "english": "Shuffled with Distress Call"
+    },
+    {
+      "source": "夹层求援:3",
+      "english": "Vestibule Distress Call:3"
+    },
+    {
+      "source": "无前置虹膜记录",
+      "english": "No Prior Iris Record"
+    },
+    {
+      "source": "霍华德门禁回放",
+      "english": "Replay Howard's Airlock Access"
+    },
+    {
+      "source": "外门虹膜",
+      "english": "Outer Door Iris Scan"
+    },
+    {
+      "source": "内门指纹",
+      "english": "Inner Door Fingerprint"
+    },
+    {
+      "source": "夹层缓存",
+      "english": "Vestibule Cache"
+    },
+    {
+      "source": "夹层求援:夹层缓存",
+      "english": "Vestibule Distress Call:Vestibule Cache"
+    },
+    {
+      "source": "C05 主机镜像 · 时刻筛选",
+      "english": "C05 Mainframe Mirror · Filter by Time"
+    },
+    {
+      "source": "区分设备与故障类型，筛出参考时刻之后的主机严重异常。没有夹层缓存时，从档案起点读取。",
+      "english": "Separate devices and fault types. Find the severe mainframe anomaly after the reference time. If there's no airlock cache, start at the beginning of the archive."
+    },
+    {
+      "source": "设备",
+      "english": "Device"
+    },
+    {
+      "source": "事件",
+      "english": "Event"
+    },
+    {
+      "source": "事件时刻",
+      "english": "Event Time"
+    },
+    {
+      "source": "参考时刻",
+      "english": "Reference Time"
+    },
+    {
+      "source": "TR-01 物理损坏",
+      "english": "TR-01 Physical Damage"
+    },
+    {
+      "source": "P-G 首次异常",
+      "english": "First P-G Anomaly"
+    },
+    {
+      "source": "主机严重异常且晚于参考时刻",
+      "english": "Severe Mainframe Anomaly After Reference"
+    },
+    {
+      "source": "任意严重信号",
+      "english": "Any Severe Signal"
+    },
+    {
+      "source": "记录调频器损坏",
+      "english": "Log Regulator Damage"
+    },
+    {
+      "source": "记录首次主机异常",
+      "english": "Log First Mainframe Anomaly"
+    },
+    {
+      "source": "首次主机异常",
+      "english": "First Mainframe Anomaly"
+    },
+    {
+      "source": "记录第二次主机异常",
+      "english": "Log Second Mainframe Anomaly"
+    },
+    {
+      "source": "正常波动",
+      "english": "Normal Fluctuation"
+    },
+    {
+      "source": "仅调频器受损",
+      "english": "Regulator Damage Only"
+    },
+    {
+      "source": "调频器损坏:1",
+      "english": "Regulator Damage:1"
+    },
+    {
+      "source": "初次与严重异常",
+      "english": "First and Severe Anomalies"
+    },
+    {
+      "source": "首次主机异常:1",
+      "english": "First Mainframe Anomaly:1"
+    },
+    {
+      "source": "第二次主机异常:2",
+      "english": "Second Mainframe Anomaly:2"
+    },
+    {
+      "source": "来源缺失",
+      "english": "Missing Source"
+    },
+    {
+      "source": "乱序及设备串线",
+      "english": "Shuffled Records and Mixed Devices"
+    },
+    {
+      "source": "第二次主机异常:3",
+      "english": "Second Mainframe Anomaly:3"
+    },
+    {
+      "source": "使用缓存时刻筛选",
+      "english": "Filter by Cached Time"
+    },
+    {
+      "source": "两轮异常总回放",
+      "english": "Replay Both Anomalies"
+    },
+    {
+      "source": "调频器事故",
+      "english": "Regulator Incident"
+    },
+    {
+      "source": "首次相位异常",
+      "english": "First Phase Anomaly"
+    },
+    {
+      "source": "第二次相位异常",
+      "english": "Second Phase Anomaly"
+    },
+    {
+      "source": "首次主机异常:首次相位异常",
+      "english": "First Mainframe Anomaly:First Phase Anomaly"
+    },
+    {
+      "source": "调频器损坏:调频器事故",
+      "english": "Regulator Damage:Regulator Incident"
+    },
+    {
+      "source": "第二次主机异常:第二次相位异常",
+      "english": "Second Mainframe Anomaly:Second Phase Anomaly"
+    },
+    {
+      "source": "按夹层时刻筛选主机镜像",
+      "english": "Filter the Mainframe Mirror by Vestibule Time"
+    },
+    {
+      "source": "当点击检测",
+      "english": "When Scan Clicked"
+    },
+    {
+      "source": "检测程序的入口。把读取和判断积木接在下方。",
+      "english": "Start your scan here. Shift the read and compare blocks into place below."
+    },
+    {
+      "source": "读取当前采样",
+      "english": "Read Selected Sample"
+    },
+    {
+      "source": "直接读取右栏选中采样的数值、警戒阈值和采样时刻。",
+      "english": "Read the value, alert threshold and time of the sample selected on the right."
+    },
+    {
+      "source": "如果条件成立",
+      "english": "If Condition Met"
+    },
+    {
+      "source": "把比较积木接入判断槽，成立时执行其中的操作。",
+      "english": "Shift a comparison into the condition slot. Run the blocks inside if it is true."
+    },
+    {
+      "source": "左侧 ≥ 右侧",
+      "english": "Left ≥ Right"
+    },
+    {
+      "source": "两端接入采样值和阈值。采样值等于阈值时也成立。",
+      "english": "Use the sample value and threshold. The comparison is true when they're equal."
+    },
+    {
+      "source": "当前采样值",
+      "english": "Current Sample Value"
+    },
+    {
+      "source": "返回本次采样的数值。",
+      "english": "Return the value of the current sample."
+    },
+    {
+      "source": "当前警戒阈值",
+      "english": "Current Alert Threshold"
+    },
+    {
+      "source": "返回这一条采样的警戒阈值。不同采样的阈值可能不同。",
+      "english": "Return this sample's alert threshold. Different samples can have different thresholds."
+    },
+    {
+      "source": "记录异常时间",
+      "english": "Log Anomaly Time"
+    },
+    {
+      "source": "当本条采样触及警戒阈值时，记录它的时刻。",
+      "english": "Save the time when the sample reaches its alert threshold."
+    },
+    {
+      "source": "将序号设为 1",
+      "english": "Set Index to 1"
+    },
+    {
+      "source": "循环之前从第一条采样开始。",
+      "english": "Start at the first sample before looping."
+    },
+    {
+      "source": "当序号 ≤ 采样总数，重复",
+      "english": "Repeat While Index ≤ Sample Count"
+    },
+    {
+      "source": "将序号接入循环，用循环体检查列表里的每一项。",
+      "english": "Insert an index. The loop body checks each item in the list."
+    },
+    {
+      "source": "读取列表第 N 项",
+      "english": "Read Item N"
+    },
+    {
+      "source": "按序号定位并读取一条采样，同时加载数值、警戒阈值和采样时刻。",
+      "english": "Read a sample by index and load its value, alert threshold and time."
+    },
+    {
+      "source": "序号增加 1",
+      "english": "Increase Index by 1"
+    },
+    {
+      "source": "本次检测结束后移到下一条采样。",
+      "english": "Shift to the next sample after this check."
+    },
+    {
+      "source": "序号",
+      "english": "Index"
+    },
+    {
+      "source": "返回当前采样的列表位置。",
+      "english": "Return the current sample's position in the list."
+    },
+    {
+      "source": "当点击核对",
+      "english": "When Check Clicked"
+    },
+    {
+      "source": "把这块接在最上面。点击运行，系统从这里开始读下方程序。",
+      "english": "Put this block first. When you Run, the system starts here and reads the script below."
+    },
+    {
+      "source": "读取 F15 手写清单",
+      "english": "Read F15 Handwritten Roster"
+    },
+    {
+      "source": "先用它把序号置为第一行，再进入循环读取。",
+      "english": "Set the index to the first row before reading the roster in a loop."
+    },
+    {
+      "source": "当序号 ≤ 排班数时重复",
+      "english": "Repeat While Index ≤ Shift Count"
+    },
+    {
+      "source": "接入序号值。它会重复执行内部步骤，直到序号越过最后一行。",
+      "english": "Insert the index value. Repeat the blocks inside until the index passes the last row."
+    },
+    {
+      "source": "读取列表中的一项",
+      "english": "Read Item from List"
+    },
+    {
+      "source": "接入序号值，从 F15 手写表读取对应行，作为当前核查对象。",
+      "english": "Insert an index to choose the corresponding handwritten F15 row for this check."
+    },
+    {
+      "source": "获取当前选中工号",
+      "english": "Get Selected Staff ID"
+    },
+    {
+      "source": "读取右栏选中的 F15 排班行，用于每次核查一人的方案。",
+      "english": "Read the selected F15 shift row from the list on the right to check one person at a time."
+    },
+    {
+      "source": "查询 F01 原始岗位",
+      "english": "Look Up Original F01 Assignment"
+    },
+    {
+      "source": "用当前工号和轮值窗口查询本机签发快照。查询结果可放进岗位比较。",
+      "english": "Use the current staff ID and shift window to find the issued assignment for comparison."
+    },
+    {
+      "source": "该条查询有效？",
+      "english": "Valid Lookup?"
+    },
+    {
+      "source": "放入条件槽，判断签发快照是否返回了可核实的岗位。",
+      "english": "Put this in a condition slot to test whether the roster returned a verifiable assignment."
+    },
+    {
+      "source": "两个岗位相同？",
+      "english": "Same Assignment?"
+    },
+    {
+      "source": "接入一个 F01 原始岗位和一个 F15 手写岗位。两者相同才成立。",
+      "english": "Use an original F01 assignment and a handwritten F15 assignment. True if they match."
+    },
+    {
+      "source": "如果 / 否则",
+      "english": "If / Else"
+    },
+    {
+      "source": "接入判断条件。成立和否则两条分支各自执行接入的动作。",
+      "english": "Add a condition. Each branch runs its attached blocks when selected."
+    },
+    {
+      "source": "标记不一致",
+      "english": "Flag Mismatch"
+    },
+    {
+      "source": "仅放在判断分支里。把本次比较得到的岗位差异加入核查结果。",
+      "english": "Put this inside a branch. Add any assignment mismatch to the report."
+    },
+    {
+      "source": "接在循环内部合适的位置，使下一轮读取下一行。",
+      "english": "Put this inside the loop so the next pass reads the next row."
+    },
+    {
+      "source": "记录为未核实",
+      "english": "Mark Unverified"
+    },
+    {
+      "source": "签发快照缺少有效记录时，在相应分支内标记未核实。",
+      "english": "Mark the row unverified if the issued roster has no valid assignment."
+    },
+    {
+      "source": "输出核查报告",
+      "english": "Output Check Report"
+    },
+    {
+      "source": "提交本次程序结果。整张排班核对通过后可查看报告。",
+      "english": "Submit this run's results. The report becomes available after the full roster check passes."
+    },
+    {
+      "source": "F01 原始岗位",
+      "english": "Original F01 Assignment"
+    },
+    {
+      "source": "取本次工号查询返回的签发岗位，用于岗位比较。",
+      "english": "Return the issued assignment from the current ID lookup for comparison."
+    },
+    {
+      "source": "F15 手写岗位",
+      "english": "Handwritten F15 Assignment"
+    },
+    {
+      "source": "取当前排班行记载的手写岗位，用于岗位比较。",
+      "english": "Return the assignment written on the current shift row for comparison."
+    },
+    {
+      "source": "查询岗位原定工号",
+      "english": "Look Up Originally Assigned Staff ID"
+    },
+    {
+      "source": "查询改签审批",
+      "english": "Look Up Shift Change Approval"
+    },
+    {
+      "source": "重复 [次数] 次",
+      "english": "Repeat [count] Times"
+    },
+    {
+      "source": "标记岗位不一致，作用与标准标记块相同。",
+      "english": "Flag an assignment mismatch. Works like the standard mismatch block."
+    },
+    {
+      "source": "取程序当前的序号，可接入读取列表和重复条件。",
+      "english": "Read the current index to use in a list lookup or loop condition."
+    }
+  ],
+  "templates": []
+}

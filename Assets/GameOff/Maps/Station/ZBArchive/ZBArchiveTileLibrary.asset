@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b9d808ae6122e443a875264d2dabd80, type: 3}
+  m_Name: ZBArchiveTileLibrary
+  m_EditorClassIdentifier: 
+  styles:
+  - key: Archive_ZB_floor_clean
+    source: {fileID: 21300000, guid: 1c5cf42d0cccd2f409b1a0f0babe294b, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 4440458fe43f36c4fbc6e8279c11a240, type: 2}
+  - key: Archive_ZB_floor_dust_a
+    source: {fileID: 21300000, guid: addefd3259cb4ee45b2878d23958edaa, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 03e0687dbf7f00142a80512f237b9930, type: 2}
+  - key: Archive_ZB_floor_dust_b
+    source: {fileID: 21300000, guid: 5e393b0ece579d34592bbf7574549315, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 63e7f500a190bdf4f88eb0259af3bbe8, type: 2}
+  - key: Archive_ZB_floor_hairline
+    source: {fileID: 21300000, guid: f64965147c08c834686865596c09ff50, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: 6cb75420301c75545b50b9882f4f4fe6, type: 2}
+  - key: Archive_ZB_floor_worn
+    source: {fileID: 21300000, guid: 1dc58dd3eb921144ebd1bba8a66a0efa, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 0
+    tile: {fileID: 11400000, guid: c0972621104dc624dba2c310d11f1ce5, type: 2}
+  - key: Archive_ZB_wall_top_32
+    source: {fileID: 21300000, guid: e110e2a665f9fc94ba3ee9eeffc27e7d, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 40097796a99bc974ca87234937cf861a, type: 2}
+  - key: Archive_ZB_wall_bottom_32
+    source: {fileID: 21300000, guid: fc7fd64b362d9e4478046b665e81588a, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 1256c954107cb96479807127422f9ba9, type: 2}
+  - key: Archive_ZB_wall_left_32
+    source: {fileID: 21300000, guid: 38502f68cc6228c40ae7acd02e8cd3a6, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: e24d9332fa0eee54f8a90fae9732ec00, type: 2}
+  - key: Archive_ZB_wall_right_32
+    source: {fileID: 21300000, guid: a1b218f227e76e345b95af6390a52950, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 1c337fa8b0eb2bc4da04de25479a4212, type: 2}
+  - key: Archive_ZB_wall_corner_nw_32
+    source: {fileID: 21300000, guid: c1b7ff49427a4324489d3616f088f865, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 9518d4b8b3ca43145afa06f93f718c19, type: 2}
+  - key: Archive_ZB_wall_corner_ne_32
+    source: {fileID: 21300000, guid: 8035673611568c442935932b8e2ad051, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: f42b5da1d7f128b4980fb30528587be9, type: 2}
+  - key: Archive_ZB_wall_corner_sw_32
+    source: {fileID: 21300000, guid: 547e283641fe7fd4a84a5920e64c8485, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: 82ea81b3b0236914cbb4110f65e19f7e, type: 2}
+  - key: Archive_ZB_wall_corner_se_32
+    source: {fileID: 21300000, guid: ccb7895f39fb52245b8e1cb9f420f03c, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    wall: 1
+    tile: {fileID: 11400000, guid: f684cdf97edb3a249acfa3e599279654, type: 2}

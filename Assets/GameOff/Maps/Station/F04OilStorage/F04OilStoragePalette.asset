@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2bc21f2825ac7b4e8c159f16a56f104, type: 3}
+  m_Name: F04OilStoragePalette
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: 48db2e5ed7763284ba8047e86dbeea5b, type: 2}
+  - {fileID: 11400000, guid: 49f3020eb6be310418aaf2c35b9ccacb, type: 2}
+  - {fileID: 11400000, guid: c92d973181184134e85ce512d3684928, type: 2}
+  - {fileID: 11400000, guid: 0dfcaf0d224d50341bb0bb570f6691ca, type: 2}
+  - {fileID: 11400000, guid: 16cea85d69737804dba0b7ecd0d532ea, type: 2}
+  - {fileID: 11400000, guid: 0ceb583a72d99984e80aa283742e8b3d, type: 2}
+  - {fileID: 11400000, guid: 3cfaa141da583fb41bc9431459bb3445, type: 2}
+  - {fileID: 11400000, guid: d6ea4f8c65b92a0489eb8ff7aaab049f, type: 2}
+  - {fileID: 11400000, guid: 0cbb3259b36ddbd4d8d42240cdb089d0, type: 2}
+  - {fileID: 11400000, guid: 93848f8290f9a6d4a9b4d369b3c9bd70, type: 2}
+  - {fileID: 11400000, guid: a46378eb187b6f24195490c1356267d0, type: 2}
+  - {fileID: 11400000, guid: 49bc767e350106147ba99f13061831dd, type: 2}
+  - {fileID: 11400000, guid: 3743d12fadef91242ad0c62e93e26a46, type: 2}
+  - {fileID: 11400000, guid: b526639ae22eb8b4fb70136b1c216779, type: 2}
+  - {fileID: 11400000, guid: 4799d94c8a666bf4ab97d9c41284bf78, type: 2}
+  facilities:
+  - {fileID: 7534633465943216727, guid: 8099c399ccf27304aa06206d8c08b5a1, type: 3}
+  - {fileID: 8161610717584617211, guid: c0aa9da9d2be3d44d93a7bc5cd0ac956, type: 3}
+  - {fileID: 5365851735686321684, guid: aaed79dffdbebb243b61dce00b836370, type: 3}
+  - {fileID: 888259019590818172, guid: 271ed6f5e9cb8424c97f8ba3c6cc84b0, type: 3}
+  - {fileID: 6740473467315071576, guid: 356a37d64f3413345a3610049261d58d, type: 3}
+  - {fileID: 6101715577430814513, guid: 23fa112484ee3754b980d05512009b57, type: 3}
+  - {fileID: 4566407149700384815, guid: 79a6ab9f710aa9f47b593fe06929a522, type: 3}
+  - {fileID: 5335878740713167247, guid: a77bbd06db0b8a747a98b74d5be44c5b, type: 3}
+  - {fileID: 5965343631342317088, guid: bfdc69df8130fc74da8a2dade6afba2d, type: 3}
+  - {fileID: 6472569727396368615, guid: 1def648c583f2d146ac1637ff7a9479c, type: 3}
+  - {fileID: 351431296803672490, guid: e936ac2509371df49bc3c4436e2bc2f4, type: 3}

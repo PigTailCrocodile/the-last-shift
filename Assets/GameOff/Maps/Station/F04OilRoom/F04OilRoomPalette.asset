@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2bc21f2825ac7b4e8c159f16a56f104, type: 3}
+  m_Name: F04OilRoomPalette
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: e5e6e7aaa68170e4bb790415e7128326, type: 2}
+  - {fileID: 11400000, guid: e3728af28e7d4014685c72d21aa1fcc8, type: 2}
+  - {fileID: 11400000, guid: 22fb20412f3560643bfe324b23767b8c, type: 2}
+  facilities:
+  - {fileID: 4093760665914117046, guid: 7f03337fd8bcd184d879313a1379f6fd, type: 3}
+  - {fileID: 5261839768995326137, guid: d7994f6c021d96f4281a1f0ad6ee7cde, type: 3}
+  - {fileID: 7728670247028121851, guid: d0a465c8e96e6814fb94d736a7c1a9e7, type: 3}
+  - {fileID: 658971653398069864, guid: adb358c6725ce5a44af23602f9bbb792, type: 3}
+  - {fileID: 7519889537110145419, guid: de9e6d5509c5e0e48964b145c0acc897, type: 3}
+  - {fileID: 7331150264232147229, guid: bb32671eb9a87f64e869fd69be3c7737, type: 3}
+  - {fileID: 3698443035881787356, guid: 93d177dd042253c4ba8b1c779bcdfda4, type: 3}
+  - {fileID: 5258250601724115930, guid: fe3e85fa70d69fe47b198171c7b6b7a0, type: 3}
+  - {fileID: 4746092236746544971, guid: 1831d8426f16f2841b2da9c43ed6fd4a, type: 3}
+  - {fileID: 304028940331688570, guid: 3e7949d7797f27b46869f34c3e51c181, type: 3}
+  - {fileID: 3769136123413796011, guid: 38f70f789c767284bb16a0da80da8010, type: 3}
+  - {fileID: 2219923257928154668, guid: 229529c8692759f489e0b6faaccf3290, type: 3}

@@ -1,0 +1,25 @@
+{
+  "title": "操作说明",
+  "subtitle": "键位与挡位",
+  "keysHeading": "常用键位",
+  "shiftsHeading": "换挡与感知",
+  "shifter": "探索时按住 Shift 呼出换挡盘，左键拖动，右键确认。笔记和时间线内暂停使用换挡盘。",
+  "radiation": "阅读笔记、对白或操作界面时暂停累积辐射。辐射满时会失去意识，在医务室醒来。",
+  "keys": [
+    { "label": "WASD / 方向键", "description": "移动" },
+    { "label": "F", "description": "调查附近设施或物件" },
+    { "label": "X", "description": "一挡出拳，击破近处障碍" },
+    { "label": "J / Tab", "description": "打开笔记 / 在笔记中切换思考" },
+    { "label": "M / T", "description": "打开地图 / 时间线" },
+    { "label": "空格 / 回车", "description": "推进对白" },
+    { "label": "Esc", "description": "关闭当前界面，探索时打开暂停菜单" },
+    { "label": "H", "description": "打开或关闭本页" }
+  ],
+  "shifts": [
+    { "label": "N", "description": "常规探索，挡位本身不增加辐射。" },
+    { "label": "1", "description": "移动略快，按 X 出拳清障。" },
+    { "label": "2", "description": "增强感知，标出视野内尚未提示的可调查目标。" },
+    { "label": "3", "description": "肉身留在原地，操控感知体快速移动和调查。" },
+    { "label": "R", "description": "离体时回收感知。时间线中回溯所选事件。收到返程提示后，在现场按 R 返回。" }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "blocks": [
+    {
+      "blockId": "B01",
+      "label": "当点击检测",
+      "category": "event",
+      "shape": "hat",
+      "runtimeOpId": "OnStartAudit",
+      "slotNames": [],
+      "svg": "03_可导入素材/Scratch_积木SVG/B01_event.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B01_event.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "检测程序的入口。把读取和判断积木接在下方。"
+    },
+    {
+      "blockId": "B07",
+      "label": "读取当前采样",
+      "category": "communication",
+      "shape": "stack",
+      "runtimeOpId": "ReadSelectedSample",
+      "slotNames": [],
+      "svg": "03_可导入素材/Scratch_积木SVG/B07_communication.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B07_communication.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "直接读取右栏选中采样的数值、警戒阈值和采样时刻。"
+    },
+    {
+      "blockId": "B10",
+      "label": "如果条件成立",
+      "category": "control",
+      "shape": "c_else",
+      "runtimeOpId": "IfElse",
+      "slotNames": [
+        "condition",
+        "then",
+        "else"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B10_control.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B10_control.png",
+      "imageWidth": 560,
+      "imageHeight": 190,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "把比较积木接入判断槽，成立时执行其中的操作。"
+    },
+    {
+      "blockId": "B09",
+      "label": "左侧 ≥ 右侧",
+      "category": "logic",
+      "shape": "boolean",
+      "runtimeOpId": "StationSlotEqual",
+      "slotNames": [
+        "written",
+        "official"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B09_logic.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B09_logic.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "两端接入采样值和阈值。采样值等于阈值时也成立。"
+    },
+    {
+      "blockId": "B15",
+      "label": "当前采样值",
+      "category": "data",
+      "shape": "reporter",
+      "runtimeOpId": "ReadOfficialSlot",
+      "slotNames": [
+        "query"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B15_data.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B15_data.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "返回本次采样的数值。"
+    },
+    {
+      "blockId": "B16",
+      "label": "当前警戒阈值",
+      "category": "data",
+      "shape": "reporter",
+      "runtimeOpId": "ReadWrittenSlot",
+      "slotNames": [
+        "row"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B16_data.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B16_data.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "返回这一条采样的警戒阈值。不同采样的阈值可能不同。"
+    },
+    {
+      "blockId": "B11",
+      "label": "记录异常时间",
+      "category": "evidence",
+      "shape": "stack",
+      "runtimeOpId": "AppendMismatch",
+      "slotNames": [
+        "employeeId"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B11_evidence.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B11_evidence.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "当本条采样触及警戒阈值时，记录它的时刻。"
+    },
+    {
+      "blockId": "B03",
+      "label": "将序号设为 1",
+      "category": "variable",
+      "shape": "assignment",
+      "runtimeOpId": "SetIndex",
+      "slotNames": [
+        "value"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B03_variable.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B03_variable.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "循环之前从第一条采样开始。"
+    },
+    {
+      "blockId": "B04",
+      "label": "当序号 ≤ 采样总数，重复",
+      "category": "control",
+      "shape": "c",
+      "runtimeOpId": "RepeatUntilAllChecked",
+      "slotNames": [
+        "condition",
+        "substack"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B04_control.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B04_control.png",
+      "imageWidth": 560,
+      "imageHeight": 190,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "将序号接入循环，用循环体检查列表里的每一项。"
+    },
+    {
+      "blockId": "B05",
+      "label": "读取列表第 N 项",
+      "category": "data",
+      "shape": "stack",
+      "runtimeOpId": "ReadSampleAtIndex",
+      "slotNames": [
+        "index"
+      ],
+      "svg": "03_可导入素材/Scratch_积木SVG/B05_data.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B05_data.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "按序号定位并读取一条采样，同时加载数值、警戒阈值和采样时刻。"
+    },
+    {
+      "blockId": "B12",
+      "label": "序号增加 1",
+      "category": "variable",
+      "shape": "stack",
+      "runtimeOpId": "IncrementIndex",
+      "slotNames": [],
+      "svg": "03_可导入素材/Scratch_积木SVG/B12_variable.svg",
+      "png": "03_可导入素材/Scratch_积木PNG/B12_variable.png",
+      "imageWidth": 560,
+      "imageHeight": 99,
+      "alignment": "text is for preview; for dynamic content use existing TMPro layer",
+      "description": "本次检测结束后移到下一条采样。"
+    },
+    {
+      "blockId": "B21",
+      "runtimeOpId": "ReadIndex",
+      "label": "序号",
+      "shape": "reporter",
+      "description": "返回当前采样的列表位置。"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "caseId": "S02_F15_SHIFT_CHANGE",
+    "status": "PROPOSED_NOT_CANON",
+    "sourcePolicy": "此包是根据V4剧情与既有F15 V1 demo工号拟定的候选剧情数据；不是对当前Unity工程真实资产或员工工号的确认",
+    "isDemoOnly": true,
+    "shiftWindowId": "W-D0-EVE",
+    "stationSlotNamespace": "F15_SHIFT_SLOT",
+    "timeNotation": "D0事故当天，D1次日；不允许将参考时间直接覆盖当前项目",
+    "referenceCoreFacts": [
+      "D0 17:35:20维克托调离霍华德并安排艾寇",
+      "艾寇当时连续值班约24小时",
+      "D0 17:52:10艾寇接管中控",
+      "需要多来源核查签发与审批，不能凭单条排班定罪"
+    ],
+    "documentId": "F15-HAND-PAPER-W-D0-EVE-V2",
+    "documentType": "POSTED_HANDWRITTEN_ACTIVE_ROSTER",
+    "title": "F15 值班室 · 现行手写工号排班表",
+    "displayedAt": "D0 17:42:00",
+    "referenceRevisionTime": "D0 17:35:20",
+    "snapshotVersion": "hand-v2",
+    "sourceId": "F15-HAND-PAPER",
+    "note": "可见纸面记录，与F01原始签发快照独立。玩家看到的是当前贴出的手写表，不是可直接证明历史真相的签发原件。",
+    "scanComparisonMode": "F15_rows_to_F01_immutable_signed_snapshot",
+    "readableWithoutScratch": true
+  },
+  "rows": [
+    {
+      "rowId": "ROW-01",
+      "stationSlotId": "C01",
+      "stationLabel": "主控操作席",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-207",
+      "visibleNotes": "工号有重描和擦改痕迹；旁标“紧急代班”",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    },
+    {
+      "rowId": "ROW-02",
+      "stationSlotId": "C02",
+      "stationLabel": "辅助操作席",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-309",
+      "visibleNotes": "",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    },
+    {
+      "rowId": "ROW-03",
+      "stationSlotId": "C03",
+      "stationLabel": "安全监视席",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-411",
+      "visibleNotes": "",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    },
+    {
+      "rowId": "ROW-04",
+      "stationSlotId": "C04",
+      "stationLabel": "设备监视席",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-522",
+      "visibleNotes": "",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    },
+    {
+      "rowId": "ROW-05",
+      "stationSlotId": "C05",
+      "stationLabel": "电力监视席",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-613",
+      "visibleNotes": "",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    },
+    {
+      "rowId": "ROW-06",
+      "stationSlotId": "C06",
+      "stationLabel": "巡检联络席",
+      "shiftWindowId": "W-D0-EVE",
+      "writtenEmployeeId": "E-714",
+      "visibleNotes": "",
+      "sourceId": "F15-HAND-PAPER",
+      "snapshotVersion": "hand-v2"
+    }
+  ],
+  "marginNotes": [
+    {
+      "noteId": "F15-MARGIN-TRN",
+      "visibleText": "原主控席 E-104（霍华德）暂离；原因：紧急培训；申请索引 TRN-D0-017",
+      "targetSlotId": "C01",
+      "employeeId": "E-104",
+      "doesNotCountAsOperatingRosterRow": true
+    }
+  ],
+  "sensitiveHiddenFactsNotToShowAtFirstRead": [
+    "Z-B二级审批缺失",
+    "维克托确属幕后策划者"
+  ]
+}

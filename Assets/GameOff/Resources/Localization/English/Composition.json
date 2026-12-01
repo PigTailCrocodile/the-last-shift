@@ -1,0 +1,346 @@
+{
+  "text": [
+    {
+      "source": "合格",
+      "english": "Pass"
+    },
+    {
+      "source": "旋钮",
+      "english": "Dial"
+    },
+    {
+      "source": "签发原表",
+      "english": "Issued Shift Roster"
+    },
+    {
+      "source": "认知时间线",
+      "english": "Mind Timeline"
+    },
+    {
+      "source": "顺序",
+      "english": "Order"
+    },
+    {
+      "source": "关",
+      "english": "Off"
+    },
+    {
+      "source": "开",
+      "english": "On"
+    },
+    {
+      "source": "主人公",
+      "english": "You"
+    },
+    {
+      "source": "开关",
+      "english": "Switch"
+    },
+    {
+      "source": "换挡",
+      "english": "Shift Gears"
+    },
+    {
+      "source": "R 返回",
+      "english": "R Return"
+    },
+    {
+      "source": "关闭",
+      "english": "Close"
+    },
+    {
+      "source": "关机",
+      "english": "Shut Down"
+    },
+    {
+      "source": "故障类型",
+      "english": "Fault Type"
+    },
+    {
+      "source": "读数",
+      "english": "Reading"
+    },
+    {
+      "source": "阈值",
+      "english": "Threshold"
+    },
+    {
+      "source": "班次",
+      "english": "Shift"
+    },
+    {
+      "source": "员工",
+      "english": "Crew"
+    },
+    {
+      "source": "在岗",
+      "english": "On Duty"
+    },
+    {
+      "source": "供电状态屏",
+      "english": "Power Status Screen"
+    },
+    {
+      "source": "黑匣子",
+      "english": "Black Box"
+    },
+    {
+      "source": "检修日志",
+      "english": "Service Log"
+    },
+    {
+      "source": "总配电箱",
+      "english": "Main Distribution Panel"
+    },
+    {
+      "source": "应急审批台",
+      "english": "Emergency Approval Console"
+    },
+    {
+      "source": "应急审批终端",
+      "english": "Emergency Approval Terminal"
+    },
+    {
+      "source": "通讯终端",
+      "english": "Comms Terminal"
+    },
+    {
+      "source": "事故报告目录",
+      "english": "Incident Report Directory"
+    },
+    {
+      "source": "柴油机黑匣子",
+      "english": "Diesel Black Box"
+    },
+    {
+      "source": "相位主机镜像",
+      "english": "Phase Mainframe Mirror"
+    },
+    {
+      "source": "安全点",
+      "english": "Safe Point"
+    },
+    {
+      "source": "医务室",
+      "english": "Infirmary"
+    },
+    {
+      "source": "水表",
+      "english": "Water Meter"
+    },
+    {
+      "source": "电表",
+      "english": "Electric Meter"
+    },
+    {
+      "source": "油污检查点",
+      "english": "Oil Stain"
+    },
+    {
+      "source": "档案柜",
+      "english": "Archive Cabinet"
+    },
+    {
+      "source": "维修面板",
+      "english": "Maintenance Panel"
+    },
+    {
+      "source": "准备返回",
+      "english": "Ready to Return"
+    },
+    {
+      "source": "开始",
+      "english": "Start"
+    },
+    {
+      "source": "状态提示",
+      "english": "Status"
+    },
+    {
+      "source": "本机日志",
+      "english": "Local Log"
+    },
+    {
+      "source": "无",
+      "english": "None"
+    },
+    {
+      "source": "F06 · 远程控制",
+      "english": "F06 · Remote Control"
+    }
+  ],
+  "templates": [
+    {
+      "source": "F 调查 {0}",
+      "english": "F Investigate {0}"
+    },
+    {
+      "source": "F 查看 {0}",
+      "english": "F View {0}"
+    },
+    {
+      "source": "F 检查 {0}",
+      "english": "F Inspect {0}"
+    },
+    {
+      "source": "F 查询 {0}",
+      "english": "F Look Up {0}"
+    },
+    {
+      "source": "F 读取日志：{0}",
+      "english": "F Read Log: {0}"
+    },
+    {
+      "source": "{0}（维护供电未恢复）",
+      "english": "{0} (Maintenance power still down)"
+    },
+    {
+      "source": "故障 = {0}",
+      "english": "Fault = {0}"
+    },
+    {
+      "source": "故障类型 ← {0}",
+      "english": "Fault type ← {0}"
+    },
+    {
+      "source": "记录故障  ← {0}",
+      "english": "Record Fault ← {0}"
+    },
+    {
+      "source": "诊断中…（第 {0} 轮）",
+      "english": "Diagnosing… (Trial {0})"
+    },
+    {
+      "source": "第 {0} 轮：{1}",
+      "english": "Trial {0}: {1}"
+    },
+    {
+      "source": "检测为【{0}】，没有执行任何维修函数",
+      "english": "Detected [{0}], but no repair function ran."
+    },
+    {
+      "source": "检测为【{0}】，执行了多个维修函数",
+      "english": "Detected [{0}], but several repair functions ran."
+    },
+    {
+      "source": "检测为【{0}】，执行了【{1}】，预期【{2}】",
+      "english": "Detected [{0}], ran [{1}], expected [{2}]."
+    },
+    {
+      "source": "检查「故障」变量是否等于「{0}」。放进分支的六边形槽。",
+      "english": "Check whether Fault equals {0}. Put this block in a hexagonal branch slot."
+    },
+    {
+      "source": "让维修机器人执行「{0}」。放进分支的动作槽。",
+      "english": "Tell the robot to run {0}. Put this in the branch action slot."
+    },
+    {
+      "source": "已派 · {0}",
+      "english": "Assigned · {0}"
+    },
+    {
+      "source": "已选中 {0}，点工作区的同类槽位。",
+      "english": "Selected {0}. Click a matching slot in the workspace."
+    },
+    {
+      "source": "已拿起「{0}」。点击右侧对应插槽。",
+      "english": "Picked up {0}. Click the matching slot on the right."
+    },
+    {
+      "source": "已连接 {0}",
+      "english": "Connected {0}"
+    },
+    {
+      "source": "已选中 {0}",
+      "english": "Selected {0}"
+    },
+    {
+      "source": "选中 {0}",
+      "english": "Selected {0}"
+    },
+    {
+      "source": "放入 {0}",
+      "english": "Insert {0}"
+    },
+    {
+      "source": "已领取 {0}",
+      "english": "Collected {0}"
+    },
+    {
+      "source": "领取 {0}",
+      "english": "Collect {0}"
+    },
+    {
+      "source": "重读 {0}",
+      "english": "Read Again {0}"
+    },
+    {
+      "source": "取档 {0}",
+      "english": "Retrieve {0}"
+    },
+    {
+      "source": "读取 {0}",
+      "english": "Reading {0}"
+    },
+    {
+      "source": "选中工号 {0}",
+      "english": "Selected Staff ID {0}"
+    },
+    {
+      "source": "记录异常时间 {0}",
+      "english": "Log anomaly time {0}"
+    },
+    {
+      "source": "F01 原始岗位 {0}",
+      "english": "Original F01 Assignment {0}"
+    },
+    {
+      "source": "序号 = {0}",
+      "english": "Index = {0}"
+    },
+    {
+      "source": "输入 CBA = {0}",
+      "english": "Input CBA = {0}"
+    },
+    {
+      "source": "悬疑 · {0}",
+      "english": "Mystery · {0}"
+    },
+    {
+      "source": "现场事实 · {0}",
+      "english": "On-site Evidence · {0}"
+    },
+    {
+      "source": "调查结论 · {0}",
+      "english": "Investigation Findings · {0}"
+    },
+    {
+      "source": "{0} · 对话",
+      "english": "{0} · Dialogue"
+    },
+    {
+      "source": "{0} · 门外受困",
+      "english": "{0} · Locked Outside"
+    },
+    {
+      "source": "本次结果已保存。已核查 {0}/{1} 条采样。",
+      "english": "Results saved. Checked {0}/{1} samples."
+    },
+    {
+      "source": "本次结果已保存。已核查 {0}/{1} 行。",
+      "english": "Results saved. Checked {0}/{1} rows."
+    },
+    {
+      "source": "{0}   ·  参考",
+      "english": "{0} · Reference"
+    },
+    {
+      "source": "{0}  ·  参考",
+      "english": "{0} · Reference"
+    },
+    {
+      "source": "{0}　｜　R 感知回溯",
+      "english": "{0}  |  R Sensory Rewind"
+    }
+  ]
+}

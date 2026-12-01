@@ -1,0 +1,778 @@
+{
+  "text": [
+    {
+      "source": "你能修设备，也能在中控台排班。",
+      "english": "You can repair equipment or shift the crew from the Control desk."
+    },
+    {
+      "source": "霍华德。手脚和你一样快。",
+      "english": "Howard. He's as quick with a repair as you are."
+    },
+    {
+      "source": "艾寇。刚到这个房间。",
+      "english": "Eko. She just arrived in this room."
+    },
+    {
+      "source": "艾寇。她已经在这儿守了一回合。",
+      "english": "Eko. She's been standing watch here for a round."
+    },
+    {
+      "source": "她好像睡着了，等一个回合就会醒。",
+      "english": "She seems to have fallen asleep. Give her one round."
+    },
+    {
+      "source": "她还在睡梦里，听不见你的安排。",
+      "english": "She's still asleep and can't take a new assignment."
+    },
+    {
+      "source": "维克托，副站长。他总说自己什么都会一点。",
+      "english": "Viktor, the deputy director. He says he knows a bit of everything."
+    },
+    {
+      "source": "今晚没有人守这里。",
+      "english": "Nobody is on watch here tonight."
+    },
+    {
+      "source": "有人在。这一间暂时不会出问题。",
+      "english": "It's staffed. This room is safe for now."
+    },
+    {
+      "source": "只剩一个回合了。",
+      "english": "Only one round left."
+    },
+    {
+      "source": "确认这一晚的人手。",
+      "english": "Confirm the night's shift assignments."
+    },
+    {
+      "source": "修好它，下回合才能继续排班。",
+      "english": "Repair this to shift the crew again next round."
+    },
+    {
+      "source": "门只能从中控台打开。",
+      "english": "The door can only be opened from Control."
+    },
+    {
+      "source": "试试远程重启，也许能省下一个人。",
+      "english": "Try a remote restart. It might free up a crew member."
+    },
+    {
+      "source": "这一间已经有人了。",
+      "english": "Someone is already posted here."
+    },
+    {
+      "source": "这里不是能待的地方。",
+      "english": "That's not a valid post."
+    },
+    {
+      "source": "她睡得正沉，叫不动。",
+      "english": "She's sound asleep. You can't wake her."
+    },
+    {
+      "source": "都安排好了，可以开始了。",
+      "english": "The shift is set. We can begin."
+    },
+    {
+      "source": "都回来了。",
+      "english": "Everyone's back."
+    },
+    {
+      "source": "油房：发电机停转。",
+      "english": "Generator Room: The diesel stopped."
+    },
+    {
+      "source": "油房：发电机恢复。",
+      "english": "Generator Room: Diesel restored."
+    },
+    {
+      "source": "水房：B 泵停机。",
+      "english": "Water Room: Pump B stopped."
+    },
+    {
+      "source": "水房：堆芯开始升温。",
+      "english": "Water Room: The core is heating up."
+    },
+    {
+      "source": "水房：B 泵恢复。",
+      "english": "Water Room: Pump B restored."
+    },
+    {
+      "source": "电房：相位保护熔断。",
+      "english": "Electrical Room: Phase protection tripped."
+    },
+    {
+      "source": "电房：保护复位。",
+      "english": "Electrical Room: Protection reset."
+    },
+    {
+      "source": "中控：权限被远程锁定。",
+      "english": "Control: Access locked remotely."
+    },
+    {
+      "source": "中控：权限恢复。",
+      "english": "Control: Access restored."
+    },
+    {
+      "source": "电房：有未知人员前往电房，被关在门外。",
+      "english": "Electrical Room: An unidentified person was locked outside."
+    },
+    {
+      "source": "电房：门外传来一阵求救信号。",
+      "english": "Electrical Room: A distress signal came from outside the door."
+    },
+    {
+      "source": "电房：门已打开。",
+      "english": "Electrical Room: Door unlocked."
+    },
+    {
+      "source": "艾寇有点累，她好像睡着了。",
+      "english": "Eko is exhausted. She seems to have fallen asleep."
+    },
+    {
+      "source": "她好像睡醒了。",
+      "english": "She seems to be awake again."
+    },
+    {
+      "source": "这一回合，一切安静。",
+      "english": "Nothing to report this round."
+    },
+    {
+      "source": "数字是还没走完的时间。想让它停下，就派个人过去。",
+      "english": "The numbers are time running out. Send someone to stop the count."
+    },
+    {
+      "source": "中控被人从远处锁上了。这一回合，只能先修它。",
+      "english": "Someone locked Control remotely. Fix it first this round."
+    },
+    {
+      "source": "门是从里面锁上的。中控台能开。",
+      "english": "The door is locked from inside. Control can release it."
+    },
+    {
+      "source": "她站了太久，睡着了。",
+      "english": "She's been on her feet too long. She fell asleep."
+    },
+    {
+      "source": "或许我们必须马上修理，不然所有设施都将停摆。",
+      "english": "We need repairs now or the entire plant will go down."
+    },
+    {
+      "source": "备用能源只能坚持一回合了，我们必须马上修理。",
+      "english": "Backup power has one round left. Fix it now."
+    },
+    {
+      "source": "水房只剩一个回合。再拖下去，堆芯就保不住了。",
+      "english": "Water Room has one round left. Wait any longer and we'll lose the core."
+    },
+    {
+      "source": "电房只剩一个回合。相位撑不住了。",
+      "english": "Electrical Room has one round left. Phase protection won't hold."
+    },
+    {
+      "source": "油房只剩一个回合。备用电源要断了。",
+      "english": "Generator Room has one round left. Backup power is about to fail."
+    },
+    {
+      "source": "堆芯冷却中断。",
+      "english": "Core cooling lost."
+    },
+    {
+      "source": "数字归零之前，没有人去水房。",
+      "english": "No one reached the Water Room before the countdown hit zero."
+    },
+    {
+      "source": "相位失控，电房起火。",
+      "english": "Phase runaway. Fire in the Electrical Room."
+    },
+    {
+      "source": "数字归零之前，没有人去电房。",
+      "english": "No one reached the Electrical Room before the countdown hit zero."
+    },
+    {
+      "source": "备用电源失守，全站断电。",
+      "english": "Backup power lost. The plant went dark."
+    },
+    {
+      "source": "数字归零之前，没有人去油房。",
+      "english": "No one reached the Generator Room before the countdown hit zero."
+    },
+    {
+      "source": "天亮了，三条倒计时都停了。",
+      "english": "Dawn. All three countdowns have stopped."
+    },
+    {
+      "source": "这一夜，没有人再出事。",
+      "english": "This time, everyone made it through the shift."
+    },
+    {
+      "source": "现在没有人可以派出去。",
+      "english": "No one is available to assign."
+    },
+    {
+      "source": "这一回合没有人守仪表室，清单要等到下一回合。",
+      "english": "No one watched the Instrument Room this round. The status report will have to wait."
+    },
+    {
+      "source": "四个房间都有人了，没有空位。",
+      "english": "All four staffed rooms are occupied. There is no open post."
+    },
+    {
+      "source": "权限被锁着，排不了。",
+      "english": "Access is locked. You can't shift assignments yet."
+    },
+    {
+      "source": "门口没有人。",
+      "english": "Nobody is outside the door."
+    },
+    {
+      "source": "这一回合没有人守仪表室。",
+      "english": "No one was on watch in the Instrument Room."
+    },
+    {
+      "source": "中控台",
+      "english": "Control Desk"
+    },
+    {
+      "source": "油房",
+      "english": "Generator Room"
+    },
+    {
+      "source": "电房",
+      "english": "Electrical Room"
+    },
+    {
+      "source": "水房",
+      "english": "Water Room"
+    },
+    {
+      "source": "仪表室",
+      "english": "Instrument Room"
+    },
+    {
+      "source": "职员",
+      "english": "Crew"
+    },
+    {
+      "source": "大跳后",
+      "english": "After the Return Shift"
+    },
+    {
+      "source": "回到过去",
+      "english": "Back in the Past"
+    },
+    {
+      "source": "F01中控台",
+      "english": "F01 Control Desk"
+    },
+    {
+      "source": "中控操作台",
+      "english": "Control Console"
+    },
+    {
+      "source": "现在，我们已经穿越回过去。为了防止事故的发生，我们应该开始指挥职员们去应对危机，当危机彻底解除，我们就胜利了。",
+      "english": "We've shifted back in time. Assign the crew to head off each failure. Once the crisis is contained, the shift is saved."
+    },
+    {
+      "source": "这是中控操作台，我们可以在这个设备上指挥其他职员们去其他房间完成任务，比如维修设备或是检查数据。",
+      "english": "From this console you can shift crew to other rooms to repair equipment or check readings."
+    },
+    {
+      "source": "当然，你也可以御驾亲征，选择自己去修理各个房间，但是其他职员或许会成为一滩散沙，不知所措。",
+      "english": "You can make repairs yourself. The crew may struggle to coordinate without you at Control."
+    },
+    {
+      "source": "这张图上有四个部分",
+      "english": "Four Parts of the Board"
+    },
+    {
+      "source": "左栏人物卡",
+      "english": "Crew cards on the left"
+    },
+    {
+      "source": "待命的职员",
+      "english": "Crew on standby"
+    },
+    {
+      "source": "中间地图",
+      "english": "Map in the center"
+    },
+    {
+      "source": "五个岗位",
+      "english": "Five Posts"
+    },
+    {
+      "source": "右栏中控屏",
+      "english": "Control display on the right"
+    },
+    {
+      "source": "仪表室提供的数据",
+      "english": "Readings from the Instrument Room"
+    },
+    {
+      "source": "底部提示",
+      "english": "Prompts at the bottom"
+    },
+    {
+      "source": "操作按键提示",
+      "english": "Control prompts"
+    },
+    {
+      "source": "这张图上分成四个部分。左边显示待命的职员，中间显示各个房间，右边显示仪表室提供的数据。",
+      "english": "The crew on standby are on the left, the rooms are in the middle, and the Instrument Room readings are on the right. The bottom shows how to use the board."
+    },
+    {
+      "source": "把人安顿到房间里",
+      "english": "Shift Crew to Rooms"
+    },
+    {
+      "source": "霍华德卡片",
+      "english": "Howard's card"
+    },
+    {
+      "source": "拖拽人物卡",
+      "english": "Drag the crew card"
+    },
+    {
+      "source": "F04油房",
+      "english": "F04 Generator Room"
+    },
+    {
+      "source": "目标房间",
+      "english": "Destination room"
+    },
+    {
+      "source": "确认排班",
+      "english": "Confirm Shift"
+    },
+    {
+      "source": "都放好之后，这里才会亮",
+      "english": "Lights up once everyone is assigned"
+    },
+    {
+      "source": "排班的具体操作就是把一个人拖进一个房间。",
+      "english": "To shift a crew member, drag their card into a room."
+    },
+    {
+      "source": "等所有人都排好班，右下角的按钮就会亮起来，我们就可以开始这一回合的操作。",
+      "english": "Once the crew is assigned, the button at lower right lights up. Confirm to start the round."
+    },
+    {
+      "source": "学会看中控室数据",
+      "english": "Read the Control Display"
+    },
+    {
+      "source": "中控屏状态行",
+      "english": "Control status row"
+    },
+    {
+      "source": "绿安全 / 黄故障 / 红危险",
+      "english": "Green: Safe / Yellow: Fault / Red: Critical"
+    },
+    {
+      "source": "回合结束显示全部情况",
+      "english": "See the full report at the end of the round"
+    },
+    {
+      "source": "绿色是安全，代表当下没有故障，我们不需要去修理它。",
+      "english": "Green means the equipment is safe and does not need repair."
+    },
+    {
+      "source": "黄色是数据异常，代表那个房间需要派遣职员去修理。",
+      "english": "Yellow means something is wrong. Send a crew member to repair it."
+    },
+    {
+      "source": "红色则代表极其危险的数据，我们必须要尽快修理了。",
+      "english": "Red means a critical reading. Repair it as soon as possible."
+    },
+    {
+      "source": "派一个人去仪表室待上一回合，回合结束时会显示全部情况，并且给出倒计时。",
+      "english": "Put one crew member on Instrument Room watch to receive a status report and countdowns at the end of the round."
+    },
+    {
+      "source": "这些倒计时代表那个房间最多还能坚持多久，如果倒计时为 1，请尽快修理。",
+      "english": "Each countdown shows how long the room can hold out. At 1, repair it right away."
+    },
+    {
+      "source": "异常情况的处理 1：锁门",
+      "english": "Special Case 1: Locked Door"
+    },
+    {
+      "source": "F16门口",
+      "english": "Outside F16"
+    },
+    {
+      "source": "被关在门外",
+      "english": "Locked outside"
+    },
+    {
+      "source": "点击这里可以帮他解锁",
+      "english": "Click here to unlock the door"
+    },
+    {
+      "source": "偶尔会有人被关在房门外，在这个回合他没法修理。",
+      "english": "A crew member locked outside a room can't repair it this round."
+    },
+    {
+      "source": "门里有一把锁，点击中控台，就可以帮他解锁。",
+      "english": "Use the Control console to unlock the door."
+    },
+    {
+      "source": "记得先把他放出来，再去忙别的。",
+      "english": "Let them in before you move on."
+    },
+    {
+      "source": "异常情况的处理 2：中控故障",
+      "english": "Special Case 2: Control Failure"
+    },
+    {
+      "source": "右栏整块",
+      "english": "Entire right display"
+    },
+    {
+      "source": "权限被锁",
+      "english": "Access Locked"
+    },
+    {
+      "source": "修理中控按钮",
+      "english": "Repair Control button"
+    },
+    {
+      "source": "这时只剩这一个按钮",
+      "english": "Only this button is available"
+    },
+    {
+      "source": "有时候，这面屏幕会忽然全部变红，这代表中控发生了故障。",
+      "english": "If the whole display suddenly turns red, Control has failed."
+    },
+    {
+      "source": "我们必须尽快修理中控台，不然我们将不能排班。",
+      "english": "Repair the console quickly so you can shift the crew again."
+    },
+    {
+      "source": "开始值班",
+      "english": "Start the Shift"
+    },
+    {
+      "source": "这次的故障，来得有些巧。",
+      "english": "The timing of that failure feels a little too convenient."
+    },
+    {
+      "source": "未查询到对应的正式归档记录。",
+      "english": "No corresponding official filing was found."
+    },
+    {
+      "source": "奇怪……我亲眼看见霍华德把报告交了出去。",
+      "english": "Strange. I saw Howard hand that report over."
+    },
+    {
+      "source": "是报告没有送达，还是这里根本没有显示全部记录？",
+      "english": "Did it never arrive, or is this terminal hiding part of the record?"
+    },
+    {
+      "source": "我把目录结果记下来。笔记里还有中控的记录，也许能帮我佐证这个疑问。",
+      "english": "I'll note the directory result. The Control records in the Journal may help me corroborate it."
+    },
+    {
+      "source": "数值寻址验证通过。现在试用与非门 NAND 实现一路输出。",
+      "english": "Numeric addressing passed. Now use NAND to implement one output."
+    },
+    {
+      "source": "也就是说，同一个选择结果，可以用不同的方法得到？",
+      "english": "So there are different ways to select the same partition?"
+    },
+    {
+      "source": "已验证地址条件。现在试用与非门 NAND 实现一路输出。",
+      "english": "Address conditions passed. Now try using NAND for one output."
+    },
+    {
+      "source": "与非门：只有全部输入为 1 时，输出才为 0。",
+      "english": "NAND outputs 0 only when all inputs are 1."
+    },
+    {
+      "source": "只有条件全部满足，输出反而是零……",
+      "english": "When everything matches, the output goes to zero..."
+    },
+    {
+      "source": "这个零，似乎不是故障。",
+      "english": "That zero doesn't look like a fault."
+    },
+    {
+      "source": "本实验采用低电平有效。0 表示选中，1 表示未选中。",
+      "english": "This exercise is active low. 0 means selected and 1 means unselected."
+    },
+    {
+      "source": "原来还要知道这个输出采用什么规则。",
+      "english": "So I need to know which output convention it's using."
+    },
+    {
+      "source": "目标地址 010。使 Y2 仅在地址匹配且使能有效时输出 0。",
+      "english": "Target address 010. Make Y2 output 0 only when the address matches and enable is on."
+    },
+    {
+      "source": "先只处理一个分区。弄明白这一条输出的规律。",
+      "english": "Start with one partition. Figure out when that output should activate."
+    },
+    {
+      "source": "Y2 输出电平：0。分区 Y2 已选中。",
+      "english": "Y2 output: 0. Partition Y2 selected."
+    },
+    {
+      "source": "条件全部满足，所以与非门输出零。",
+      "english": "All the conditions match, so NAND outputs zero."
+    },
+    {
+      "source": "地址不匹配，Y2 输出 1，未选中。",
+      "english": "The address doesn't match. Y2 outputs 1 and stays unselected."
+    },
+    {
+      "source": "只要有一个条件不符合，这个分区就不会被选中。",
+      "english": "One mismatched condition is enough to leave the partition unselected."
+    },
+    {
+      "source": "使能关闭，Y2 输出 1，未选中。",
+      "english": "Enable is off. Y2 outputs 1 and stays unselected."
+    },
+    {
+      "source": "现在这个分区不能访问。",
+      "english": "This partition can't be accessed now."
+    },
+    {
+      "source": "与非门匹配实验通过。低电平有效输出规则验证完成。",
+      "english": "NAND match check passed. Active-low behavior verified."
+    },
+    {
+      "source": "之前我是算出地址。逻辑门也能直接判断某一路该不该输出。",
+      "english": "I used to calculate the address. Gates can decide directly whether each output should activate."
+    },
+    {
+      "source": "可选练习：使用逻辑门和已有模块，实现等价的完整译码器。",
+      "english": "Optional: Build an equivalent decoder with logic gates and verified modules."
+    },
+    {
+      "source": "如果复用已经验证的逻辑，能不能得到同样的结果？",
+      "english": "If I reuse logic that's already passed, will it do the same job?"
+    },
+    {
+      "source": "两个 2-4 模块可组合成 3-8 译码：C 选择组，A、B 选择组内地址。",
+      "english": "Two 2-to-4 modules make a 3-to-8 decoder. C selects the group, A and B select the address within it."
+    },
+    {
+      "source": "把复杂问题拆成两个已经解决的小问题，会更清楚。",
+      "english": "Splitting it into two problems I already solved makes it easier to follow."
+    },
+    {
+      "source": "组合逻辑验证通过。模块复用练习完成。",
+      "english": "Combinational logic passed. Module reuse complete."
+    },
+    {
+      "source": "同一个选择结果，确实有不止一种实现方式。",
+      "english": "There really is more than one way to get the same selection."
+    },
+    {
+      "source": "当前实验采用低电平有效。检查输出 0 和输出 1 分别代表什么。",
+      "english": "This trial is active low. Check what outputs 0 and 1 represent."
+    },
+    {
+      "source": "Y2 在非目标地址被选中。检查 A、B、C 中哪些输入需要取反。",
+      "english": "Y2 selected the wrong address. Check which of A, B and C should be inverted."
+    },
+    {
+      "source": "Y2 在目标地址仍未选中。检查接入与非门的信号是否同时有效。",
+      "english": "Y2 is unselected at the target address. Check that every NAND input is asserted."
+    },
+    {
+      "source": "使能关闭后仍检测到有效输出。检查 E 是否参与了译码。",
+      "english": "An output is still active with enable off. Check whether E is wired into the decoder."
+    },
+    {
+      "source": "历史审计存储器分区寻址恢复。可访问分区 Y0～Y7。",
+      "english": "Historical audit partition addressing restored. Y0–Y7 are accessible."
+    },
+    {
+      "source": "可以访问这些分区了。接下来逐条核对实际保存的记录。",
+      "english": "The partitions are open. Now I can check what was really saved, one record at a time."
+    },
+    {
+      "source": "已找到霍华德署名的相位检修报告电子备份。",
+      "english": "Found the digital backup of Howard's signed phase service report."
+    },
+    {
+      "source": "霍华德确实留下了记录。",
+      "english": "Howard really did leave a record."
+    },
+    {
+      "source": "但他交出的纸质报告是否送达主控，还需要进一步核对。",
+      "english": "Whether the paper copy ever reached Control still needs checking."
+    },
+    {
+      "source": "这些请求来自厂内终端。",
+      "english": "These requests came from a terminal inside the plant."
+    },
+    {
+      "source": "但会话记录不能说明当时谁坐在终端前。",
+      "english": "The session log can't tell me who was sitting there."
+    },
+    {
+      "source": "检测到早于最终批准的请求创建记录。",
+      "english": "The request was created before final approval."
+    },
+    {
+      "source": "这条请求早在人工批准前就存在。创建、提交和批准是三次操作。",
+      "english": "The request already existed before manual approval. Creation, submission and approval were three separate actions."
+    },
+    {
+      "source": "正式目录之外还有可核查的记录。",
+      "english": "There are verifiable records outside the official directory."
+    },
+    {
+      "source": "接下来要查谁在什么时候操作过这些系统。",
+      "english": "Next I need to find out who used each system and when."
+    },
+    {
+      "source": "新的调查方向已更新。",
+      "english": "Investigative lead updated."
+    },
+    {
+      "source": "该分区当前没有可读记录。",
+      "english": "This partition has no readable records."
+    },
+    {
+      "source": "译码训练已完成，程序已保存。选择「继续调查」，查看正式档案入口还缺哪些线索。",
+      "english": "Decoder training complete. Program saved. Choose Continue Investigation to see what you still need to reach the archive."
+    },
+    {
+      "source": "原理已经弄明白了。还需要找到真正连接历史审计存储器的入口。",
+      "english": "I understand how it works. Now I need the real interface to the audit store."
+    },
+    {
+      "source": "检测到已验证的分区选择程序，可用于当前历史存储器。",
+      "english": "A verified partition program was found. It can be applied to this store."
+    },
+    {
+      "source": "之前写好的程序，现在终于派上用场了。",
+      "english": "The program I wrote earlier can finally do some work."
+    },
+    {
+      "source": "译码器已通过验证。可以复查、重新测试，或进入可选进阶练习。",
+      "english": "Decoder verified. Review it, test it again or try optional exercises."
+    },
+    {
+      "source": "片段按地址排序，完整记录已发送。",
+      "english": "Fragments sorted by address. Complete record sent."
+    },
+    {
+      "source": "核对是否按地址组装，并发送了完整片段。",
+      "english": "Assemble the fragments in address order and send the complete record."
+    },
+    {
+      "source": "历史档案分区寻址异常，无法读取指定记录。",
+      "english": "Archive partition addressing failed. The requested record cannot be read."
+    },
+    {
+      "source": "档案还在，只是找不到正确的位置。",
+      "english": "The archives are still there. The terminal just can't find the right place."
+    },
+    {
+      "source": "或许可以修好选择程序。",
+      "english": "Maybe I can repair its selection program."
+    },
+    {
+      "source": "请输入 A、B、C 三个二进制值。",
+      "english": "Enter binary values for A, B and C."
+    },
+    {
+      "source": "根据输入计算正确的档案分区编号。",
+      "english": "Calculate the archive partition from those inputs."
+    },
+    {
+      "source": "A 的权重为 1，B 的权重为 2，C 的权重为 4。",
+      "english": "A has weight 1, B has weight 2 and C has weight 4."
+    },
+    {
+      "source": "分区编号 = A + B×2 + C×4。",
+      "english": "Partition = A + B×2 + C×4."
+    },
+    {
+      "source": "只要找到输入和分区之间的规律，就不用一个个编写判断条件。",
+      "english": "Once I find the rule linking input to partition, I won't need to hard-code each case."
+    },
+    {
+      "source": "成功了。程序已经能根据地址自动选择分区。",
+      "english": "It worked. The program now picks a partition from the address."
+    },
+    {
+      "source": "正在验证全部八组地址……",
+      "english": "Checking all eight addresses..."
+    },
+    {
+      "source": "请检查地址计算或分区选择逻辑。",
+      "english": "Check the address calculation or partition selection."
+    },
+    {
+      "source": "八个分区测试全部通过。",
+      "english": "All eight partition checks passed."
+    },
+    {
+      "source": "历史档案访问功能恢复。",
+      "english": "Historical archive access restored."
+    },
+    {
+      "source": "终于能访问这些记录了。",
+      "english": "At last, I can access the records."
+    },
+    {
+      "source": "看看霍华德留下的报告是否还在。",
+      "english": "Let's see if Howard's report is still here."
+    },
+    {
+      "source": "八个分区测试全部通过。译码程序已保存，选择「继续调查」即可查看下一步。",
+      "english": "All eight partition checks passed. The decoder is saved. Choose Continue Investigation for the next step."
+    },
+    {
+      "source": "把动作积木接到「当点击运行」下面。右侧开关可预览结果。E 是终端总开关，关闭时会切断输出。",
+      "english": "Shift action blocks under When Run Clicked. Preview the result with the switches on the right. E is the terminal's enable switch. With E off, there is no output."
+    }
+  ],
+  "templates": [
+    {
+      "source": "还剩 {0} 个回合。数字归零之前，得有人来修。",
+      "english": "{0} rounds left. Send someone to fix it before the count reaches zero."
+    },
+    {
+      "source": "还有 {0} 个人没安排。",
+      "english": "Still {0} people to assign."
+    },
+    {
+      "source": "已安排：{0} → {1}。",
+      "english": "Assigned: {0} → {1}."
+    },
+    {
+      "source": "{0}：修好了这里的设备。",
+      "english": "{0}: Equipment repaired here."
+    },
+    {
+      "source": "第 {0} 回合：{1} → {2}",
+      "english": "Round {0}: {1} → {2}"
+    },
+    {
+      "source": "第 {0} 回合：水房 B 泵恢复",
+      "english": "Round {0}: Water Room pump B restored"
+    },
+    {
+      "source": "第 {0} 回合：水房只剩一个回合",
+      "english": "Round {0}: Water Room has one round left"
+    },
+    {
+      "source": "第 {0} 回合：仪表室交回状态清单",
+      "english": "Round {0}: Instrument Room sent the status report"
+    },
+    {
+      "source": "第 {0} 回合：有人在电房门外被关住",
+      "english": "Round {0}: Someone is locked outside the Electrical Room"
+    },
+    {
+      "source": "输入 {0} 时，应选择 {1}，实际结果为 {2}。",
+      "english": "Input {0} should select {1}. The program selected {2}."
+    }
+  ]
+}

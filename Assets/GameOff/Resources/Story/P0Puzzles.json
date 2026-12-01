@@ -1,0 +1,1138 @@
+{
+  "puzzles": [
+    {
+      "id": "F01_audit",
+      "title": "审计记录分类",
+      "instructions": "记录目标请求的远程提交和人工批准。第三行可留空，或将「目标请求 · 取消」接到「忽略取消」。",
+      "fields": [
+        "请求编号",
+        "事件类型"
+      ],
+      "branchSlots": 3,
+      "conditions": [
+        {
+          "id": "submit",
+          "label": "目标请求 · 远程提交",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "$target"
+            },
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "submit"
+            }
+          ]
+        },
+        {
+          "id": "approve",
+          "label": "目标请求 · 人工批准",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "$target"
+            },
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "approve"
+            }
+          ]
+        },
+        {
+          "id": "any_submit",
+          "label": "任意请求 · 提交",
+          "tests": [
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "submit"
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "label": "目标请求 · 取消",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "$target"
+            },
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "cancel"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "emit_submit",
+          "label": "记录远程会话",
+          "result": "远程会话"
+        },
+        {
+          "id": "emit_approve",
+          "label": "记录人工签名",
+          "result": "人工签名"
+        },
+        {
+          "id": "emit_cancel",
+          "label": "忽略取消",
+          "ignore": true
+        }
+      ],
+      "cases": [
+        {
+          "name": "同一请求",
+          "target": "A",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "A",
+                "submit"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "A",
+                "approve"
+              ]
+            }
+          ],
+          "expected": [
+            "远程会话:1",
+            "人工签名:2"
+          ]
+        },
+        {
+          "name": "混合请求",
+          "target": "A",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "Q",
+                "submit"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "A",
+                "approve"
+              ]
+            }
+          ],
+          "expected": [
+            "人工签名:2"
+          ]
+        },
+        {
+          "name": "只有提交",
+          "target": "A",
+          "rows": [
+            {
+              "tag": "4",
+              "values": [
+                "A",
+                "submit"
+              ]
+            }
+          ],
+          "expected": [
+            "远程会话:4"
+          ]
+        },
+        {
+          "name": "取消混入",
+          "target": "A",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "A",
+                "submit"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "A",
+                "cancel"
+              ]
+            }
+          ],
+          "expected": [
+            "远程会话:1"
+          ]
+        },
+        {
+          "name": "顺序打乱",
+          "target": "B",
+          "rows": [
+            {
+              "tag": "8",
+              "values": [
+                "B",
+                "approve"
+              ]
+            },
+            {
+              "tag": "6",
+              "values": [
+                "B",
+                "submit"
+              ]
+            },
+            {
+              "tag": "7",
+              "values": [
+                "A",
+                "approve"
+              ]
+            }
+          ],
+          "expected": [
+            "远程会话:6",
+            "人工签名:8"
+          ]
+        },
+        {
+          "name": "缺失请求或事件",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "",
+                "submit"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "A",
+                ""
+              ]
+            }
+          ],
+          "target": "A",
+          "expected": []
+        },
+        {
+          "name": "同一记录的重复副本",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "A",
+                "submit"
+              ]
+            },
+            {
+              "tag": "1",
+              "values": [
+                "A",
+                "submit"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "A",
+                "approve"
+              ]
+            }
+          ],
+          "target": "A",
+          "expected": [
+            "远程会话:1",
+            "人工签名:2"
+          ]
+        }
+      ],
+      "history": {
+        "name": "原始请求回放",
+        "target": "EI-01",
+        "rows": [
+          {
+            "tag": "远程会话记录",
+            "eventId": "remote_submit",
+            "values": [
+              "EI-01",
+              "submit"
+            ]
+          },
+          {
+            "tag": "人工签名记录",
+            "eventId": "eko_approval",
+            "values": [
+              "EI-01",
+              "approve"
+            ]
+          }
+        ],
+        "expected": [
+          "远程会话:远程会话记录",
+          "人工签名:人工签名记录"
+        ]
+      },
+      "deduplicateRows": true
+    },
+    {
+      "id": "F04_power",
+      "title": "机组黑匣子 · 异常恢复",
+      "instructions": "区分正常供电、机组内部异常和停供。保留异常仍在供电的记录，读数缺失时不要猜测。",
+      "fields": [
+        "外电",
+        "柴油机",
+        "内部自检"
+      ],
+      "branchSlots": 4,
+      "conditions": [
+        {
+          "id": "grid",
+          "label": "外电正常",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "on"
+            }
+          ]
+        },
+        {
+          "id": "diesel",
+          "label": "外电停供且柴油运行",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "off"
+            },
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "on"
+            },
+            {
+              "field": 2,
+              "op": "eq",
+              "value": "normal"
+            }
+          ]
+        },
+        {
+          "id": "off",
+          "label": "外电及柴油都停供",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "off"
+            },
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "off"
+            }
+          ]
+        },
+        {
+          "id": "either",
+          "label": "外电停供",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "off"
+            }
+          ]
+        },
+        {
+          "id": "warning",
+          "label": "柴油运行且自检异常",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "off"
+            },
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "on"
+            },
+            {
+              "field": 2,
+              "op": "eq",
+              "value": "warning"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "emit_grid",
+          "label": "记录外部供电",
+          "result": "外部供电"
+        },
+        {
+          "id": "emit_diesel",
+          "label": "记录柴油供电",
+          "result": "柴油供电"
+        },
+        {
+          "id": "emit_off",
+          "label": "保存供电中断",
+          "result": "持续供电中断"
+        },
+        {
+          "id": "emit_warning",
+          "label": "保存内部故障记录",
+          "result": "内部异常"
+        }
+      ],
+      "cases": [
+        {
+          "name": "外电正常",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "on",
+                "off",
+                "normal"
+              ]
+            }
+          ],
+          "expected": [
+            "外部供电:1"
+          ]
+        },
+        {
+          "name": "停电后接替",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "off",
+                "on",
+                "normal"
+              ]
+            }
+          ],
+          "expected": [
+            "柴油供电:1"
+          ]
+        },
+        {
+          "name": "柴油延迟失效",
+          "rows": [
+            {
+              "tag": "2",
+              "values": [
+                "off",
+                "off",
+                "normal"
+              ]
+            },
+            {
+              "tag": "1",
+              "values": [
+                "off",
+                "on",
+                "normal"
+              ]
+            }
+          ],
+          "expected": [
+            "柴油供电:1",
+            "持续供电中断:2"
+          ]
+        },
+        {
+          "name": "未知状态",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "off",
+                "",
+                "normal"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "",
+                "off",
+                "normal"
+              ]
+            }
+          ],
+          "expected": []
+        },
+        {
+          "name": "乱序并有恢复",
+          "rows": [
+            {
+              "tag": "3",
+              "values": [
+                "on",
+                "on",
+                "normal"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "off",
+                "off",
+                "normal"
+              ]
+            },
+            {
+              "tag": "1",
+              "values": [
+                "off",
+                "on",
+                "normal"
+              ]
+            }
+          ],
+          "expected": [
+            "柴油供电:1",
+            "持续供电中断:2",
+            "外部供电:3"
+          ]
+        },
+        {
+          "name": "异常时仍在供电",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "off",
+                "on",
+                "warning"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "off",
+                "off",
+                ""
+              ]
+            }
+          ],
+          "expected": [
+            "内部异常:1",
+            "持续供电中断:2"
+          ]
+        }
+      ],
+      "history": {
+        "name": "机组故障缓存",
+        "rows": [
+          {
+            "tag": "自检异常",
+            "eventId": "diesel_warning",
+            "values": [
+              "off",
+              "on",
+              "warning"
+            ]
+          },
+          {
+            "tag": "停供",
+            "eventId": "diesel_failure",
+            "values": [
+              "off",
+              "off",
+              ""
+            ]
+          }
+        ],
+        "expected": [
+          "内部异常:自检异常",
+          "持续供电中断:停供"
+        ]
+      }
+    },
+    {
+      "id": "F16_airlock",
+      "title": "双门气闸 · 路径复盘",
+      "instructions": "用门禁记录还原人员位置。可在测试样本中查看多种通行情况。",
+      "fields": [
+        "门禁事件"
+      ],
+      "branchSlots": 5,
+      "conditions": [
+        {
+          "id": "outer",
+          "label": "外门虹膜通过",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "outer"
+            }
+          ]
+        },
+        {
+          "id": "inner_ok",
+          "label": "外门后内门通过",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "inner_ok"
+            },
+            {
+              "field": -1,
+              "op": "eq",
+              "value": "pending"
+            }
+          ]
+        },
+        {
+          "id": "inner_no",
+          "label": "外门后内门拒绝",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "inner_no"
+            },
+            {
+              "field": -1,
+              "op": "eq",
+              "value": "pending"
+            }
+          ]
+        },
+        {
+          "id": "exit",
+          "label": "确认退回外门外",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "exit"
+            }
+          ]
+        },
+        {
+          "id": "call",
+          "label": "已确认夹层且求援",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "call"
+            },
+            {
+              "field": -1,
+              "op": "eq",
+              "value": "vestibule"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "wait",
+          "label": "等待内门证据",
+          "result": "state=pending"
+        },
+        {
+          "id": "inside",
+          "label": "标记主机区",
+          "result": "state=core"
+        },
+        {
+          "id": "vestibule",
+          "label": "标记气闸夹层",
+          "result": "state=vestibule"
+        },
+        {
+          "id": "outside",
+          "label": "标记外门外",
+          "result": "state=outside"
+        },
+        {
+          "id": "emit_call",
+          "label": "记录夹层求援",
+          "result": "夹层求援"
+        }
+      ],
+      "cases": [
+        {
+          "name": "双门通过",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "outer"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "inner_ok"
+              ]
+            }
+          ],
+          "expected": [],
+          "expectedState": "core"
+        },
+        {
+          "name": "仅外门通过，内门拒绝",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "outer"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "inner_no"
+              ]
+            }
+          ],
+          "expected": [],
+          "expectedState": "vestibule"
+        },
+        {
+          "name": "退回外门",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "outer"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "inner_no"
+              ]
+            },
+            {
+              "tag": "3",
+              "values": [
+                "exit"
+              ]
+            }
+          ],
+          "expected": [],
+          "expectedState": "outside"
+        },
+        {
+          "name": "内门记录缺失",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "outer"
+              ]
+            }
+          ],
+          "expected": [],
+          "expectedState": "unknown"
+        },
+        {
+          "name": "乱序与求援",
+          "rows": [
+            {
+              "tag": "3",
+              "values": [
+                "call"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "inner_no"
+              ]
+            },
+            {
+              "tag": "1",
+              "values": [
+                "outer"
+              ]
+            }
+          ],
+          "expected": [
+            "夹层求援:3"
+          ],
+          "expectedState": "vestibule"
+        },
+        {
+          "name": "无前置虹膜记录",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "inner_ok"
+              ]
+            }
+          ],
+          "expected": [],
+          "expectedState": "unknown"
+        }
+      ],
+      "history": {
+        "name": "霍华德门禁回放",
+        "rows": [
+          {
+            "tag": "外门虹膜",
+            "values": [
+              "outer"
+            ],
+            "eventId": "airlock_outer"
+          },
+          {
+            "tag": "内门指纹",
+            "values": [
+              "inner_no"
+            ],
+            "eventId": "airlock_inner"
+          },
+          {
+            "tag": "夹层缓存",
+            "values": [
+              "call"
+            ],
+            "eventId": "airlock_inner"
+          }
+        ],
+        "expected": [
+          "夹层求援:夹层缓存"
+        ],
+        "expectedState": "vestibule"
+      }
+    },
+    {
+      "id": "F16_phase",
+      "title": "C05 主机镜像 · 时刻筛选",
+      "instructions": "区分设备与故障类型，筛出参考时刻之后的主机严重异常。没有夹层缓存时，从档案起点读取。",
+      "fields": [
+        "设备",
+        "事件",
+        "事件时刻",
+        "参考时刻"
+      ],
+      "branchSlots": 4,
+      "conditions": [
+        {
+          "id": "trim",
+          "label": "TR-01 物理损坏",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "tr"
+            },
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "damage"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "label": "P-G 首次异常",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "pg"
+            },
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "initial"
+            }
+          ]
+        },
+        {
+          "id": "severe",
+          "label": "主机严重异常且晚于参考时刻",
+          "tests": [
+            {
+              "field": 0,
+              "op": "eq",
+              "value": "pg"
+            },
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "severe"
+            },
+            {
+              "field": 3,
+              "op": "lt",
+              "value": "$2"
+            }
+          ]
+        },
+        {
+          "id": "mere_signal",
+          "label": "任意严重信号",
+          "tests": [
+            {
+              "field": 1,
+              "op": "eq",
+              "value": "severe"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "emit_trim",
+          "label": "记录调频器损坏",
+          "result": "调频器损坏"
+        },
+        {
+          "id": "emit_first",
+          "label": "记录首次主机异常",
+          "result": "首次主机异常"
+        },
+        {
+          "id": "emit_severe",
+          "label": "记录第二次主机异常",
+          "result": "第二次主机异常"
+        }
+      ],
+      "cases": [
+        {
+          "name": "正常波动",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "pg",
+                "normal",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "expected": []
+        },
+        {
+          "name": "仅调频器受损",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "tr",
+                "damage",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "expected": [
+            "调频器损坏:1"
+          ]
+        },
+        {
+          "name": "初次与严重异常",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "pg",
+                "initial",
+                "1",
+                "0"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "pg",
+                "severe",
+                "2",
+                "0"
+              ]
+            }
+          ],
+          "expected": [
+            "首次主机异常:1",
+            "第二次主机异常:2"
+          ]
+        },
+        {
+          "name": "来源缺失",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "",
+                "severe",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "expected": []
+        },
+        {
+          "name": "乱序及设备串线",
+          "rows": [
+            {
+              "tag": "3",
+              "values": [
+                "pg",
+                "severe",
+                "3",
+                "0"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "tr",
+                "severe",
+                "2",
+                "0"
+              ]
+            },
+            {
+              "tag": "1",
+              "values": [
+                "tr",
+                "damage",
+                "1",
+                "0"
+              ]
+            }
+          ],
+          "expected": [
+            "调频器损坏:1",
+            "第二次主机异常:3"
+          ]
+        },
+        {
+          "name": "使用缓存时刻筛选",
+          "rows": [
+            {
+              "tag": "1",
+              "values": [
+                "pg",
+                "severe",
+                "45",
+                "50"
+              ]
+            },
+            {
+              "tag": "2",
+              "values": [
+                "pg",
+                "severe",
+                "50",
+                "50"
+              ]
+            },
+            {
+              "tag": "3",
+              "values": [
+                "pg",
+                "severe",
+                "60",
+                "50"
+              ]
+            },
+            {
+              "tag": "4",
+              "values": [
+                "pg",
+                "severe",
+                "65",
+                ""
+              ]
+            }
+          ],
+          "expected": [
+            "第二次主机异常:3"
+          ]
+        }
+      ],
+      "history": {
+        "name": "两轮异常总回放",
+        "rows": [
+          {
+            "tag": "调频器事故",
+            "values": [
+              "tr",
+              "damage",
+              "@trim_damage",
+              "0"
+            ],
+            "eventId": "trim_damage"
+          },
+          {
+            "tag": "首次相位异常",
+            "values": [
+              "pg",
+              "initial",
+              "@phase_initial",
+              "0"
+            ],
+            "eventId": "phase_initial"
+          },
+          {
+            "tag": "第二次相位异常",
+            "values": [
+              "pg",
+              "severe",
+              "@phase_second",
+              "0"
+            ],
+            "eventId": "phase_second"
+          }
+        ],
+        "expected": [
+          "首次主机异常:首次相位异常",
+          "调频器损坏:调频器事故",
+          "第二次主机异常:第二次相位异常"
+        ]
+      },
+      "linkedEvidence": "NOTE_F16_AIRLOCK_CALL",
+      "linkedHistory": {
+        "name": "按夹层时刻筛选主机镜像",
+        "rows": [
+          {
+            "tag": "第二次相位异常",
+            "eventId": "phase_second",
+            "values": [
+              "pg",
+              "severe",
+              "@phase_second",
+              "@airlock_inner"
+            ]
+          }
+        ],
+        "expected": [
+          "第二次主机异常:第二次相位异常"
+        ]
+      }
+    }
+  ]
+}
